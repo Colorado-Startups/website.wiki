@@ -3,7 +3,7 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (ce764ef)"]
+  HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (e628094)"]
   SITE --> WEB["793 Static Pages + Open Data<br/>/regions/ · /leaderboard/ · /investors/<br/>/ecosystem-canvas/ · /perks/ · /event-calendar/"]
   SITE --> VOL["Option 1 Volunteer Track<br/>4 Free Courses · 8 hr 2 min · $0"]
   SITE --> MCP["6 MCP Endpoints<br/>/mcp + 5 Keepers · SEP-2127 · AI Catalog 0.9"]
@@ -24,10 +24,10 @@ flowchart LR
 | MCP surface | `/mcp` umbrella + `5` keepers (`/mcp/{eventus,resourcus,perkus,ascendus,venturus}`) |
 | AI discovery | `/.well-known/ai-catalog.json` (`0.9`) · `/mcp/*/server-card` (SEP-2127) |
 | Edge AI | Cloudflare Markdown for Agents (`search=yes, ai-input=yes, ai-train=yes`) |
-| Latest PRs | [`#237`](https://github.com/Colorado-Startups/website/pull/237) · [`#236`](https://github.com/Colorado-Startups/website/pull/236) · [`#234`](https://github.com/Colorado-Startups/website/pull/234) · [`#229`](https://github.com/Colorado-Startups/website/pull/229) · [`#224`](https://github.com/Colorado-Startups/website/pull/224) |
+| Latest PRs | [`#239`](https://github.com/Colorado-Startups/website/pull/239) · [`#238`](https://github.com/Colorado-Startups/website/pull/238) · [`#237`](https://github.com/Colorado-Startups/website/pull/237) · [`#236`](https://github.com/Colorado-Startups/website/pull/236) · [`#234`](https://github.com/Colorado-Startups/website/pull/234) · [`#233`](https://github.com/Colorado-Startups/website/pull/233) |
 | Extra spend | `$0` |
 
-## 🎓 Volunteer Track (Option 1, Live `ce764ef`)
+## 🎓 Volunteer Track (Option 1, Live)
 
 | Order | Course | Time | Credential | Link |
 | ---: | --- | ---: | --- | --- |
@@ -69,21 +69,22 @@ flowchart LR
 | `1` | `P0` | `Next` | [`#161`](https://github.com/Colorado-Startups/website/issues/161) | Verify & keep `/leaderboard/` LCP `< 2.5 s` |
 | `2` | `P1` | `Next` | [`#192`](https://github.com/Colorado-Startups/website/issues/192) | Switch Startup Resources data from CC BY 4.0 to CC0 |
 | `3` | `P1` | `Next` | Draft Card | Interactive district HUD (RTS/Civ layer + Communitas [Board `#30`](https://github.com/orgs/Colorado-Startups/projects/30)) |
-| `4` | `P2` | `Next` | [`#231`](https://github.com/Colorado-Startups/website/issues/231) | Bump `brand.lock.json` & publish Webseidon on `/agents/` |
-| `5` | `P2` | `Next` | [`#226`](https://github.com/Colorado-Startups/website/issues/226) | Enable DNSSEC on Cloudflare Registrar for `coloradostartups.org` |
-| `6` | `P2` | `Next` | [`#169`](https://github.com/Colorado-Startups/website/issues/169) | Track Hub-and-Spoke volunteer & City Host rollout |
-| `7` | `P2` | `Next` | [`#164`](https://github.com/Colorado-Startups/website/issues/164) | Extend `/leaderboard/nominate/` to 3-yr revenue & funding |
-| `8` | `P2` | `Next` | [`#167`](https://github.com/Colorado-Startups/website/issues/167) | Founder-rated VC leaderboard (7 metrics) |
-| `9` | `P2` | `Next` | [`#57`](https://github.com/Colorado-Startups/website/issues/57) | Measure post-launch AI findability baseline |
-| `10` | `P2` | `Ideas` | [`#232`](https://github.com/Colorado-Startups/website/issues/232) | Enable `/webseidon-app/` checkout links after store approval |
-| `11` | `P2` | `Ideas` | [`#191`](https://github.com/Colorado-Startups/website/issues/191) | Delivery Worker unlock endpoint for Flathub Linken Pro |
-| `12` | `P3` | `Ideas` | [`#210`](https://github.com/Colorado-Startups/website/issues/210) | Activate live IndexNow ping (`INDEXNOW_KEY`) |
-| `13` | `P3` | `Ideas` | [`#220`](https://github.com/Colorado-Startups/website/issues/220) | Tighten zoomed map circle count lower bound |
+| `4` | `P2` | `Next` | [`#226`](https://github.com/Colorado-Startups/website/issues/226) | Enable DNSSEC on Cloudflare Registrar for `coloradostartups.org` |
+| `5` | `P2` | `Next` | [`#169`](https://github.com/Colorado-Startups/website/issues/169) | Track Hub-and-Spoke volunteer & City Host rollout |
+| `6` | `P2` | `Next` | [`#164`](https://github.com/Colorado-Startups/website/issues/164) | Extend `/leaderboard/nominate/` to 3-yr revenue & funding |
+| `7` | `P2` | `Next` | [`#167`](https://github.com/Colorado-Startups/website/issues/167) | Founder-rated VC leaderboard (7 metrics) |
+| `8` | `P2` | `Next` | [`#57`](https://github.com/Colorado-Startups/website/issues/57) | Measure post-launch AI findability baseline |
+| `9` | `P2` | `Ideas` | [`#232`](https://github.com/Colorado-Startups/website/issues/232) | Enable `/webseidon-app/` checkout links after store approval |
+| `10` | `P2` | `Ideas` | [`#191`](https://github.com/Colorado-Startups/website/issues/191) | Delivery Worker unlock endpoint for Flathub Linken Pro |
+| `11` | `P3` | `Ideas` | [`#210`](https://github.com/Colorado-Startups/website/issues/210) | Activate live IndexNow ping (`INDEXNOW_KEY`) |
+| `12` | `P3` | `Ideas` | [`#220`](https://github.com/Colorado-Startups/website/issues/220) | Tighten zoomed map circle count lower bound |
 
 ## ✅ Shipped Milestones
 
 | Milestone | PRs / Issues | Outcome |
 | --- | --- | --- |
+| Brand `v5.1.0` & Webseidon Agents | [`PR #239`](https://github.com/Colorado-Startups/website/pull/239) (`e628094`, closes `#231`) | Bumped `brand.lock.json` to `v5.1.0`, published Webseidon on `/agents/`, and wired `/webseidon-app/` disclosure to `PROJECT_AGENTS` |
+| Webseidon Process Pack | [`PR #238`](https://github.com/Colorado-Startups/website/pull/238) (`7917a8b`) | Re-pinned `quality/config.json` to `Colorado-Startups/webseidon` (`4d5354f`), decoupling `website` from `SoulCraft-Org/lighthouse` |
 | Option 1 Volunteer Track | [`PR #229`](https://github.com/Colorado-Startups/website/pull/229), [`PR #237`](https://github.com/Colorado-Startups/website/pull/237) | Replaced Claude courses with 4 free Option 1 credentials (`8 hr 2 min`) on `/get-involved/apply/` |
 | 5-Tab IA & Open Catalogs | [`PR #234`](https://github.com/Colorado-Startups/website/pull/234), [`PR #236`](https://github.com/Colorado-Startups/website/pull/236) (`#163`, `#165`, `#223`, `#225`) | `1180px` map + Region Games, L0-L5 levels, open `/ecosystem-canvas/`, `/perks/` 301, Communitas links |
 | Companion Store Preview | [`PR #233`](https://github.com/Colorado-Startups/website/pull/233) (`#230`) | Unlisted `/webseidon-app/` Mac & Windows preview (`noindex`) |
