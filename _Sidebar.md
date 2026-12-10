@@ -3,6 +3,7 @@
 ## 🧭 Navigate
 - [🏠 Home](Home)
 - [🗺️ Six Regions](https://coloradostartups.org/regions/)
+- [🎓 Volunteer Apply](https://coloradostartups.org/get-involved/apply/)
 - [🎯 Project board #13](https://github.com/orgs/Colorado-Startups/projects/13)
 - [🐛 Issues](https://github.com/Colorado-Startups/website/issues)
 - [📦 Code and docs](https://github.com/Colorado-Startups/website)
