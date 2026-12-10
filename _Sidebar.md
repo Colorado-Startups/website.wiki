@@ -6,7 +6,7 @@
 - [🐛 Issues](https://github.com/Colorado-Startups/website/issues)
 - [📦 Code and docs](https://github.com/Colorado-Startups/website)
 - [🌐 Live site](https://coloradostartups.org)
-- [🔌 Connect AI](/connect/)
+- [🔌 Connect AI](https://coloradostartups.org/connect/)
 
 ## 🏛️ 5 Ecosystem Hubs
 - [📅 Events](https://github.com/Colorado-Startups/events/wiki)
