@@ -16,7 +16,8 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Live host | [`https://coloradostartups.org`](https://coloradostartups.org) |
-| Static surface | `792` HTML pages + `/data/*.json` CC BY 4.0 feeds |
+| Static surface | `793` HTML pages (`/webseidon-app/` `noindex` store preview) + `/data/*.json` CC BY 4.0 feeds |
+| Companion apps | `/linken-app/` (`noindex`) and `/webseidon-app/` (`noindex`, `$99` Mac App Store & Microsoft Store) |
 | Six regions | Strictly `< 100 sq mi` (`MAX_AREA_SQ_MI = 100`, `0.75x` to `1.05x` Silicon Valley `95 sq mi`) |
 | MCP surface | `/mcp` umbrella + `5` named keepers (`/mcp/{eventus,resourcus,perkus,ascendus,venturus}`) |
 | Discovery | `/.well-known/ai-catalog.json` (`0.9`) + `/mcp/*/server-card` (SEP-2127) |
@@ -51,7 +52,7 @@ flowchart LR
 | --- | --- | --- | --- |
 | `P0` | Board `#13` Next | [`#161`](https://github.com/Colorado-Startups/website/issues/161) | Verify and bring `/leaderboard/` LCP under `2.5 s` |
 | `P1` | Board `#13` Next | [`#163`](https://github.com/Colorado-Startups/website/issues/163), [`#165`](https://github.com/Colorado-Startups/website/issues/165), [`#192`](https://github.com/Colorado-Startups/website/issues/192), Draft HUD | Entrepreneur leveling tiers (L0-L5), Startup Games standings, Resources CC BY -> CC0 license switch, interactive district HUD |
-| `P2` | Board `#13` Next | [`#225`](https://github.com/Colorado-Startups/website/issues/225), [`#226`](https://github.com/Colorado-Startups/website/issues/226), [`#57`](https://github.com/Colorado-Startups/website/issues/57), [`#164`](https://github.com/Colorado-Startups/website/issues/164), [`#167`](https://github.com/Colorado-Startups/website/issues/167), [`#169`](https://github.com/Colorado-Startups/website/issues/169) | Header `aria-label`s + OpenFreeMap CSP, Cloudflare Registrar DNSSEC (`coloradostartups.org`), AI findability baseline, 3-yr nominations, VC leaderboard, Hub-and-Spoke seats |
+| `P2` | Board `#13` Next | [`#231`](https://github.com/Colorado-Startups/website/issues/231), [`#232`](https://github.com/Colorado-Startups/website/issues/232), [`#225`](https://github.com/Colorado-Startups/website/issues/225), [`#226`](https://github.com/Colorado-Startups/website/issues/226), [`#57`](https://github.com/Colorado-Startups/website/issues/57), [`#164`](https://github.com/Colorado-Startups/website/issues/164), [`#167`](https://github.com/Colorado-Startups/website/issues/167), [`#169`](https://github.com/Colorado-Startups/website/issues/169) | Switch `/webseidon-app/` to `PROJECT_AGENTS` (`brand` tag bump) & go `live` after store approval (`#232`), header `aria-label`s + OpenFreeMap CSP, Cloudflare Registrar DNSSEC, AI findability baseline, 3-yr nominations, VC leaderboard, Hub-and-Spoke seats |
 | `P2` | Board `#13` Ideas | [`#191`](https://github.com/Colorado-Startups/website/issues/191) | Delivery Worker unlock endpoint for Flathub Linux build of Linken Pro |
 | `P3` | Board `#13` Ideas | [`#210`](https://github.com/Colorado-Startups/website/issues/210), [`#220`](https://github.com/Colorado-Startups/website/issues/220), [`#223`](https://github.com/Colorado-Startups/website/issues/223) | Activate live IndexNow ping (`INDEXNOW_KEY`), tighten zoomed circle count test bound, sync remaining `"three regions"` plugin JSON strings |
 | `Done` | Shipped | `PR #224` (`15d8dd9`, closed [`#219`](https://github.com/Colorado-Startups/website/issues/219)), `PR #222`, `PR #217`, `PR #216`, `PR #213`, `PR #212`, `PR #221` | Soft `<= 8` road loops, Central I-70 bridge, `< 100 sq mi` geo, 6-place live hub & docs sync |
