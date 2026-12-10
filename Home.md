@@ -3,8 +3,8 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (6b6eb395)"]
-  SITE --> WEB["793 Static Pages + Open Data<br/>/regions/ · /leaderboard/ · /investors/<br/>/ecosystem-canvas/ · /perks/ · /event-calendar/"]
+  HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (a4ef42a3)"]
+  SITE --> WEB["794 Static Pages + Open Data<br/>/regions/ · /leaderboard/ · /investors/<br/>/ecosystem-canvas/ · /perks/ · /event-calendar/"]
   SITE --> VOL["29 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
   SITE --> MCP["6 MCP Endpoints<br/>/mcp + 5 Keepers · SEP-2127 · AI Catalog 0.9"]
   SITE --> GEO["GEO + SEO<br/>Markdown for Agents · /llms-full.txt · JSON-LD"]
@@ -17,14 +17,14 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Live host | [`coloradostartups.org`](https://coloradostartups.org) |
-| Static surface | `793` HTML pages (`/webseidon-app/` `noindex` preview) + `/data/*.json` CC BY 4.0 feeds |
+| Static surface | `794` HTML pages (`/webseidon-app/` & `/guildalf-app/` `noindex` previews) + `/data/*.json` CC BY 4.0 feeds |
 | Volunteer track | Option `1` (`8 hr 2 min`, `$0`, zero manual coding, `29/29` seats unified on `/get-involved/apply/`) |
-| Companion apps | `/linken-app/` (`noindex`) · `/webseidon-app/` (`noindex`, `$99` Mac & Microsoft stores) |
+| Companion apps | `/linken-app/` (`noindex`) · `/webseidon-app/` (`noindex`, `$99` Mac & Microsoft stores) · `/guildalf-app/` (`noindex`, `$99` Mac & Microsoft stores) |
 | Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.75x` to `1.04x` Silicon Valley) |
 | MCP surface | `/mcp` umbrella + `5` keepers (`/mcp/{eventus,resourcus,perkus,ascendus,venturus}`) |
 | AI discovery | `/.well-known/ai-catalog.json` (`0.9`) · `/mcp/*/server-card` (SEP-2127) |
 | Edge AI | Cloudflare Markdown for Agents (`search=yes, ai-input=yes, ai-train=yes`) |
-| Latest PRs | [`#242`](https://github.com/Colorado-Startups/website/pull/242) · [`#241`](https://github.com/Colorado-Startups/website/pull/241) · [`#240`](https://github.com/Colorado-Startups/website/pull/240) · [`#239`](https://github.com/Colorado-Startups/website/pull/239) · [`#238`](https://github.com/Colorado-Startups/website/pull/238) · [`#237`](https://github.com/Colorado-Startups/website/pull/237) |
+| Latest PRs | [`#244`](https://github.com/Colorado-Startups/website/pull/244) · [`#242`](https://github.com/Colorado-Startups/website/pull/242) · [`#241`](https://github.com/Colorado-Startups/website/pull/241) · [`#240`](https://github.com/Colorado-Startups/website/pull/240) · [`#239`](https://github.com/Colorado-Startups/website/pull/239) · [`#238`](https://github.com/Colorado-Startups/website/pull/238) |
 | Extra spend | `$0` |
 
 ## 🎓 Volunteer Track (Option 1 + 29 Unified Seats, Live `6b6eb395`)
@@ -76,15 +76,17 @@ flowchart LR
 | `6` | `P2` | `Next` | [`#164`](https://github.com/Colorado-Startups/website/issues/164) | Extend `/leaderboard/nominate/` to 3-yr revenue & funding |
 | `7` | `P2` | `Next` | [`#167`](https://github.com/Colorado-Startups/website/issues/167) | Founder-rated VC leaderboard (7 metrics) |
 | `8` | `P2` | `Next` | [`#57`](https://github.com/Colorado-Startups/website/issues/57) | Measure post-launch AI findability baseline |
-| `9` | `P2` | `Ideas` | [`#232`](https://github.com/Colorado-Startups/website/issues/232) | Enable `/webseidon-app/` checkout links after store approval |
-| `10` | `P2` | `Ideas` | [`#191`](https://github.com/Colorado-Startups/website/issues/191) | Delivery Worker unlock endpoint for Flathub Linken Pro |
-| `11` | `P3` | `Ideas` | [`#210`](https://github.com/Colorado-Startups/website/issues/210) | Activate live IndexNow ping (`INDEXNOW_KEY`) |
-| `12` | `P3` | `Ideas` | [`#220`](https://github.com/Colorado-Startups/website/issues/220) | Tighten zoomed map circle count lower bound |
+| `9` | `P2` | `Ideas` | [`#243`](https://github.com/Colorado-Startups/website/issues/243) | Enable `/guildalf-app/` checkout links after store approval |
+| `10` | `P2` | `Ideas` | [`#232`](https://github.com/Colorado-Startups/website/issues/232) | Enable `/webseidon-app/` checkout links after store approval |
+| `11` | `P2` | `Ideas` | [`#191`](https://github.com/Colorado-Startups/website/issues/191) | Delivery Worker unlock endpoint for Flathub Linken Pro |
+| `12` | `P3` | `Ideas` | [`#210`](https://github.com/Colorado-Startups/website/issues/210) | Activate live IndexNow ping (`INDEXNOW_KEY`) |
+| `13` | `P3` | `Ideas` | [`#220`](https://github.com/Colorado-Startups/website/issues/220) | Tighten zoomed map circle count lower bound |
 
 ## ✅ Shipped Milestones
 
 | Milestone | PRs / Issues | Outcome |
 | --- | --- | --- |
+| Brand `v5.2.0` & `/guildalf-app/` | [`PR #244`](https://github.com/Colorado-Startups/website/pull/244) (`a4ef42a3`, `#243` Ideas) | Bumped `brand.lock.json` to `v5.2.0`, added `Guildalf` as card `7` on `/agents/`, and launched unlisted `/guildalf-app/` (`$99` Mac & Microsoft Store preview) |
 | 29 Unified Apply Seats & Short Hosts | [`PR #242`](https://github.com/Colorado-Startups/website/pull/242) (`6b6eb395`) | Shortened all `15` City Hosts to `<= 2 words + Host`, unified `29/29` seats on `/get-involved/apply/` (`0` mailto seats), added `5` Public Repo Maintainers, and applied D1 `0900_applications_roles.sql` (`CASE role` remap) |
 | 23-Seat Hub-and-Spoke Volunteers | [`PR #241`](https://github.com/Colorado-Startups/website/pull/241) (`76c583c9`) | Opened `/get-involved/apply/` & D1 (`0800_applications_roles.sql`) for `Slack Basecamp Captain`, `LinkedIn Network Captain`, all `6` Connectors, and `15` City/Place Hosts (`min 2, max 3`/region) |
 | Guildalf Community Forum | [`PR #240`](https://github.com/Colorado-Startups/website/pull/240) (`36d1fe5`) | Wired `/community/`, `/founders/`, and `/data/` to live 100% Cloudflare-native `Guildalf` ([`Colorado-Startups/guildalf`](https://github.com/Colorado-Startups/guildalf), `community.coloradostartups.org`) while keeping `Communitas` Keeper |
