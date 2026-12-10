@@ -24,7 +24,7 @@ flowchart LR
 | MCP surface | `/mcp` umbrella + `5` keepers (`/mcp/{eventus,resourcus,perkus,ascendus,venturus}`) |
 | AI discovery | `/.well-known/ai-catalog.json` (`0.9`) · `/mcp/*/server-card` (SEP-2127) |
 | Edge AI | Cloudflare Markdown for Agents (`search=yes, ai-input=yes, ai-train=yes`) |
-| Latest PRs | [`#239`](https://github.com/Colorado-Startups/website/pull/239) · [`#238`](https://github.com/Colorado-Startups/website/pull/238) · [`#237`](https://github.com/Colorado-Startups/website/pull/237) · [`#236`](https://github.com/Colorado-Startups/website/pull/236) · [`#234`](https://github.com/Colorado-Startups/website/pull/234) · [`#233`](https://github.com/Colorado-Startups/website/pull/233) |
+| Latest PRs | [`#240`](https://github.com/Colorado-Startups/website/pull/240) · [`#239`](https://github.com/Colorado-Startups/website/pull/239) · [`#238`](https://github.com/Colorado-Startups/website/pull/238) · [`#237`](https://github.com/Colorado-Startups/website/pull/237) · [`#236`](https://github.com/Colorado-Startups/website/pull/236) · [`#234`](https://github.com/Colorado-Startups/website/pull/234) |
 | Extra spend | `$0` |
 
 ## 🎓 Volunteer Track (Option 1, Live)
@@ -68,7 +68,7 @@ flowchart LR
 | ---: | :---: | --- | --- | --- |
 | `1` | `P0` | `Next` | [`#161`](https://github.com/Colorado-Startups/website/issues/161) | Verify & keep `/leaderboard/` LCP `< 2.5 s` |
 | `2` | `P1` | `Next` | [`#192`](https://github.com/Colorado-Startups/website/issues/192) | Switch Startup Resources data from CC BY 4.0 to CC0 |
-| `3` | `P1` | `Next` | Draft Card | Interactive district HUD (RTS/Civ layer + Communitas [Board `#30`](https://github.com/orgs/Colorado-Startups/projects/30)) |
+| `3` | `P1` | `Next` | Draft Card | Interactive district HUD (RTS/Civ layer + Guildalf [Board `#30`](https://github.com/orgs/Colorado-Startups/projects/30)) |
 | `4` | `P2` | `Next` | [`#226`](https://github.com/Colorado-Startups/website/issues/226) | Enable DNSSEC on Cloudflare Registrar for `coloradostartups.org` |
 | `5` | `P2` | `Next` | [`#169`](https://github.com/Colorado-Startups/website/issues/169) | Track Hub-and-Spoke volunteer & City Host rollout |
 | `6` | `P2` | `Next` | [`#164`](https://github.com/Colorado-Startups/website/issues/164) | Extend `/leaderboard/nominate/` to 3-yr revenue & funding |
@@ -83,6 +83,7 @@ flowchart LR
 
 | Milestone | PRs / Issues | Outcome |
 | --- | --- | --- |
+| Guildalf Community Forum | [`PR #240`](https://github.com/Colorado-Startups/website/pull/240) (`36d1fe5`) | Wired `/community/`, `/founders/`, and `/data/` to live 100% Cloudflare-native `Guildalf` ([`Colorado-Startups/guildalf`](https://github.com/Colorado-Startups/guildalf), `community.coloradostartups.org`) while keeping `Communitas` Keeper |
 | Brand `v5.1.0` & Webseidon Agents | [`PR #239`](https://github.com/Colorado-Startups/website/pull/239) (`e628094`, closes `#231`) | Bumped `brand.lock.json` to `v5.1.0`, published Webseidon on `/agents/`, and wired `/webseidon-app/` disclosure to `PROJECT_AGENTS` |
 | Webseidon Process Pack | [`PR #238`](https://github.com/Colorado-Startups/website/pull/238) (`7917a8b`) | Re-pinned `quality/config.json` to `Colorado-Startups/webseidon` (`4d5354f`), decoupling `website` from `SoulCraft-Org/lighthouse` |
 | Option 1 Volunteer Track | [`PR #229`](https://github.com/Colorado-Startups/website/pull/229), [`PR #237`](https://github.com/Colorado-Startups/website/pull/237) | Replaced Claude courses with 4 free Option 1 credentials (`8 hr 2 min`) on `/get-involved/apply/` |
