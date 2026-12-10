@@ -3,9 +3,9 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (e628094)"]
+  HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (76c583c9)"]
   SITE --> WEB["793 Static Pages + Open Data<br/>/regions/ · /leaderboard/ · /investors/<br/>/ecosystem-canvas/ · /perks/ · /event-calendar/"]
-  SITE --> VOL["Option 1 Volunteer Track<br/>4 Free Courses · 8 hr 2 min · $0"]
+  SITE --> VOL["23-Seat Hub-and-Spoke Volunteer Track<br/>4 Free Courses · 8 hr 2 min · $0"]
   SITE --> MCP["6 MCP Endpoints<br/>/mcp + 5 Keepers · SEP-2127 · AI Catalog 0.9"]
   SITE --> GEO["GEO + SEO<br/>Markdown for Agents · /llms-full.txt · JSON-LD"]
 ```
@@ -18,16 +18,16 @@ flowchart LR
 | --- | --- |
 | Live host | [`coloradostartups.org`](https://coloradostartups.org) |
 | Static surface | `793` HTML pages (`/webseidon-app/` `noindex` preview) + `/data/*.json` CC BY 4.0 feeds |
-| Volunteer track | Option `1` (`8 hr 2 min`, `$0`, zero manual coding, `/get-involved/apply/`) |
+| Volunteer track | Option `1` (`8 hr 2 min`, `$0`, zero manual coding, `23` apply seats on `/get-involved/apply/`) |
 | Companion apps | `/linken-app/` (`noindex`) · `/webseidon-app/` (`noindex`, `$99` Mac & Microsoft stores) |
 | Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.75x` to `1.04x` Silicon Valley) |
 | MCP surface | `/mcp` umbrella + `5` keepers (`/mcp/{eventus,resourcus,perkus,ascendus,venturus}`) |
 | AI discovery | `/.well-known/ai-catalog.json` (`0.9`) · `/mcp/*/server-card` (SEP-2127) |
 | Edge AI | Cloudflare Markdown for Agents (`search=yes, ai-input=yes, ai-train=yes`) |
-| Latest PRs | [`#240`](https://github.com/Colorado-Startups/website/pull/240) · [`#239`](https://github.com/Colorado-Startups/website/pull/239) · [`#238`](https://github.com/Colorado-Startups/website/pull/238) · [`#237`](https://github.com/Colorado-Startups/website/pull/237) · [`#236`](https://github.com/Colorado-Startups/website/pull/236) · [`#234`](https://github.com/Colorado-Startups/website/pull/234) |
+| Latest PRs | [`#241`](https://github.com/Colorado-Startups/website/pull/241) · [`#240`](https://github.com/Colorado-Startups/website/pull/240) · [`#239`](https://github.com/Colorado-Startups/website/pull/239) · [`#238`](https://github.com/Colorado-Startups/website/pull/238) · [`#237`](https://github.com/Colorado-Startups/website/pull/237) · [`#236`](https://github.com/Colorado-Startups/website/pull/236) |
 | Extra spend | `$0` |
 
-## 🎓 Volunteer Track (Option 1, Live)
+## 🎓 Volunteer Track (Option 1 + 23 Hub-and-Spoke Seats, Live `76c583c9`)
 
 | Order | Course | Time | Credential | Link |
 | ---: | --- | ---: | --- | --- |
@@ -36,10 +36,12 @@ flowchart LR
 | `3` | Introduction to MCP Server | `35 min` | Microsoft Learn Module | [Course](https://learn.microsoft.com/en-us/training/modules/mcp-server/) |
 | `4` | Contribute to an open-source project on GitHub | `27 min` | Microsoft Learn Module | [Course](https://learn.microsoft.com/en-us/training/modules/contribute-open-source/) |
 
-| Seat Group | Seats | Intake Path |
+| Seat Group | Seats (`27` Total) | Intake Path |
 | --- | --- | --- |
-| Open application (`4`) | `slack-community-lead`, `photon-mountain-connector`, `fusion-canyon-connector`, `space-peak-connector` | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
-| Raise-hand (`5`) | `linkedin-moderator`, `community-organizer`, `genome-basin-connector`, `aero-plateau-connector`, `therma-mesa-connector` | `mailto:info@coloradostartups.org` |
+| Online Captains (`2`) | `Slack Basecamp Captain` (`slack-community-lead`), `LinkedIn Network Captain` (`linkedin-network-captain`) | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
+| Regional Connectors (`6`) | `Photon Mountain`, `Space Peak`, `Fusion Canyon`, `Genome Basin`, `Aero Plateau`, `Therma Mesa` | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
+| Local City & Place Hosts (`15`, `2-3`/region) | Boulder, Denver, Golden & Arvada · Downtown Springs & Westside, North Springs, South Springs & Fountain · Fort Collins, Loveland, Windsor · Aurora & CU Anschutz, Glendale & Cherry Hills · Centennial & Greenwood Village, Lone Tree & Air/Space Corridor · Bayfield & Pagosa Springs, Durango | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
+| Raise-hand (`4`) | `community-organizer`, `resources-curator`, `startupers-contributor`, `website-maintainer` | `mailto:info@coloradostartups.org` |
 
 ## 🗺️ Six Regions (< `100 sq mi`, `15d8dd9`)
 
@@ -70,7 +72,7 @@ flowchart LR
 | `2` | `P1` | `Next` | [`#192`](https://github.com/Colorado-Startups/website/issues/192) | Switch Startup Resources data from CC BY 4.0 to CC0 |
 | `3` | `P1` | `Next` | Draft Card | Interactive district HUD (RTS/Civ layer + Guildalf [Board `#30`](https://github.com/orgs/Colorado-Startups/projects/30)) |
 | `4` | `P2` | `Next` | [`#226`](https://github.com/Colorado-Startups/website/issues/226) | Enable DNSSEC on Cloudflare Registrar for `coloradostartups.org` |
-| `5` | `P2` | `Next` | [`#169`](https://github.com/Colorado-Startups/website/issues/169) | Track Hub-and-Spoke volunteer & City Host rollout |
+| `5` | `P2` | `Next` | [`#169`](https://github.com/Colorado-Startups/website/issues/169) | Out-of-footprint outposts (Grand Junction Western Slope) & post-launch tracking (`23` core seats shipped) |
 | `6` | `P2` | `Next` | [`#164`](https://github.com/Colorado-Startups/website/issues/164) | Extend `/leaderboard/nominate/` to 3-yr revenue & funding |
 | `7` | `P2` | `Next` | [`#167`](https://github.com/Colorado-Startups/website/issues/167) | Founder-rated VC leaderboard (7 metrics) |
 | `8` | `P2` | `Next` | [`#57`](https://github.com/Colorado-Startups/website/issues/57) | Measure post-launch AI findability baseline |
@@ -83,6 +85,7 @@ flowchart LR
 
 | Milestone | PRs / Issues | Outcome |
 | --- | --- | --- |
+| 23-Seat Hub-and-Spoke Volunteers | [`PR #241`](https://github.com/Colorado-Startups/website/pull/241) (`76c583c9`) | Opened `/get-involved/apply/` & D1 (`0800_applications_roles.sql`) for `Slack Basecamp Captain`, `LinkedIn Network Captain`, all `6` Connectors, and `15` City/Place Hosts (`min 2, max 3`/region) |
 | Guildalf Community Forum | [`PR #240`](https://github.com/Colorado-Startups/website/pull/240) (`36d1fe5`) | Wired `/community/`, `/founders/`, and `/data/` to live 100% Cloudflare-native `Guildalf` ([`Colorado-Startups/guildalf`](https://github.com/Colorado-Startups/guildalf), `community.coloradostartups.org`) while keeping `Communitas` Keeper |
 | Brand `v5.1.0` & Webseidon Agents | [`PR #239`](https://github.com/Colorado-Startups/website/pull/239) (`e628094`, closes `#231`) | Bumped `brand.lock.json` to `v5.1.0`, published Webseidon on `/agents/`, and wired `/webseidon-app/` disclosure to `PROJECT_AGENTS` |
 | Webseidon Process Pack | [`PR #238`](https://github.com/Colorado-Startups/website/pull/238) (`7917a8b`) | Re-pinned `quality/config.json` to `Colorado-Startups/webseidon` (`4d5354f`), decoupling `website` from `SoulCraft-Org/lighthouse` |
