@@ -23,6 +23,7 @@ flowchart LR
 | MCP surface | `/mcp` umbrella + `5` named keepers (`/mcp/{eventus,resourcus,perkus,ascendus,venturus}`) |
 | Discovery | `/.well-known/ai-catalog.json` (`0.9`) + `/mcp/*/server-card` (SEP-2127) |
 | Edge AI | Cloudflare Markdown for Agents (`Content-Signal: search=yes, ai-input=yes, ai-train=yes`) |
+| Latest release | `PR #204` merged (`d8973c59`), live Worker `coloradostartups-site` (`40f2e093`) |
 | Infrastructure spend | `$0` extra cloud cost |
 
 ## 🔌 Named MCP Keepers
@@ -50,5 +51,5 @@ flowchart LR
 | Item | Link |
 | --- | --- |
 | Project board `#13` | https://github.com/orgs/Colorado-Startups/projects/13 |
-| Open issues | https://github.com/Colorado-Startups/website/issues |
-| Six-places rebase handoff | `Colorado-Startups/website#209` |
+| Closed this lane | `#203`, `#205`, `#206`, `#207`, `#208`, `#214`, `#215` (`PR #204`) |
+| Open trackers | `#209` (`feat/six-places` handoff) · `#210` (future live IndexNow) · [All issues](https://github.com/Colorado-Startups/website/issues) |
