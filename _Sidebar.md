@@ -2,6 +2,7 @@
 
 ## 🧭 Navigate
 - [🏠 Home](Home)
+- [🗺️ Six Regions](https://coloradostartups.org/regions/)
 - [🎯 Project board #13](https://github.com/orgs/Colorado-Startups/projects/13)
 - [🐛 Issues](https://github.com/Colorado-Startups/website/issues)
 - [📦 Code and docs](https://github.com/Colorado-Startups/website)
