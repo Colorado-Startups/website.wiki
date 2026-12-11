@@ -3,7 +3,7 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (ad04009)"]
+  HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (4ebea4e)"]
   SITE --> WEB["Static Site + Open Data<br/>/regions/ · /leaderboard/ · /investors/<br/>/ecosystem-canvas/ · /perks/ · /event-calendar/"]
   SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
   SITE --> MCP["6 MCP Endpoints<br/>/mcp + 5 Keepers · SEP-2127 · AI Catalog 0.9"]
@@ -21,18 +21,18 @@ flowchart LR
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
 | Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.97x` to `1.03x` Silicon Valley) |
 | MCP & AI surface | `/mcp` umbrella + `5` keepers · `ai-catalog.json` (`0.9`) · `server-card` (`SEP-2127`) · Markdown for Agents |
-| Latest PRs | [`#256`](https://github.com/Colorado-Startups/website/pull/256) (`ad04009`) · [`#259`](https://github.com/Colorado-Startups/website/pull/259) (`a5dfeb7`) · [`#261`](https://github.com/Colorado-Startups/website/pull/261) (`7884776`) · [`#260`](https://github.com/Colorado-Startups/website/pull/260) (`73c9f09`) · [`#255`](https://github.com/Colorado-Startups/website/pull/255) (`a1bd813`) · [`#254`](https://github.com/Colorado-Startups/website/pull/254) (`f5a4ae8`) |
+| Latest PRs | [`#257`](https://github.com/Colorado-Startups/website/pull/257) (`4ebea4e`) · [`#256`](https://github.com/Colorado-Startups/website/pull/256) (`ad04009`) · [`#259`](https://github.com/Colorado-Startups/website/pull/259) (`a5dfeb7`) · [`#261`](https://github.com/Colorado-Startups/website/pull/261) (`7884776`) · [`#260`](https://github.com/Colorado-Startups/website/pull/260) (`73c9f09`) · [`#255`](https://github.com/Colorado-Startups/website/pull/255) (`a1bd813`) · [`#254`](https://github.com/Colorado-Startups/website/pull/254) (`f5a4ae8`) |
 
-## 🗺️ Six Regions (`< 100 sq mi`, `ad04009`)
+## 🗺️ Six Regions (`< 100 sq mi`, `4ebea4e`)
 
-| Region | Area | Span | vs Silicon Valley | Roads | Core Cities | Live Surface |
-| --- | ---: | ---: | ---: | ---: | --- | --- |
-| Photon Mountain | `92 sq mi` | `27.3 mi` | `0.97x` | `9` | Boulder, Golden, Arvada, Denver | [`/regions/photon-mountain/`](https://coloradostartups.org/regions/photon-mountain/) · [`photonmountain.co`](https://photonmountain.co) |
-| Space Peak | `93 sq mi` | `22.7 mi` | `0.98x` | `5` | Colorado Springs, Fountain | [`/regions/space-peak/`](https://coloradostartups.org/regions/space-peak/) · [`spacepeak.co`](https://spacepeak.co) |
-| Fusion Canyon | `98 sq mi` | `24.9 mi` | `1.03x` | `8` | Fort Collins, Loveland, Windsor, Greeley | [`/regions/fusion-canyon/`](https://coloradostartups.org/regions/fusion-canyon/) · [`fusioncanyon.co`](https://fusioncanyon.co) |
-| Aero Plateau | `96 sq mi` | `24.1 mi` | `1.01x` | `8` | Centennial, Lone Tree, Greenwood Village | [`/regions/aero-plateau/`](https://coloradostartups.org/regions/aero-plateau/) · [`aeroplateau.co`](https://aeroplateau.co) |
-| Therma Mesa | `98 sq mi` | `21.8 mi` | `1.03x` | `8` | Durango, Bayfield, Ignacio | [`/regions/therma-mesa/`](https://coloradostartups.org/regions/therma-mesa/) · [`thermamesa.co`](https://thermamesa.co) |
-| Genome Basin | `95 sq mi` | `14.6 mi` | `1.00x` | `8` | Aurora, Glendale, Cherry Hills Village | [`/regions/genome-basin/`](https://coloradostartups.org/regions/genome-basin/) · [`genomebasin.co`](https://genomebasin.co) |
+| Region | Area | Span | vs Silicon Valley | Roads | Scale (10 sq mi/▇) | Core Cities | Live Surface |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| Photon Mountain | `92 sq mi` | `27.3 mi` | `0.97x` | `9` | `▇▇▇▇▇▇▇▇▇` | Boulder, Golden, Arvada, Denver | [`/regions/photon-mountain/`](https://coloradostartups.org/regions/photon-mountain/) · [`photonmountain.co`](https://photonmountain.co) |
+| Space Peak | `93 sq mi` | `22.7 mi` | `0.98x` | `5` | `▇▇▇▇▇▇▇▇▇` | Colorado Springs, Fountain | [`/regions/space-peak/`](https://coloradostartups.org/regions/space-peak/) · [`spacepeak.co`](https://spacepeak.co) |
+| Genome Basin | `95 sq mi` | `14.6 mi` | `1.00x` | `8` | `▇▇▇▇▇▇▇▇▇▇` | Aurora, Glendale, Cherry Hills Village | [`/regions/genome-basin/`](https://coloradostartups.org/regions/genome-basin/) · [`genomebasin.co`](https://genomebasin.co) |
+| Aero Plateau | `98 sq mi` | `15.5 mi` | `1.03x` | `4` | `▇▇▇▇▇▇▇▇▇▇` | Centennial, Lone Tree, Greenwood Village | [`/regions/aero-plateau/`](https://coloradostartups.org/regions/aero-plateau/) · [`aeroplateau.co`](https://aeroplateau.co) |
+| Fusion Canyon | `98 sq mi` | `24.9 mi` | `1.03x` | `8` | `▇▇▇▇▇▇▇▇▇▇` | Fort Collins, Loveland, Windsor, Greeley | [`/regions/fusion-canyon/`](https://coloradostartups.org/regions/fusion-canyon/) · [`fusioncanyon.co`](https://fusioncanyon.co) |
+| Therma Mesa | `98 sq mi` | `21.8 mi` | `1.03x` | `8` | `▇▇▇▇▇▇▇▇▇▇` | Durango, Bayfield, Ignacio | [`/regions/therma-mesa/`](https://coloradostartups.org/regions/therma-mesa/) · [`thermamesa.co`](https://thermamesa.co) |
 
 ## 🎓 Volunteer Track (`30/30` Seats) & Keepers
 
@@ -57,11 +57,11 @@ flowchart LR
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  F["Features & Improvements"] --> B["Project #13<br/>3 Next · 3 Ideas · 38 Done"]
+  F["Features & Improvements"] --> B["Project #13<br/>3 Next · 3 Ideas · 10 Done"]
   E["Bugs, Errors & Quick Fixes"] --> I["GitHub Issues<br/>6 Open (P0 to P3) · Closed"]
 ```
 
-## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (`44` Items: `6` Active `P1` to `P3` Above `38` `Done`, `0` Bugs)
+## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (`16` Visual Cards: `6` Active `P1` to `P3` Above `10` Consolidated `Done`, `0` Bugs)
 
 | # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
@@ -71,6 +71,7 @@ flowchart LR
 | `4` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/`, `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
 | `5` | `P2` | `Ideas` | Delivery Worker Flathub Linken Pro unlock | Offline-verifiable unlock endpoint for Linux Flathub build (`#191`) |
 | `6` | `P3` | `Ideas` | SEO live IndexNow ping | Commit `site/public/<key>.txt` & configure `INDEXNOW_KEY` (`#210`) |
+| `Done` | `P0` to `P2` | `Done` (`10`) | `10` Consolidated Milestone Cards | Six Regions `< 100 sq mi`, Region Games & L0 to L5, 5 Hubs & Keepers, 30/30 Volunteers, VC 5-Tier Rubric, Guildalf Forum, Brand v5 & CC0, Companion Storefronts, Pylon Credits Tab, TLS 1.2 & `security.txt` |
 
 ## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (Bugs, Errors & Quick Fixes, Ordered `P0` to `P3`)
 
@@ -82,13 +83,14 @@ flowchart LR
 | `4` | `P2` | `Task` | [`#57`](https://github.com/Colorado-Startups/website/issues/57) | Record monthly `$0` AI findability baseline (`/mcp`, `5` keepers) |
 | `5` | `P3` | `Task` | [`#262`](https://github.com/Colorado-Startups/website/issues/262) | Assert `4` Fusion Canyon (`+Greeley`) & `3` Therma Mesa (`+Ignacio`) cities in `colorado-map.spec.ts` |
 | `6` | `P3` | `Task` | [`#263`](https://github.com/Colorado-Startups/website/issues/263) | Sync upstream Brand `brand.json` & `positions/geo.yaml` for `Greeley` & `Ignacio` |
-| `Done` | `Closed` | `History` | [Closed issues](https://github.com/Colorado-Startups/website/issues?q=is%3Aissue+is%3Aclosed) | Completed bug & quick fixes (`#258`, `#225`, `#223`, `#220`, `#219`, `#218`, `#205` to `#215`) |
+| `Done` | `Closed` | `History` | [Closed issues](https://github.com/Colorado-Startups/website/issues?q=is%3Aissue+is%3Aclosed) | Completed bug & quick fixes (`#265` `build.mjs` ramps & shared-border crossings, `#258`, `#225`, `#223`, `#220`, `#219`, `#218`, `#205` to `#215`) |
 
 ## ✅ Shipped Milestones
 
 | Milestone | PRs / Issues | Outcome |
 | --- | --- | --- |
-| Genome Basin (`95 sq mi`) Loop | [`PR #256`](https://github.com/Colorado-Startups/website/pull/256) (`ad04009`) | Expanded Genome Basin to `I-225`, `US-285`, `CO-95` & `W Colfax` (`95 sq mi`, `1.00x` SV, `8` roads) |
+| Aero Plateau (`98 sq mi`) 4-Highway Loop | [`PR #257`](https://github.com/Colorado-Startups/website/pull/257) (`4ebea4e`) | Simplified Aero Plateau to `I-70 · E-470 · I-25 · I-225` (`98 sq mi`, `1.03x` SV, `4` roads) |
+| Genome Basin (`95 sq mi`) Loop & `build.mjs` Fix | [`PR #256`](https://github.com/Colorado-Startups/website/pull/256) (`ad04009`, `#265`) | Expanded Genome Basin to `I-225`, `US-285`, `CO-95` & `W Colfax` (`95 sq mi`, `1.00x` SV, `8` roads) + S1630 ramps & `50 m` shared-border check |
 | Space Peak (`93 sq mi`) Loop | [`PR #259`](https://github.com/Colorado-Startups/website/pull/259) (`a5dfeb7`, closes `#258`) | Smoothed Space Peak loop via Northgate Blvd, CO-83, CO-21 & CO-16 (`93 sq mi`, `0.98x` SV) |
 | README Team & Guildalf Sync | [`PR #261`](https://github.com/Colorado-Startups/website/pull/261) (`7884776`) | Synced `README.md` Team row (`30` seats + `3` keepers) and Guildalf (`communitas`) Worker refs |
 | Therma Mesa (`98 sq mi`) & Ignacio | [`PR #260`](https://github.com/Colorado-Startups/website/pull/260) (`73c9f09`) | Expanded Therma Mesa east of Bayfield to Ignacio (`98 sq mi`, `1.03x` SV, `8` roads) |
