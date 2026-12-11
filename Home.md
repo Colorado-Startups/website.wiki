@@ -57,11 +57,11 @@ flowchart LR
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  F["Features & Improvements"] --> B["Project #13<br/>3 Next · 3 Ideas · Done"]
+  F["Features & Improvements"] --> B["Project #13<br/>3 Next · 3 Ideas · 46 Done"]
   E["Bugs, Errors & Quick Fixes"] --> I["GitHub Issues<br/>6 Open (P0 to P3) · Closed"]
 ```
 
-## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (Features & Improvements, Ordered `P1` to `P3`)
+## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (`52` Items: `6` Active `P1` to `P3` Above `46` `Done`)
 
 | # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
@@ -80,8 +80,8 @@ flowchart LR
 | `2` | `P1` | `Bug` | [`#264`](https://github.com/Colorado-Startups/website/issues/264) | Resolve `3` moderate `css-what` Dependabot alerts (`#6`, `#7`, `#8`) |
 | `3` | `P2` | `Task` | [`#226`](https://github.com/Colorado-Startups/website/issues/226) | Enable DNSSEC on Cloudflare Registrar (`paul`, 1-click) |
 | `4` | `P2` | `Task` | [`#57`](https://github.com/Colorado-Startups/website/issues/57) | Record monthly `$0` AI findability baseline (`/mcp`, `5` keepers) |
-| `5` | `P3` | `Task` | [`#262`](https://github.com/Colorado-Startups/website/issues/262) | Assert all `4` Fusion Canyon core cities in `site/e2e/colorado-map.spec.ts` |
-| `6` | `P3` | `Task` | [`#263`](https://github.com/Colorado-Startups/website/issues/263) | Sync upstream Brand `brand.json` & `positions/geo.yaml` for `4`-city Fusion Canyon |
+| `5` | `P3` | `Task` | [`#262`](https://github.com/Colorado-Startups/website/issues/262) | Assert `4` Fusion Canyon (`+Greeley`) & `3` Therma Mesa (`+Ignacio`) cities in `colorado-map.spec.ts` |
+| `6` | `P3` | `Task` | [`#263`](https://github.com/Colorado-Startups/website/issues/263) | Sync upstream Brand `brand.json` & `positions/geo.yaml` for `Greeley` & `Ignacio` |
 | `Done` | `Closed` | `History` | [Closed issues](https://github.com/Colorado-Startups/website/issues?q=is%3Aissue+is%3Aclosed) | Completed bug & quick fixes (`#258`, `#225`, `#223`, `#220`, `#219`, `#218`, `#205` to `#215`) |
 
 ## ✅ Shipped Milestones
