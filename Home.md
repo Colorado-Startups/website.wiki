@@ -3,9 +3,9 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (52b0de18)"]
-  SITE --> WEB["794 Static Pages + Open Data<br/>/regions/ · /leaderboard/ · /investors/<br/>/ecosystem-canvas/ · /perks/ · /event-calendar/"]
-  SITE --> VOL["29 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
+  HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (9053bbe2)"]
+  SITE --> WEB["Static Site + Open Data<br/>/regions/ · /leaderboard/ · /investors/<br/>/ecosystem-canvas/ · /perks/ · /event-calendar/"]
+  SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
   SITE --> MCP["6 MCP Endpoints<br/>/mcp + 5 Keepers · SEP-2127 · AI Catalog 0.9"]
   SITE --> GEO["GEO + SEO<br/>Markdown for Agents · /llms-full.txt · JSON-LD"]
 ```
@@ -17,17 +17,17 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Live host | [`coloradostartups.org`](https://coloradostartups.org) |
-| Static surface | `794` HTML pages (`/webseidon-app/`, `/guildalf-app/`, `/assistwen-app/` `noindex` previews) + `/data/*.json` CC BY 4.0 feeds |
-| Volunteer track | Option `1` (`8 hr 2 min`, `$0`, zero manual coding, `29/29` seats unified on `/get-involved/apply/`) |
-| Companion apps | `/linken-app/` (`noindex`) · `/webseidon-app/` (`noindex`, `$99`) · `/guildalf-app/` (`noindex`, `$99`) · `/assistwen-app/` (`noindex`, `$99`) |
+| Static surface | Unlisted `/webseidon-app/`, `/guildalf-app/`, `/assistwen-app/` & `/perkules-app/` (`noindex` previews) + `/data/*.json` CC BY 4.0 feeds |
+| Volunteer track | Option `1` (`8 hr 2 min`, `$0`, zero manual coding, `30/30` seats unified on `/get-involved/apply/`) |
+| Companion apps | `/linken-app/` (`noindex`) · `/webseidon-app/` (`noindex`, `$99` Mac & Microsoft stores) · `/guildalf-app/` (`noindex`, `$99` Mac & Microsoft stores) · `/assistwen-app/` (`noindex`, `$99` Mac & Microsoft stores) · `/perkules-app/` (`noindex`, `$99` Mac & Microsoft stores) |
 | Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.75x` to `1.04x` Silicon Valley) |
 | MCP surface | `/mcp` umbrella + `5` keepers (`/mcp/{eventus,resourcus,perkus,ascendus,venturus}`) |
 | AI discovery | `/.well-known/ai-catalog.json` (`0.9`) · `/mcp/*/server-card` (SEP-2127) |
 | Edge AI | Cloudflare Markdown for Agents (`search=yes, ai-input=yes, ai-train=yes`) |
-| Latest PRs | [`#251`](https://github.com/Colorado-Startups/website/pull/251) · [`#248`](https://github.com/Colorado-Startups/website/pull/248) · [`#244`](https://github.com/Colorado-Startups/website/pull/244) · [`#242`](https://github.com/Colorado-Startups/website/pull/242) · [`#241`](https://github.com/Colorado-Startups/website/pull/241) · [`#240`](https://github.com/Colorado-Startups/website/pull/240) |
+| Latest PRs | [`#250`](https://github.com/Colorado-Startups/website/pull/250) · [`#251`](https://github.com/Colorado-Startups/website/pull/251) · [`#248`](https://github.com/Colorado-Startups/website/pull/248) · [`#246`](https://github.com/Colorado-Startups/website/pull/246) · [`#244`](https://github.com/Colorado-Startups/website/pull/244) · [`#242`](https://github.com/Colorado-Startups/website/pull/242) |
 | Extra spend | `$0` |
 
-## 🎓 Volunteer Track (Option 1 + 29 Unified Seats, Live `6b6eb395`)
+## 🎓 Volunteer Track (Option 1 + 30 Unified Seats, Live `9053bbe2`)
 
 | Order | Course | Time | Credential | Link |
 | ---: | --- | ---: | --- | --- |
@@ -36,12 +36,12 @@ flowchart LR
 | `3` | Introduction to MCP Server | `35 min` | Microsoft Learn Module | [Course](https://learn.microsoft.com/en-us/training/modules/mcp-server/) |
 | `4` | Contribute to an open-source project on GitHub | `27 min` | Microsoft Learn Module | [Course](https://learn.microsoft.com/en-us/training/modules/contribute-open-source/) |
 
-| Seat Group | Seats (`29` Total, `0` Mailto) | Intake Path |
+| Seat Group | Seats (`30` Total, `0` Mailto) | Intake Path |
 | --- | --- | --- |
 | Community Captains (`3`) | `LinkedIn Network Captain` (`linkedin-network-captain`), `Slack Basecamp Captain` (`slack-community-lead`), `Statewide Community Captain` (`community-organizer`) | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
 | Regional Connectors (`6`) | `Photon Mountain`, `Space Peak`, `Fusion Canyon`, `Genome Basin`, `Aero Plateau`, `Therma Mesa` | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
 | City Hosts (`15`, `<= 2 words + Host`, `2-3`/region) | Boulder, Denver, Golden · Downtown Springs, North Springs, South Springs · Fort Collins, Loveland, Windsor · Aurora, Glendale · Centennial, Lone Tree · Bayfield, Durango | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
-| Public Repo Maintainers (`5`) | `Events Maintainer` (`events`), `Investors Maintainer` (`investor-leaderboard`), `Resources Maintainer` (`resources`), `Startups Maintainer` (`startup-leaderboard`), `Website Maintainer` (`website`) | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
+| Public Repo Maintainers (`6`) | `Events Maintainer` (`events`), `Investors Maintainer` (`investor-leaderboard`), `Perks Maintainer` (`startup-credits`, `perkules`), `Resources Maintainer` (`resources`), `Startups Maintainer` (`startup-leaderboard`), `Website Maintainer` (`website`) | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
 
 ## 🗺️ Six Regions (< `100 sq mi`, `15d8dd9`)
 
@@ -72,22 +72,24 @@ flowchart LR
 | `2` | `P1` | `Next` | [`#192`](https://github.com/Colorado-Startups/website/issues/192) | Switch Startup Resources data from CC BY 4.0 to CC0 |
 | `3` | `P1` | `Next` | Draft Card | Interactive district HUD (RTS/Civ layer + Guildalf [Board `#30`](https://github.com/orgs/Colorado-Startups/projects/30)) |
 | `4` | `P2` | `Next` | [`#226`](https://github.com/Colorado-Startups/website/issues/226) | Enable DNSSEC on Cloudflare Registrar for `coloradostartups.org` |
-| `5` | `P2` | `Next` | [`#169`](https://github.com/Colorado-Startups/website/issues/169) | Out-of-footprint outposts (Grand Junction Western Slope) & post-launch tracking (`29` unified seats live) |
+| `5` | `P2` | `Next` | [`#169`](https://github.com/Colorado-Startups/website/issues/169) | Out-of-footprint outposts (Grand Junction Western Slope) & post-launch tracking (`30` unified seats live) |
 | `6` | `P2` | `Next` | [`#164`](https://github.com/Colorado-Startups/website/issues/164) | Extend `/leaderboard/nominate/` to 3-yr revenue & funding |
 | `7` | `P2` | `Next` | [`#167`](https://github.com/Colorado-Startups/website/issues/167) | Founder-rated VC leaderboard (7 metrics) |
 | `8` | `P2` | `Next` | [`#57`](https://github.com/Colorado-Startups/website/issues/57) | Measure post-launch AI findability baseline |
-| `9` | `P2` | `Ideas` | [`#243`](https://github.com/Colorado-Startups/website/issues/243) | Enable `/guildalf-app/` checkout links after store approval |
-| `10` | `P2` | `Ideas` | [`#232`](https://github.com/Colorado-Startups/website/issues/232) | Enable `/webseidon-app/` checkout links after store approval |
-| `11` | `P2` | `Ideas` | [`#191`](https://github.com/Colorado-Startups/website/issues/191) | Delivery Worker unlock endpoint for Flathub Linken Pro |
-| `12` | `P3` | `Ideas` | [`#210`](https://github.com/Colorado-Startups/website/issues/210) | Activate live IndexNow ping (`INDEXNOW_KEY`) |
-| `13` | `P3` | `Ideas` | [`#220`](https://github.com/Colorado-Startups/website/issues/220) | Tighten zoomed map circle count lower bound |
+| `9` | `P2` | `Ideas` | [`#232`](https://github.com/Colorado-Startups/website/issues/232) | Enable `/webseidon-app/` checkout links after store approval |
+| `10` | `P2` | `Ideas` | [`#243`](https://github.com/Colorado-Startups/website/issues/243) | Enable `/guildalf-app/` checkout links after store approval |
+| `11` | `P2` | `Ideas` | [`#249`](https://github.com/Colorado-Startups/website/issues/249) | Open `/perkules-app/` checkout links after Mac and Microsoft store listings go live |
+| `12` | `P2` | `Ideas` | [`#191`](https://github.com/Colorado-Startups/website/issues/191) | Delivery Worker unlock endpoint for Flathub Linken Pro |
+| `13` | `P3` | `Ideas` | [`#210`](https://github.com/Colorado-Startups/website/issues/210) | Activate live IndexNow ping (`INDEXNOW_KEY`) |
+| `14` | `P3` | `Ideas` | [`#220`](https://github.com/Colorado-Startups/website/issues/220) | Tighten zoomed map circle count lower bound |
 
 ## ✅ Shipped Milestones
 
 | Milestone | PRs / Issues | Outcome |
 | --- | --- | --- |
+| Perks Maintainer (`30/30`) & `/perkules-app/` | [`PR #250`](https://github.com/Colorado-Startups/website/pull/250) (`9053bbe2`, `#249` Ideas) | Added `Perks Maintainer` (`perks-maintainer`) as `30th` unified apply seat (`1000_applications_roles.sql`), created [`perkules`](https://github.com/Colorado-Startups/perkules) & `perkules-pro`, and shipped unlisted `/perkules-app/` (`$99` Mac & Microsoft Store preview) |
 | Brand `v5.3.2` & `Guildalf` Unification | [`PR #251`](https://github.com/Colorado-Startups/website/pull/251) (`52b0de18`) | Pinned `brand.lock.json` to `v5.3.2` and unified all human-facing `Communitas` keeper copy, Welcome Desk, seat diagram, `/privacy/`, Slack manifest, and `cs-communitas` responses under **Guildalf** while keeping internal `id: communitas` and portraits at `$0` spend (Decision 134) |
-| `/assistwen-app/` Store Page | [`PR #248`](https://github.com/Colorado-Startups/website/pull/248) (`cc95df6f`) | Moved `/mailadriel-app/` to `/assistwen-app/` (`noindex` preview, `$99` Mac & Microsoft Store) per Brand Decision 135 |
+| `/assistwen-app/` Store Page | [`PR #248`](https://github.com/Colorado-Startups/website/pull/248) (`cc95df6f`), [`PR #246`](https://github.com/Colorado-Startups/website/pull/246) (`a9e0343c`) | Added and moved `/mailadriel-app/` to `/assistwen-app/` (`noindex` preview, `$99` Mac & Microsoft Store) per Brand Decision 135 |
 | Brand `v5.2.0` & `/guildalf-app/` | [`PR #244`](https://github.com/Colorado-Startups/website/pull/244) (`a4ef42a3`, `#243` Ideas) | Bumped `brand.lock.json` to `v5.2.0`, added `Guildalf` as card `7` on `/agents/`, and launched unlisted `/guildalf-app/` (`$99` Mac & Microsoft Store preview) |
 | 29 Unified Apply Seats & Short Hosts | [`PR #242`](https://github.com/Colorado-Startups/website/pull/242) (`6b6eb395`) | Shortened all `15` City Hosts to `<= 2 words + Host`, unified `29/29` seats on `/get-involved/apply/` (`0` mailto seats), added `5` Public Repo Maintainers, and applied D1 `0900_applications_roles.sql` (`CASE role` remap) |
 | 23-Seat Hub-and-Spoke Volunteers | [`PR #241`](https://github.com/Colorado-Startups/website/pull/241) (`76c583c9`) | Opened `/get-involved/apply/` & D1 (`0800_applications_roles.sql`) for `Slack Basecamp Captain`, `LinkedIn Network Captain`, all `6` Connectors, and `15` City/Place Hosts (`min 2, max 3`/region) |
