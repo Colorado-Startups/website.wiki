@@ -57,11 +57,11 @@ flowchart LR
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  F["Features & Improvements"] --> B["Project #13<br/>3 Next · 3 Ideas · 46 Done"]
+  F["Features & Improvements"] --> B["Project #13<br/>3 Next · 3 Ideas · 45 Done"]
   E["Bugs, Errors & Quick Fixes"] --> I["GitHub Issues<br/>6 Open (P0 to P3) · Closed"]
 ```
 
-## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (`52` Items: `6` Active `P1` to `P3` Above `46` `Done`)
+## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (`51` Items: `6` Active `P1` to `P3` Above `45` `Done`, `0` Bugs)
 
 | # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
