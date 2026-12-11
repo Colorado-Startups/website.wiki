@@ -61,7 +61,7 @@ flowchart LR
   E["Bugs, Errors & Quick Fixes"] --> I["GitHub Issues<br/>6 Open (P0 to P3) · Closed"]
 ```
 
-## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (`51` Items: `6` Active `P1` to `P3` Above `45` `Done`, `0` Bugs)
+## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (`44` Items: `6` Active `P1` to `P3` Above `38` `Done`, `0` Bugs)
 
 | # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
