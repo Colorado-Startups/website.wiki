@@ -3,7 +3,7 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (a4ef42a3)"]
+  HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (52b0de18)"]
   SITE --> WEB["794 Static Pages + Open Data<br/>/regions/ · /leaderboard/ · /investors/<br/>/ecosystem-canvas/ · /perks/ · /event-calendar/"]
   SITE --> VOL["29 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
   SITE --> MCP["6 MCP Endpoints<br/>/mcp + 5 Keepers · SEP-2127 · AI Catalog 0.9"]
@@ -17,14 +17,14 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Live host | [`coloradostartups.org`](https://coloradostartups.org) |
-| Static surface | `794` HTML pages (`/webseidon-app/` & `/guildalf-app/` `noindex` previews) + `/data/*.json` CC BY 4.0 feeds |
+| Static surface | `794` HTML pages (`/webseidon-app/`, `/guildalf-app/`, `/assistwen-app/` `noindex` previews) + `/data/*.json` CC BY 4.0 feeds |
 | Volunteer track | Option `1` (`8 hr 2 min`, `$0`, zero manual coding, `29/29` seats unified on `/get-involved/apply/`) |
-| Companion apps | `/linken-app/` (`noindex`) · `/webseidon-app/` (`noindex`, `$99` Mac & Microsoft stores) · `/guildalf-app/` (`noindex`, `$99` Mac & Microsoft stores) |
+| Companion apps | `/linken-app/` (`noindex`) · `/webseidon-app/` (`noindex`, `$99`) · `/guildalf-app/` (`noindex`, `$99`) · `/assistwen-app/` (`noindex`, `$99`) |
 | Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.75x` to `1.04x` Silicon Valley) |
 | MCP surface | `/mcp` umbrella + `5` keepers (`/mcp/{eventus,resourcus,perkus,ascendus,venturus}`) |
 | AI discovery | `/.well-known/ai-catalog.json` (`0.9`) · `/mcp/*/server-card` (SEP-2127) |
 | Edge AI | Cloudflare Markdown for Agents (`search=yes, ai-input=yes, ai-train=yes`) |
-| Latest PRs | [`#244`](https://github.com/Colorado-Startups/website/pull/244) · [`#242`](https://github.com/Colorado-Startups/website/pull/242) · [`#241`](https://github.com/Colorado-Startups/website/pull/241) · [`#240`](https://github.com/Colorado-Startups/website/pull/240) · [`#239`](https://github.com/Colorado-Startups/website/pull/239) · [`#238`](https://github.com/Colorado-Startups/website/pull/238) |
+| Latest PRs | [`#251`](https://github.com/Colorado-Startups/website/pull/251) · [`#248`](https://github.com/Colorado-Startups/website/pull/248) · [`#244`](https://github.com/Colorado-Startups/website/pull/244) · [`#242`](https://github.com/Colorado-Startups/website/pull/242) · [`#241`](https://github.com/Colorado-Startups/website/pull/241) · [`#240`](https://github.com/Colorado-Startups/website/pull/240) |
 | Extra spend | `$0` |
 
 ## 🎓 Volunteer Track (Option 1 + 29 Unified Seats, Live `6b6eb395`)
@@ -86,6 +86,8 @@ flowchart LR
 
 | Milestone | PRs / Issues | Outcome |
 | --- | --- | --- |
+| Brand `v5.3.2` & `Guildalf` Unification | [`PR #251`](https://github.com/Colorado-Startups/website/pull/251) (`52b0de18`) | Pinned `brand.lock.json` to `v5.3.2` and unified all human-facing `Communitas` keeper copy, Welcome Desk, seat diagram, `/privacy/`, Slack manifest, and `cs-communitas` responses under **Guildalf** while keeping internal `id: communitas` and portraits at `$0` spend (Decision 134) |
+| `/assistwen-app/` Store Page | [`PR #248`](https://github.com/Colorado-Startups/website/pull/248) (`cc95df6f`) | Moved `/mailadriel-app/` to `/assistwen-app/` (`noindex` preview, `$99` Mac & Microsoft Store) per Brand Decision 135 |
 | Brand `v5.2.0` & `/guildalf-app/` | [`PR #244`](https://github.com/Colorado-Startups/website/pull/244) (`a4ef42a3`, `#243` Ideas) | Bumped `brand.lock.json` to `v5.2.0`, added `Guildalf` as card `7` on `/agents/`, and launched unlisted `/guildalf-app/` (`$99` Mac & Microsoft Store preview) |
 | 29 Unified Apply Seats & Short Hosts | [`PR #242`](https://github.com/Colorado-Startups/website/pull/242) (`6b6eb395`) | Shortened all `15` City Hosts to `<= 2 words + Host`, unified `29/29` seats on `/get-involved/apply/` (`0` mailto seats), added `5` Public Repo Maintainers, and applied D1 `0900_applications_roles.sql` (`CASE role` remap) |
 | 23-Seat Hub-and-Spoke Volunteers | [`PR #241`](https://github.com/Colorado-Startups/website/pull/241) (`76c583c9`) | Opened `/get-involved/apply/` & D1 (`0800_applications_roles.sql`) for `Slack Basecamp Captain`, `LinkedIn Network Captain`, all `6` Connectors, and `15` City/Place Hosts (`min 2, max 3`/region) |
