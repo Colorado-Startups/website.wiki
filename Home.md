@@ -17,7 +17,7 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Live host | [`coloradostartups.org`](https://coloradostartups.org) (`$0` extra spend) |
-| Static & previews | `/data/*.json` (`CC0 1.0`) + unlisted `/linken-app/`, `/webseidon-app/`, `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`noindex`, `$99` Mac & MS stores) |
+| Static & previews | `/data/*.json` (`CC0 1.0`) + `/agents/` (6 live, +Legallas in `brand v5.5.0`) + unlisted `/linken-app/`, `/webseidon-app/`, `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/`, `/legallas-app/` (planned `noindex`, `$99` Mac & MS stores) |
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
 | Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.97x` to `1.03x` Silicon Valley) |
 | MCP & AI surface | `/mcp` umbrella + `5` keepers · `ai-catalog.json` (`0.9`) · `server-card` (`SEP-2127`) · Markdown for Agents |
@@ -57,20 +57,22 @@ flowchart LR
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  F["Features & Improvements"] --> B["Project #13<br/>3 Next · 3 Ideas · 10 Done"]
+  F["Features & Improvements"] --> B["Project #13<br/>4 Next · 4 Ideas · 10 Done"]
   E["Bugs, Errors & Quick Fixes"] --> I["GitHub Issues<br/>6 Open (P0 to P3) · Closed"]
 ```
 
-## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (`16` Visual Cards: `6` Active `P1` to `P3` Above `10` Consolidated `Done`, `0` Bugs)
+## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (`18` Visual Cards: `8` Active `P1` to `P3` Above `10` Consolidated `Done`, `0` Bugs)
 
 | # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
 | `1` | `P1` | `Next` | RTS/Civ interactive district HUD & Region Games layer | Gamification HUD across `6` regions + [Guildalf Board #30](https://github.com/orgs/Colorado-Startups/projects/30) |
-| `2` | `P2` | `Next` | Leaderboard 3-yr customer revenue & capital tracks | D1 nomination extension (migrated from `#164`) |
-| `3` | `P2` | `Next` | Grand Junction Western Slope outpost & seat tracking | Pair Grand Junction with Durango outpost (migrated from `#169`) |
-| `4` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/`, `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
-| `5` | `P2` | `Ideas` | Delivery Worker Flathub Linken Pro unlock | Offline-verifiable unlock endpoint for Linux Flathub build (`#191`) |
-| `6` | `P3` | `Ideas` | SEO live IndexNow ping | Commit `site/public/<key>.txt` & configure `INDEXNOW_KEY` (`#210`) |
+| `2` | `P1` | `Next` | List Legallas on `/agents/` (`brand v5.5.0`) & `/legallas-app/` preview | Pull `brand v5.5.0` (`#278`), publish Legallas on `/agents/`, ship unlisted `/legallas-app/` (`CHECKOUT` closed) |
+| `3` | `P2` | `Next` | Leaderboard 3-yr customer revenue & capital tracks | D1 nomination extension (migrated from `#164`) |
+| `4` | `P2` | `Next` | Grand Junction Western Slope outpost & seat tracking | Pair Grand Junction with Durango outpost (migrated from `#169`) |
+| `5` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/`, `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
+| `6` | `P2` | `Ideas` | Flip `/legallas-app/` `CHECKOUT.mode` to live | Open `$99` Mac App Store & Microsoft Store checkout after store approval |
+| `7` | `P2` | `Ideas` | Delivery Worker Flathub Linken Pro unlock | Offline-verifiable unlock endpoint for Linux Flathub build (`#191`) |
+| `8` | `P3` | `Ideas` | SEO live IndexNow ping | Commit `site/public/<key>.txt` & configure `INDEXNOW_KEY` (`#210`) |
 | `Done` | `P0` to `P2` | `Done` (`10`) | `10` Consolidated Milestone Cards | Six Regions `< 100 sq mi`, Region Games & L0 to L5, 5 Hubs & Keepers, 30/30 Volunteers, VC 5-Tier Rubric, Guildalf Forum, Brand v5 & CC0, Companion Storefronts, Pylon Credits Tab, TLS 1.2 & `security.txt` |
 
 ## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (Bugs, Errors & Quick Fixes, Ordered `P0` to `P3`)
