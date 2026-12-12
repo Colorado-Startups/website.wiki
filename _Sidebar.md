@@ -20,11 +20,12 @@ graph TD
 - [🔌 Connect AI](https://coloradostartups.org/connect/)
 
 ## 🏛️ Ecosystem Hubs & Engines
+- [📅 Events (Calendriel #1)](https://github.com/Colorado-Startups/events/wiki)
+- [📆 Calendriel Engine](https://github.com/Colorado-Startups/calendriel/wiki)
 - [🚀 Startup Leaderboard](https://github.com/Colorado-Startups/startup-leaderboard/wiki)
 - [💎 Investor Leaderboard](https://github.com/Colorado-Startups/investor-leaderboard/wiki)
 - [🏅 Sponsor Leaderboard](https://github.com/Colorado-Startups/sponsor-leaderboard/wiki)
 - [🧔 Leaderbeard Engine](https://github.com/Colorado-Startups/leaderbeard/wiki)
-- [📅 Events](https://github.com/Colorado-Startups/events/wiki)
 - [🧭 Resources](https://github.com/Colorado-Startups/resources/wiki)
 - [🪙 Startup Credits](https://github.com/Colorado-Startups/startup-credits/wiki)
 - [🏰 Guildalf Community](https://github.com/Colorado-Startups/guildalf/wiki)
