@@ -17,11 +17,11 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Live host | [`coloradostartups.org`](https://coloradostartups.org) (`$0` extra spend) |
-| Static & previews | `/data/*.json` (`CC0 1.0`) + `/agents/` (6 live) + unlisted `/linken-app/` (`#282`: `$99` Mac & MS, `$0` Linux OSS `linken`, 14 AI hosts), `/webseidon-app/` (`#270`; MS `9P6PWGXGTVGG`, MCP `io.github.Colorado-Startups/webseidon` active), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/`, `/legallas-app/` (`noindex`) |
+| Static & previews | `/data/*.json` (`CC0 1.0`) + `/agents/` (6 live) + unlisted `/linken-app/` (`#282`: `$99` Mac & MS, `$0` Linux OSS `linken`, 14 AI hosts), `/webseidon-app/` (`#270`; MS `9P6PWGXGTVGG`, MCP `io.github.Colorado-Startups/webseidon` active), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`9N40BR42MJND`), `/legallas-app/`, `/resourzeus-app/` (`#279`, `#286`; MS `9NC58FVRGBF2`, Linux `v1.0.0`) (`noindex`) |
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
 | Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.97x` to `1.03x` Silicon Valley) |
 | MCP & AI surface | `/mcp` umbrella + `5` keepers · `ai-catalog.json` (`0.9`) · `server-card` (`SEP-2127`) · Markdown for Agents |
-| Latest PRs | [`#282`](https://github.com/Colorado-Startups/website/pull/282) (`linken-app` `$99` MoR + `$0` Linux OSS) · [`#270`](https://github.com/Colorado-Startups/website/pull/270) (`webseidon-app`) · [`#268`](https://github.com/Colorado-Startups/website/pull/268) · [`#257`](https://github.com/Colorado-Startups/website/pull/257) (`4ebea4e`) |
+| Latest PRs | [`#286`](https://github.com/Colorado-Startups/website/pull/286) (`resourzeus-app` `9NC58FVRGBF2` + `/mcp/resourcus` titles) · [`#282`](https://github.com/Colorado-Startups/website/pull/282) (`linken-app` `$99` MoR + `$0` Linux OSS) · [`#279`](https://github.com/Colorado-Startups/website/pull/279) (`resourzeus-app`) · [`#270`](https://github.com/Colorado-Startups/website/pull/270) (`webseidon-app`) · [`#268`](https://github.com/Colorado-Startups/website/pull/268) |
 
 ## 🗺️ Six Regions (`< 100 sq mi`, `4ebea4e`)
 
@@ -71,8 +71,9 @@ flowchart LR
 | `4` | `P2` | `Next` | Grand Junction Western Slope outpost & seat tracking | Pair Grand Junction with Durango outpost (migrated from `#169`) |
 | `5` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/` (`9P6PWGXGTVGG`), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
 | `6` | `P2` | `Ideas` | Flip `/legallas-app/` `CHECKOUT.mode` to live | Open `$99` Mac App Store & Microsoft Store checkout after Mac & Microsoft Store approval |
-| `7` | `P3` | `Ideas` | SEO live IndexNow ping | Commit `site/public/<key>.txt` & configure `INDEXNOW_KEY` (`#210`) |
-| `Done` | `P0` to `P2` | `Done` (`13+`) | Consolidated Milestone Cards | Legallas `/agents/` + `/legallas-app/` preview (`#266`, `#267`), Linken App Storefront (`#282`), Calendriel (`/calendriel-app/`, `#269`), Webseidon Storefront (`#268`, `#270`), Six Regions `< 100 sq mi`, Region Games & L0 to L5, 5 Hubs & Keepers, 30/30 Volunteers, VC 5-Tier Rubric, Guildalf Forum, Brand v5 & CC0, Companion Storefronts, Pylon Credits Tab, TLS 1.2 & `security.txt` |
+| `7` | `P1` | `Ideas` | Flip `/resourzeus-app/` `CHECKOUT.mode` to live | Open `$99` checkout after Mac & Microsoft Store (`9NC58FVRGBF2`) certification (`resourzeus-pro#4`) |
+| `8` | `P3` | `Ideas` | SEO live IndexNow ping | Commit `site/public/<key>.txt` & configure `INDEXNOW_KEY` (`#210`) |
+| `Done` | `P0` to `P2` | `Done` (`14+`) | Consolidated Milestone Cards | Resourzeus App (`#279`, `#286`), Legallas `/agents/` + `/legallas-app/` (`#266`, `#267`), Linken App (`#282`), Calendriel (`#269`), Webseidon (`#268`, `#270`), Six Regions `< 100 sq mi`, Region Games & L0 to L5, Hubs & Keepers, 30/30 Volunteers, VC 5-Tier Rubric, Guildalf Forum, Brand v5 & CC0, Companion Storefronts, Pylon Credits Tab, TLS 1.2 & `security.txt` |
 
 ## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (Bugs, Errors & Quick Fixes, Ordered `P0` to `P3`)
 
@@ -98,6 +99,7 @@ flowchart LR
 | Photon Mountain I-70 Bus Loop | [`PR #255`](https://github.com/Colorado-Startups/website/pull/255) (`a1bd813`) | Adjusted Photon Mountain loop to North Broadway and W Colfax (`92 sq mi`, `9` roads) |
 | Fusion Canyon (`98 sq mi`) & Greeley | [`PR #254`](https://github.com/Colorado-Startups/website/pull/254) (`f5a4ae8`) | Expanded Fusion Canyon via `US-34 Bus` and `US-85` to Greeley (`98 sq mi`, `8` roads) & `loadGeo()` sync |
 | Brand `v5.4.0` & Live D1 Investor Tiers | [`PR #253`](https://github.com/Colorado-Startups/website/pull/253) (`d9d07ab`, `#167`) | Published `Assistwen` + `Perkules`, 5-tier VC rating rubric & `/mcp/venturus` D1 aggregation |
+| Resourzeus `/resourzeus-app/` & `/mcp/resourcus` | [`PR #279`](https://github.com/Colorado-Startups/website/pull/279) & [`PR #286`](https://github.com/Colorado-Startups/website/pull/286) | Launched `/resourzeus-app/` (`CHECKOUT = closed`), wired `9NC58FVRGBF2` & Linux `v1.0.0`, added `annotations.title` on `/mcp/resourcus` |
 | Perkules `/perks/` + `/perkules-app/` Store Wiring | [`PR #281`](https://github.com/Colorado-Startups/website/pull/281) & [`PR #284`](https://github.com/Colorado-Startups/website/pull/284) | Aligned 47 programs (`/mcp/perkus`), wired Microsoft Store `9N40BR42MJND` & Linux `desktop-v1.0.0` (kept `closed` pending `perkules-pro#3/#4`) |
 | Linken App `/linken-app/` Alignment | [`PR #282`](https://github.com/Colorado-Startups/website/pull/282) | Aligned `/linken-app/` to Store-only `$99` Mac & Microsoft Store (15% MoR), `$0` Linux OSS (`linken`), `14` AI hosts, `3`-Adventure HUD, and `4`-Step Quests |
 | `CC0 1.0` Data, `30` Unified Seats & 5-Tab IA | `PR #229` to `PR #252` | Switched `/data/*.json` to `CC0 1.0`, unified `30` seats (`0` mailto), launched Guildalf forum & `5` keepers |
