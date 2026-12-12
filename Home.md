@@ -17,7 +17,7 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Live host | [`coloradostartups.org`](https://coloradostartups.org) (`$0` extra spend) |
-| Static & previews | `/data/*.json` (`CC0 1.0`) + `/agents/` (6 live) + unlisted `/linken-app/` (`#282`: `$99` Mac & MS, `$0` Linux OSS `linken`, 14 AI hosts), `/webseidon-app/` (`#270`), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/`, `/legallas-app/` (`noindex`) |
+| Static & previews | `/data/*.json` (`CC0 1.0`) + `/agents/` (6 live) + unlisted `/linken-app/` (`#282`: `$99` Mac & MS, `$0` Linux OSS `linken`, 14 AI hosts), `/webseidon-app/` (`#270`; MS `9P6PWGXGTVGG`, MCP `io.github.Colorado-Startups/webseidon` active), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/`, `/legallas-app/` (`noindex`) |
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
 | Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.97x` to `1.03x` Silicon Valley) |
 | MCP & AI surface | `/mcp` umbrella + `5` keepers · `ai-catalog.json` (`0.9`) · `server-card` (`SEP-2127`) · Markdown for Agents |
@@ -69,7 +69,7 @@ flowchart LR
 | `2` | `P1` | `Next` | RTS/Civ interactive district HUD & Region Games layer | Gamification HUD across `6` regions + [Guildalf Board #30](https://github.com/orgs/Colorado-Startups/projects/30) |
 | `3` | `P2` | `Next` | Leaderboard 3-yr customer revenue & capital tracks | D1 nomination extension (migrated from `#164`) |
 | `4` | `P2` | `Next` | Grand Junction Western Slope outpost & seat tracking | Pair Grand Junction with Durango outpost (migrated from `#169`) |
-| `5` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/`, `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
+| `5` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/` (`9P6PWGXGTVGG`), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
 | `6` | `P2` | `Ideas` | Flip `/legallas-app/` `CHECKOUT.mode` to live | Open `$99` Mac App Store & Microsoft Store checkout after Mac & Microsoft Store approval |
 | `7` | `P3` | `Ideas` | SEO live IndexNow ping | Commit `site/public/<key>.txt` & configure `INDEXNOW_KEY` (`#210`) |
 | `Done` | `P0` to `P2` | `Done` (`13+`) | Consolidated Milestone Cards | Legallas `/agents/` + `/legallas-app/` preview (`#266`, `#267`), Linken App Storefront (`#282`), Calendriel (`/calendriel-app/`, `#269`), Webseidon Storefront (`#268`, `#270`), Six Regions `< 100 sq mi`, Region Games & L0 to L5, 5 Hubs & Keepers, 30/30 Volunteers, VC 5-Tier Rubric, Guildalf Forum, Brand v5 & CC0, Companion Storefronts, Pylon Credits Tab, TLS 1.2 & `security.txt` |
