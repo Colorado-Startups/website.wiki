@@ -6,7 +6,7 @@ flowchart LR
   HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (4ebea4e)"]
   SITE --> WEB["Static Site + Open Data<br/>/regions/ · /leaderboard/ · /investors/<br/>/ecosystem-canvas/ · /perks/ · /event-calendar/"]
   SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
-  SITE --> MCP["6 MCP Endpoints<br/>/mcp + 5 Keepers · SEP-2127 · AI Catalog 0.9"]
+  SITE --> MCP["9 MCP Endpoints<br/>/mcp + 8 Keepers · SEP-2127 · AI Catalog 0.9"]
   SITE --> GEO["GEO + SEO<br/>Markdown for Agents · /llms-full.txt · JSON-LD"]
 ```
 
@@ -17,11 +17,11 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Live host | [`coloradostartups.org`](https://coloradostartups.org) (`$0` extra spend) |
-| Static & previews | `/data/*.json` (`CC0 1.0`) + `/agents/` (6 live) + unlisted `/linken-app/` (`#282`: `$99` Mac & MS, `$0` Linux OSS `linken`, 14 AI hosts), `/webseidon-app/` (`#270`; MS `9P6PWGXGTVGG`, MCP `io.github.Colorado-Startups/webseidon` active), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`9N40BR42MJND`), `/legallas-app/`, `/resourzeus-app/` (`#279`, `#286`; MS `9NC58FVRGBF2`, Linux `v1.0.0`) (`noindex`) |
+| Static & previews | `/data/*.json` (`CC0 1.0`) + `/agents/` + `/leaderbeard-app/` (`#283`, MS `9P7JGK30560N`, Linux `v1.0.0`), `/sponsor-leaderboard/` (`#278`), `/linken-app/` (`#282`: `$99` Mac & MS, `$0` Linux OSS `linken`, 14 AI hosts), `/webseidon-app/` (`#270`; MS `9P6PWGXGTVGG`, MCP `io.github.Colorado-Startups/webseidon` active), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`9N40BR42MJND`), `/legallas-app/`, `/resourzeus-app/` (`#279`, `#286`; MS `9NC58FVRGBF2`, Linux `v1.0.0`) (`noindex`) |
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
 | Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.97x` to `1.03x` Silicon Valley) |
-| MCP & AI surface | `/mcp` umbrella + `5` keepers · `ai-catalog.json` (`0.9`) · `server-card` (`SEP-2127`) · Markdown for Agents |
-| Latest PRs | [`#286`](https://github.com/Colorado-Startups/website/pull/286) (`resourzeus-app` `9NC58FVRGBF2` + `/mcp/resourcus` titles) · [`#282`](https://github.com/Colorado-Startups/website/pull/282) (`linken-app` `$99` MoR + `$0` Linux OSS) · [`#279`](https://github.com/Colorado-Startups/website/pull/279) (`resourzeus-app`) · [`#270`](https://github.com/Colorado-Startups/website/pull/270) (`webseidon-app`) · [`#268`](https://github.com/Colorado-Startups/website/pull/268) |
+| MCP & AI surface | `/mcp` umbrella + `8` named endpoints (`eventus`, `resourcus`, `perkus`, `ascendus`, `venturus`, `sponsorus`, `calendriel`, `leaderbeard`) · `ai-catalog.json` (`0.9`) · `server-card` (`SEP-2127`) |
+| Latest PRs | [`#286`](https://github.com/Colorado-Startups/website/pull/286) (`resourzeus-app`) · [`#283`](https://github.com/Colorado-Startups/website/pull/283) (`leaderbeard-app` + `/mcp/leaderbeard` `1.0.1`) · [`#282`](https://github.com/Colorado-Startups/website/pull/282) (`linken-app`) · [`#279`](https://github.com/Colorado-Startups/website/pull/279) · [`#278`](https://github.com/Colorado-Startups/website/pull/278) (`sponsor-leaderboard`) · [`#270`](https://github.com/Colorado-Startups/website/pull/270) · [`#268`](https://github.com/Colorado-Startups/website/pull/268) |
 
 ## 🗺️ Six Regions (`< 100 sq mi`, `4ebea4e`)
 
@@ -49,19 +49,22 @@ flowchart LR
 | Eventus | `/mcp/eventus` | [`Colorado-Startups/events`](https://github.com/Colorado-Startups/events) | Startup events & 3-calendar ICS feeds |
 | Resourcus | `/mcp/resourcus` | [`Colorado-Startups/resources`](https://github.com/Colorado-Startups/resources) | 10-category resources & founder paths |
 | Perkus | `/mcp/perkus` | [`Colorado-Startups/startup-credits`](https://github.com/Colorado-Startups/startup-credits) | Startup credits, perks & trap checks |
-| Ascendus | `/mcp/ascendus` | [`Colorado-Startups/startup-leaderboard`](https://github.com/Colorado-Startups/startup-leaderboard) | Colorado startup profiles & Fan Favorites |
-| Venturus | `/mcp/venturus` | [`Colorado-Startups/investor-leaderboard`](https://github.com/Colorado-Startups/investor-leaderboard) | Colorado investors & Fan Favorites |
+| Ascendus | `/mcp/ascendus` | [`Colorado-Startups/startup-leaderboard`](https://github.com/Colorado-Startups/startup-leaderboard) | Colorado startup profiles & Startup Karma |
+| Venturus | `/mcp/venturus` | [`Colorado-Startups/investor-leaderboard`](https://github.com/Colorado-Startups/investor-leaderboard) | Colorado investors & Investor Karma |
+| Sponsorus | `/mcp/sponsorus` | [`Colorado-Startups/sponsor-leaderboard`](https://github.com/Colorado-Startups/sponsor-leaderboard) | Colorado sponsors & Impact Karma |
+| Leaderbeard | `/mcp/leaderbeard` | [`Colorado-Startups/leaderbeard`](https://github.com/Colorado-Startups/leaderbeard) | Unified Startup, Investor & Sponsor directory, Proof status & Karma |
+| Calendriel | `/mcp/calendriel` | [`Colorado-Startups/events`](https://github.com/Colorado-Startups/events) | Synced Colorado ecosystem events calendar |
 
 ## 🧭 Work Routing
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  F["Features & Improvements"] --> B["Project #13<br/>5 Next · 3 Ideas · Done"]
-  E["Bugs, Errors & Quick Fixes"] --> I["GitHub Issues<br/>5 Open (P2 to P3) · Closed"]
+  F["Features & Improvements"] --> B["Project #13<br/>9 Next · 4 Ideas · 18 Done"]
+  E["Bugs, Errors & Quick Fixes"] --> I["GitHub Issues<br/>Open (P0 to P3) · Closed"]
 ```
 
-## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (Active `P1` to `P3` Above Consolidated `Done`)
+## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (Active `P0` to `P3` Above Consolidated `Done`)
 
 | # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
@@ -72,8 +75,9 @@ flowchart LR
 | `5` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/` (`9P6PWGXGTVGG`), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
 | `6` | `P2` | `Ideas` | Flip `/legallas-app/` `CHECKOUT.mode` to live | Open `$99` Mac App Store & Microsoft Store checkout after Mac & Microsoft Store approval |
 | `7` | `P1` | `Ideas` | Flip `/resourzeus-app/` `CHECKOUT.mode` to live | Open `$99` checkout after Mac & Microsoft Store (`9NC58FVRGBF2`) certification (`resourzeus-pro#4`) |
-| `8` | `P3` | `Ideas` | SEO live IndexNow ping | Commit `site/public/<key>.txt` & configure `INDEXNOW_KEY` (`#210`) |
-| `Done` | `P0` to `P2` | `Done` (`14+`) | Consolidated Milestone Cards | Resourzeus App (`#279`, `#286`), Legallas `/agents/` + `/legallas-app/` (`#266`, `#267`), Linken App (`#282`), Calendriel (`#269`), Webseidon (`#268`, `#270`), Six Regions `< 100 sq mi`, Region Games & L0 to L5, Hubs & Keepers, 30/30 Volunteers, VC 5-Tier Rubric, Guildalf Forum, Brand v5 & CC0, Companion Storefronts, Pylon Credits Tab, TLS 1.2 & `security.txt` |
+| `8` | `P2` | `Next` | [`#290`](https://github.com/Colorado-Startups/website/issues/290) | Open `/leaderbeard-app/` checkout & Store URLs after Mac + Microsoft (`9P7JGK30560N`) approval |
+| `9` | `P3` | `Ideas` | SEO live IndexNow ping | Commit `site/public/<key>.txt` & configure `INDEXNOW_KEY` (`#210`) |
+| `Done` | `P0` to `P2` | `Done` (`15+`) | Consolidated Milestone Cards | Leaderbeard App + `/mcp/leaderbeard` (`#283`), Sponsor Leaderboard + `/mcp/sponsorus` (`#275`/`#278`), Resourzeus App (`#279`, `#286`), Legallas `/agents/` + `/legallas-app/` (`#266`, `#267`), Linken App (`#282`), Calendriel (`#269`), Webseidon (`#268`, `#270`), Six Regions `< 100 sq mi`, Region Games & L0 to L5, Hubs & Keepers, 30/30 Volunteers, VC 5-Tier Rubric, Guildalf Forum, Brand v5 & CC0, Companion Storefronts, Pylon Credits Tab, TLS 1.2 & `security.txt` |
 
 ## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (Bugs, Errors & Quick Fixes, Ordered `P0` to `P3`)
 
@@ -102,6 +106,8 @@ flowchart LR
 | Resourzeus `/resourzeus-app/` & `/mcp/resourcus` | [`PR #279`](https://github.com/Colorado-Startups/website/pull/279) & [`PR #286`](https://github.com/Colorado-Startups/website/pull/286) | Launched `/resourzeus-app/` (`CHECKOUT = closed`), wired `9NC58FVRGBF2` & Linux `v1.0.0`, added `annotations.title` on `/mcp/resourcus` |
 | Perkules `/perks/` + `/perkules-app/` Store Wiring | [`PR #281`](https://github.com/Colorado-Startups/website/pull/281) & [`PR #284`](https://github.com/Colorado-Startups/website/pull/284) | Aligned 47 programs (`/mcp/perkus`), wired Microsoft Store `9N40BR42MJND` & Linux `desktop-v1.0.0` (kept `closed` pending `perkules-pro#3/#4`) |
 | Linken App `/linken-app/` Alignment | [`PR #282`](https://github.com/Colorado-Startups/website/pull/282) | Aligned `/linken-app/` to Store-only `$99` Mac & Microsoft Store (15% MoR), `$0` Linux OSS (`linken`), `14` AI hosts, `3`-Adventure HUD, and `4`-Step Quests |
+| Leaderbeard `/leaderbeard-app/` & `/mcp/leaderbeard` | [`PR #283`](https://github.com/Colorado-Startups/website/pull/283) | Added `/leaderbeard-app/` preview (`9P7JGK30560N`), unified `5`-tool `/mcp/leaderbeard` (`1.0.1`), and investor slug/route fixes |
+| Sponsor Leaderboard `/sponsor-leaderboard/` | [`PR #278`](https://github.com/Colorado-Startups/website/pull/278) (`#275`) | Published Core-Register Sponsor Hub, `14` verified Colorado sponsors, and dual-spec `/mcp/sponsorus` keeper |
 | `CC0 1.0` Data, `30` Unified Seats & 5-Tab IA | `PR #229` to `PR #252` | Switched `/data/*.json` to `CC0 1.0`, unified `30` seats (`0` mailto), launched Guildalf forum & `5` keepers |
 
 ## 📚 Canonical Docs
