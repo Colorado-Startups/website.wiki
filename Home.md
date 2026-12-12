@@ -17,11 +17,11 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Live host | [`coloradostartups.org`](https://coloradostartups.org) (`$0` extra spend) |
-| Static & previews | `/data/*.json` (`CC0 1.0`) + `/agents/` (6 live, +Legallas in `brand v5.5.0`) + unlisted `/linken-app/`, `/webseidon-app/`, `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/`, `/legallas-app/` (planned `noindex`, `$99` Mac & MS stores) |
+| Static & previews | `/data/*.json` (`CC0 1.0`) + `/agents/` (6 live) + unlisted `/linken-app/`, `/webseidon-app/` (updated [`PR #270`](https://github.com/Colorado-Startups/website/pull/270) with Free Linux + 3D Studio under `#free`), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/`, `/legallas-app/` (`noindex`, `$99` Mac & MS stores) |
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
 | Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.97x` to `1.03x` Silicon Valley) |
 | MCP & AI surface | `/mcp` umbrella + `5` keepers · `ai-catalog.json` (`0.9`) · `server-card` (`SEP-2127`) · Markdown for Agents |
-| Latest PRs | [`#257`](https://github.com/Colorado-Startups/website/pull/257) (`4ebea4e`) · [`#256`](https://github.com/Colorado-Startups/website/pull/256) (`ad04009`) · [`#259`](https://github.com/Colorado-Startups/website/pull/259) (`a5dfeb7`) · [`#261`](https://github.com/Colorado-Startups/website/pull/261) (`7884776`) · [`#260`](https://github.com/Colorado-Startups/website/pull/260) (`73c9f09`) · [`#255`](https://github.com/Colorado-Startups/website/pull/255) (`a1bd813`) · [`#254`](https://github.com/Colorado-Startups/website/pull/254) (`f5a4ae8`) |
+| Latest PRs | [`#270`](https://github.com/Colorado-Startups/website/pull/270) (`webseidon-app` Linux + 3D Studio) · [`#268`](https://github.com/Colorado-Startups/website/pull/268) (`css-what` + `.webseidon/harbor.json`, closes `#264` & `#161`) · [`#257`](https://github.com/Colorado-Startups/website/pull/257) (`4ebea4e`) · [`#256`](https://github.com/Colorado-Startups/website/pull/256) (`ad04009`) |
 
 ## 🗺️ Six Regions (`< 100 sq mi`, `4ebea4e`)
 
@@ -73,19 +73,19 @@ flowchart LR
 | `6` | `P2` | `Ideas` | Flip `/legallas-app/` `CHECKOUT.mode` to live | Open `$99` Mac App Store & Microsoft Store checkout after store approval |
 | `7` | `P2` | `Ideas` | Delivery Worker Flathub Linken Pro unlock | Offline-verifiable unlock endpoint for Linux Flathub build (`#191`) |
 | `8` | `P3` | `Ideas` | SEO live IndexNow ping | Commit `site/public/<key>.txt` & configure `INDEXNOW_KEY` (`#210`) |
-| `Done` | `P0` to `P2` | `Done` (`10`) | `10` Consolidated Milestone Cards | Six Regions `< 100 sq mi`, Region Games & L0 to L5, 5 Hubs & Keepers, 30/30 Volunteers, VC 5-Tier Rubric, Guildalf Forum, Brand v5 & CC0, Companion Storefronts, Pylon Credits Tab, TLS 1.2 & `security.txt` |
+| `Done` | `P0` to `P2` | `Done` (`11`) | `11` Consolidated Milestone Cards | Webseidon Storefront (#268, #270), Six Regions `< 100 sq mi`, Region Games & L0 to L5, 5 Hubs & Keepers, 30/30 Volunteers, VC 5-Tier Rubric, Guildalf Forum, Brand v5 & CC0, Companion Storefronts, Pylon Credits Tab, TLS 1.2 & `security.txt` |
 
 ## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (Bugs, Errors & Quick Fixes, Ordered `P0` to `P3`)
 
 | # | Priority | Type | Issue | Fix |
 | ---: | :---: | :---: | --- | --- |
-| `1` | `P0` | `Bug` | [`#161`](https://github.com/Colorado-Startups/website/issues/161) | Bring `/leaderboard/` mobile LCP from `4.19 s` to `<= 2.5 s` |
-| `2` | `P1` | `Bug` | [`#264`](https://github.com/Colorado-Startups/website/issues/264) | Resolve `3` moderate `css-what` Dependabot alerts (`#6`, `#7`, `#8`) |
+| `1` | `P1` | `Done` | [`#161`](https://github.com/Colorado-Startups/website/issues/161) | Fixed in [`PR #268`](https://github.com/Colorado-Startups/website/pull/268): deferred `/leaderboard/` LCP map CSS + `inlineStylesheets: "always"` |
+| `2` | `P1` | `Done` | [`#264`](https://github.com/Colorado-Startups/website/issues/264) | Fixed in [`PR #268`](https://github.com/Colorado-Startups/website/pull/268): resolved `css-what` `8.1.0` Dependabot alerts |
 | `3` | `P2` | `Task` | [`#226`](https://github.com/Colorado-Startups/website/issues/226) | Enable DNSSEC on Cloudflare Registrar (`paul`, 1-click) |
 | `4` | `P2` | `Task` | [`#57`](https://github.com/Colorado-Startups/website/issues/57) | Record monthly `$0` AI findability baseline (`/mcp`, `5` keepers) |
 | `5` | `P3` | `Task` | [`#262`](https://github.com/Colorado-Startups/website/issues/262) | Assert `4` Fusion Canyon (`+Greeley`) & `3` Therma Mesa (`+Ignacio`) cities in `colorado-map.spec.ts` |
 | `6` | `P3` | `Task` | [`#263`](https://github.com/Colorado-Startups/website/issues/263) | Sync upstream Brand `brand.json` & `positions/geo.yaml` for `Greeley` & `Ignacio` |
-| `Done` | `Closed` | `History` | [Closed issues](https://github.com/Colorado-Startups/website/issues?q=is%3Aissue+is%3Aclosed) | Completed bug & quick fixes (`#265` `build.mjs` ramps & shared-border crossings, `#258`, `#225`, `#223`, `#220`, `#219`, `#218`, `#205` to `#215`) |
+| `Done` | `Closed` | `History` | [Closed issues](https://github.com/Colorado-Startups/website/issues?q=is%3Aissue+is%3Aclosed) | Completed bug & quick fixes (`#161`, `#264`, `#265`, `#258`, `#225`, `#223`, `#220`, `#219`, `#218`, `#205` to `#215`) |
 
 ## ✅ Shipped Milestones
 
