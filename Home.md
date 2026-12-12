@@ -67,13 +67,12 @@ flowchart LR
 | ---: | :---: | --- | --- | --- |
 | `1` | `P1` | `Next` | Linken App live Store URLs (`/linken-app/`) | Add live Mac App Store & Microsoft Store URLs once [`linken-pro#75`](https://github.com/Colorado-Startups/linken-pro/issues/75) clears (`$0` Linux OSS points to `Colorado-Startups/linken/releases/latest`) |
 | `2` | `P1` | `Next` | RTS/Civ interactive district HUD & Region Games layer | Gamification HUD across `6` regions + [Guildalf Board #30](https://github.com/orgs/Colorado-Startups/projects/30) |
-| `3` | `P1` | `Next` | List Legallas on `/agents/` (`brand v5.5.0`) & `/legallas-app/` preview | Pull `brand v5.5.0` (`#278`), publish Legallas on `/agents/`, ship unlisted `/legallas-app/` (`CHECKOUT` closed) |
-| `4` | `P2` | `Next` | Leaderboard 3-yr customer revenue & capital tracks | D1 nomination extension (migrated from `#164`) |
-| `5` | `P2` | `Next` | Grand Junction Western Slope outpost & seat tracking | Pair Grand Junction with Durango outpost (migrated from `#169`) |
-| `6` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/`, `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
-| `7` | `P2` | `Ideas` | Flip `/legallas-app/` `CHECKOUT.mode` to live | Open `$99` Mac App Store & Microsoft Store checkout after store approval |
-| `8` | `P3` | `Ideas` | SEO live IndexNow ping | Commit `site/public/<key>.txt` & configure `INDEXNOW_KEY` (`#210`) |
-| `Done` | `P0` to `P2` | `Done` (`12+`) | Consolidated Milestone Cards | Linken App Storefront (`#282`), Calendriel (`/calendriel-app/`, `#269`), Webseidon Storefront (`#268`, `#270`), Six Regions `< 100 sq mi`, Region Games & L0 to L5, 5 Hubs & Keepers, 30/30 Volunteers, VC 5-Tier Rubric, Guildalf Forum, Brand v5 & CC0, Companion Storefronts, Pylon Credits Tab, TLS 1.2 & `security.txt` |
+| `3` | `P2` | `Next` | Leaderboard 3-yr customer revenue & capital tracks | D1 nomination extension (migrated from `#164`) |
+| `4` | `P2` | `Next` | Grand Junction Western Slope outpost & seat tracking | Pair Grand Junction with Durango outpost (migrated from `#169`) |
+| `5` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/`, `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
+| `6` | `P2` | `Ideas` | Flip `/legallas-app/` `CHECKOUT.mode` to live | Open `$99` Mac App Store & Microsoft Store checkout after Mac & Microsoft Store approval |
+| `7` | `P3` | `Ideas` | SEO live IndexNow ping | Commit `site/public/<key>.txt` & configure `INDEXNOW_KEY` (`#210`) |
+| `Done` | `P0` to `P2` | `Done` (`13+`) | Consolidated Milestone Cards | Legallas `/agents/` + `/legallas-app/` preview (`#266`, `#267`), Linken App Storefront (`#282`), Calendriel (`/calendriel-app/`, `#269`), Webseidon Storefront (`#268`, `#270`), Six Regions `< 100 sq mi`, Region Games & L0 to L5, 5 Hubs & Keepers, 30/30 Volunteers, VC 5-Tier Rubric, Guildalf Forum, Brand v5 & CC0, Companion Storefronts, Pylon Credits Tab, TLS 1.2 & `security.txt` |
 
 ## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (Bugs, Errors & Quick Fixes, Ordered `P0` to `P3`)
 
