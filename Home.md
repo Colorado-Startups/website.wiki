@@ -3,11 +3,11 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["5 Public Hubs + 6 Regions (&lt; 100 sq mi)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (4ebea4e)"]
-  SITE --> WEB["Static Site + Open Data<br/>/regions/ · /leaderboard/ · /investors/<br/>/ecosystem-canvas/ · /perks/ · /event-calendar/"]
+  HUB["10 Surfaces x 7 Live Sites (70/70)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (b8b60f5)"]
+  SITE --> WEB["Static Site + Open Data<br/>/regions/ · /leaderboard/ · /investors/<br/>/mentors/ · /ecosystem-canvas/ · /map/"]
   SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
-  SITE --> MCP["9 MCP Endpoints<br/>/mcp + 8 Keepers · SEP-2127 · AI Catalog 0.9"]
-  SITE --> GEO["GEO + SEO<br/>Markdown for Agents · /llms-full.txt · JSON-LD"]
+  SITE --> MCP["10 MCP Endpoints<br/>/mcp + 9 Keepers · SEP-2127 · AI Catalog 0.9"]
+  SITE --> GEO["GEO + Webseidon Copy Engine<br/>@cs/webseidon/copy · 3D Map · /llms-full.txt"]
 ```
 
 [![Map of Colorado with six regions under 100 sq mi](https://coloradostartups.org/maps/colorado.svg?v=6-regions)](https://coloradostartups.org/regions/)
@@ -16,23 +16,24 @@ flowchart LR
 
 | Metric | State |
 | --- | --- |
-| Live host | [`coloradostartups.org`](https://coloradostartups.org) (`$0` extra spend) |
-| Static & previews | `/data/*.json` (`CC0 1.0`) + `/agents/` + `/calendriel-app/` (`#269`), `/leaderbeard-app/` (`#283`, MS `9P7JGK30560N`, Linux `v1.0.0`), `/sponsor-leaderboard/` (`#278`), `/linken-app/` (`#282`: `$99` Mac & MS, `$0` Linux OSS `linken`, 14 AI hosts), `/webseidon-app/` (`#270`; MS `9P6PWGXGTVGG`, MCP `io.github.Colorado-Startups/webseidon` active), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`9N40BR42MJND`), `/legallas-app/`, `/resourzeus-app/` (`#279`, `#286`; MS `9NC58FVRGBF2`, Linux `v1.0.0`) (`noindex`) |
+| Live network | [`coloradostartups.org`](https://coloradostartups.org) + `6` regional `.co` Workers (`70/70` contract surfaces passing, `$0` extra spend) |
+| Live data (`CC0 1.0`) | `115` Startups · `42` Investors · `14` Sponsors · `14` Mentors · `516` Resources · `69` Upcoming Events (`/data/*.json`) |
+| 3D Map & Copy Engine | `@cs/webseidon/map` (real-address pins, Denver split, inside vs closest-boundary surrounding) + `@cs/webseidon/copy` (`auditCopy` + `tightenCopy`) |
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
 | Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.97x` to `1.03x` Silicon Valley) |
-| MCP & AI surface | `/mcp` umbrella + `8` named endpoints (`eventus`, `resourcus`, `perkus`, `ascendus`, `venturus`, `sponsorus`, `calendriel`, `leaderbeard`) · `ai-catalog.json` (`0.9`) · `server-card` (`SEP-2127`) · Markdown for Agents |
-| Latest PRs | [`#289`](https://github.com/Colorado-Startups/website/pull/289) (`linken-app` `releases/latest`) · [`#286`](https://github.com/Colorado-Startups/website/pull/286) (`resourzeus-app`) · [`#285`](https://github.com/Colorado-Startups/website/pull/285) (`sync-hub.mjs` zero-PAT Pages sync) · [`#283`](https://github.com/Colorado-Startups/website/pull/283) (`leaderbeard-app` + `/mcp/leaderbeard` `1.0.1`) · [`#282`](https://github.com/Colorado-Startups/website/pull/282) (`linken-app`) · [`#280`](https://github.com/Colorado-Startups/website/pull/280) (`Calendriel` on `/agents/`) · [`#279`](https://github.com/Colorado-Startups/website/pull/279) · [`#278`](https://github.com/Colorado-Startups/website/pull/278) (`sponsor-leaderboard`) · [`#270`](https://github.com/Colorado-Startups/website/pull/270) · [`#268`](https://github.com/Colorado-Startups/website/pull/268) |
+| MCP & AI surface | `/mcp` umbrella + `9` named endpoints (`eventus`, `resourcus`, `perkus`, `ascendus`, `venturus`, `sponsorus`, `mentorus`, `calendriel`, `leaderbeard`) · `ai-catalog.json` (`0.9`) · `server-card` (`SEP-2127`) · Markdown for Agents |
+| Latest PRs | [`#311`](https://github.com/Colorado-Startups/website/pull/311) (`70/70` baseline) · [`#309`](https://github.com/Colorado-Startups/website/pull/309) (geo pipeline, Denver split, Mentors/Mentorus, Past-Year metrics, `@cs/webseidon/copy`) · [`#308`](https://github.com/Colorado-Startups/website/pull/308) · [`#307`](https://github.com/Colorado-Startups/website/pull/307) · [`#289`](https://github.com/Colorado-Startups/website/pull/289) |
 
-## 🗺️ Six Regions (`< 100 sq mi`, `4ebea4e`)
+## 🗺️ Six Regions (`< 100 sq mi`, Live Region Games)
 
-| Region | Area | Span | vs Silicon Valley | Roads | Scale (10 sq mi/▇) | Core Cities | Live Surface |
-| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
-| Photon Mountain | `92 sq mi` | `27.3 mi` | `0.97x` | `9` | `▇▇▇▇▇▇▇▇▇` | Boulder, Golden, Arvada, Denver | [`/regions/photon-mountain/`](https://coloradostartups.org/regions/photon-mountain/) · [`photonmountain.co`](https://photonmountain.co) |
-| Space Peak | `93 sq mi` | `22.7 mi` | `0.98x` | `5` | `▇▇▇▇▇▇▇▇▇` | Colorado Springs, Fountain | [`/regions/space-peak/`](https://coloradostartups.org/regions/space-peak/) · [`spacepeak.co`](https://spacepeak.co) |
-| Genome Basin | `95 sq mi` | `14.6 mi` | `1.00x` | `8` | `▇▇▇▇▇▇▇▇▇▇` | Aurora, Glendale, Cherry Hills Village | [`/regions/genome-basin/`](https://coloradostartups.org/regions/genome-basin/) · [`genomebasin.co`](https://genomebasin.co) |
-| Aero Plateau | `98 sq mi` | `15.5 mi` | `1.03x` | `4` | `▇▇▇▇▇▇▇▇▇▇` | Centennial, Lone Tree, Greenwood Village | [`/regions/aero-plateau/`](https://coloradostartups.org/regions/aero-plateau/) · [`aeroplateau.co`](https://aeroplateau.co) |
-| Fusion Canyon | `98 sq mi` | `24.9 mi` | `1.03x` | `8` | `▇▇▇▇▇▇▇▇▇▇` | Fort Collins, Loveland, Windsor, Greeley | [`/regions/fusion-canyon/`](https://coloradostartups.org/regions/fusion-canyon/) · [`fusioncanyon.co`](https://fusioncanyon.co) |
-| Therma Mesa | `98 sq mi` | `21.8 mi` | `1.03x` | `8` | `▇▇▇▇▇▇▇▇▇▇` | Durango, Bayfield, Ignacio | [`/regions/therma-mesa/`](https://coloradostartups.org/regions/therma-mesa/) · [`thermamesa.co`](https://thermamesa.co) |
+| Rank | Region | Area / Span / Roads | Core Cities | Score & Counts (`S · I · Sp · M · E · R`) | Live Surface |
+| :---: | --- | --- | --- | --- | --- |
+| `#1` | Photon Mountain | `92 sq mi · 27.3 mi · 9 roads` | Boulder, Golden, Arvada, Denver (West) | `358` (`69S · 47I · 5Sp · 7M · 12E · 230R`) | [`photonmountain.co`](https://photonmountain.co) |
+| `#2` | Genome Basin | `95 sq mi · 14.6 mi · 8 roads` | Aurora, Glendale, Cherry Hills Village, Denver (East/South) | `72` (`15S · 7I · 3Sp · 1M · 29E · 21R`) | [`genomebasin.co`](https://genomebasin.co) |
+| `#3` | Space Peak | `93 sq mi · 22.7 mi · 5 roads` | Colorado Springs, Fountain | `58` (`7S · 2I · 1Sp · 3M · 13E · 36R`) | [`spacepeak.co`](https://spacepeak.co) |
+| `#4` | Fusion Canyon | `98 sq mi · 24.9 mi · 8 roads` | Fort Collins, Loveland, Windsor, Greeley | `38` (`3S · 1I · 2Sp · 2M · 0E · 34R`) | [`fusioncanyon.co`](https://fusioncanyon.co) |
+| `#5` | Aero Plateau | `98 sq mi · 15.5 mi · 4 roads` | Centennial, Lone Tree, Greenwood Village | `20` (`7S · 1I · 1Sp · 0M · 1E · 11R`) | [`aeroplateau.co`](https://aeroplateau.co) |
+| `#6` | Therma Mesa | `98 sq mi · 21.8 mi · 8 roads` | Durango, Bayfield, Ignacio | `12` (`2S · 3I · 1Sp · 1M · 0E · 7R`) | [`thermamesa.co`](https://thermamesa.co) |
 
 ## 🎓 Volunteer Track (`30/30` Seats) & Keepers
 
@@ -51,8 +52,9 @@ flowchart LR
 | Perkus | `/mcp/perkus` | [`Colorado-Startups/startup-credits`](https://github.com/Colorado-Startups/startup-credits) | Startup credits, perks & trap checks |
 | Ascendus | `/mcp/ascendus` | [`Colorado-Startups/startup-leaderboard`](https://github.com/Colorado-Startups/startup-leaderboard) | Colorado startup profiles & Startup Karma |
 | Venturus | `/mcp/venturus` | [`Colorado-Startups/investor-leaderboard`](https://github.com/Colorado-Startups/investor-leaderboard) | Colorado investors & Investor Karma |
-| Sponsorus | `/mcp/sponsorus` | [`Colorado-Startups/sponsor-leaderboard`](https://github.com/Colorado-Startups/sponsor-leaderboard) | Colorado sponsors & Impact Karma |
-| Leaderbeard | `/mcp/leaderbeard` | [`Colorado-Startups/leaderbeard`](https://github.com/Colorado-Startups/leaderbeard) | Unified Startup, Investor & Sponsor directory, Proof status & Karma |
+| Sponsorus | `/mcp/sponsorus` | [`Colorado-Startups/sponsor-leaderboard`](https://github.com/Colorado-Startups/sponsor-leaderboard) | Colorado sponsors & World Impact Karma |
+| Mentorus | `/mcp/mentorus` | [`Colorado-Startups/mentor-leaderboard`](https://github.com/Colorado-Startups/mentor-leaderboard) | Colorado mentors, past-year hours & World Impact Karma |
+| Leaderbeard | `/mcp/leaderbeard` | [`Colorado-Startups/leaderbeard`](https://github.com/Colorado-Startups/leaderbeard) | Unified Startup, Investor, Sponsor & Mentor directory, Proof (`$` / `#`) status & World Impact Karma |
 | Calendriel | `/mcp/calendriel` | [`Colorado-Startups/events`](https://github.com/Colorado-Startups/events) | Synced Colorado ecosystem events calendar |
 
 ## 🧭 Work Routing
