@@ -3,11 +3,11 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["10 Surfaces x 7 Live Sites (70/70)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Workers (2f58351)"]
-  SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>5 Leaderboards · /resources/ (561) · /events/ (69) · /map/"]
+  HUB["10 Surfaces x 7 Live Sites (70/70)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Workers (499ecd7)"]
+  SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>5 Leaderboards · /resources/ (559) · /events/ (68) · /map/ (311 Pins)"]
   SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
   SITE --> MCP["MCP + 7-Site Search<br/>/mcp + /mcp/leaderbeard (6 tools) + Pagefind"]
-  SITE --> GEO["3D Command HUD + Webseidon Copy Engine<br/>@cs/webseidon · DEM 3D Buildings · Core/Nearby Loops"]
+  SITE --> GEO["3D Command HUD + Webseidon Copy Engine<br/>@cs/webseidon (v1.0.0) · DEM 3D Buildings · Core/Nearby Loops"]
 ```
 
 [![Map of Colorado with six regions under 100 sq mi](https://coloradostartups.org/maps/colorado.svg?v=6-regions)](https://coloradostartups.org/regions/)
@@ -17,12 +17,12 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Live network | [`coloradostartups.org`](https://coloradostartups.org) + `6` regional `.co` Workers (`70/70` `sites:check` contract surfaces passing, `$0` extra spend) |
-| Live data (`CC0 1.0`) | `115` Startups · `42` Investors · `14` Sponsors · `14` Mentors · `5` Contributors (`27` repos) · `561` Resources (`18` FC anchors) · `69` Events (`/data/*.json`) |
-| 3D Map & Copy Engine | `@cs/webseidon` (`ws-buildings-3d`, RTS/Civ Command HUD `Strategic`/`3D Iso`/`Street`, Core/Nearby road-loop guide) + 7-site Pagefind search + `tightenCopy` |
+| Live data (`CC0 1.0`) | `115` Startups (`73` pins) · `42` Investors (`29` pins) · `14` Sponsors (`13` pins) · `14` Mentors (`12` pins) · `5` Contributors (`27` repos) · `559` active Resources (`128` pins, `18` FC anchors) · `68` Events (`56` pins) -> **`311` total street pins** (`/data/*.json`) |
+| 3D Map & Copy Engine | `@colorado-startups/webseidon@1.0.0` (`ws-buildings-3d`, RTS/Civ Command HUD `Strategic`/`3D Iso`/`Street`, Core/Nearby road-loop guide) + 7-site Pagefind search + `tightenCopy` / HTML5-safe `auditHtmlCopy` |
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
 | Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.97x` to `1.03x` Silicon Valley; `67` migrated regional anchors + `18` FC anchors) |
 | MCP & AI surface | `/mcp` umbrella + `6`-tool `/mcp/leaderbeard` (incl. `contributor_leaderboard`) + `9` keepers · `ai-catalog.json` · `server-card` (`SEP-2127`) |
-| Latest PRs | [`#326`](https://github.com/Colorado-Startups/website/pull/326) (`561` resources + `18` FC anchors) · [`#325`](https://github.com/Colorado-Startups/website/pull/325) (AI baseline) · [`#324`](https://github.com/Colorado-Startups/website/pull/324) (GNIS geo) · [`#321`](https://github.com/Colorado-Startups/website/pull/321) (Command HUD + 7-site search) · [`#320`](https://github.com/Colorado-Startups/website/pull/320) (`6/6` MCP tools) |
+| Latest PRs | [`#329`](https://github.com/Colorado-Startups/website/pull/329) (Webseidon#49 + Track 12B geo + shared hub enrichment) · [`#328`](https://github.com/Colorado-Startups/website/pull/328) (`559/621` resources) · [`#327`](https://github.com/Colorado-Startups/website/pull/327) (`ANON_ID_SALT` 5-board Karma + 4-board `/nominate/`) · [`#300`](https://github.com/Colorado-Startups/website/pull/300) (`workerd`) · [`#326`](https://github.com/Colorado-Startups/website/pull/326) (`18` FC anchors) |
 
 ## 🗺️ Six Regions (`< 100 sq mi`, Live Region Games)
 
