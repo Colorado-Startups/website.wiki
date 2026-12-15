@@ -6,7 +6,7 @@ graph TD
   Home["Home"] --> Board["Project #13 (Features)"]
   Board --> Issues["Issues (Fixes)"]
   Issues --> Site["coloradostartups.org"]
-  Site --> Hubs["5 Ecosystem Hubs"]
+  Site --> Hubs["7 Ecosystem Hubs + 6 Engines"]
 ```
 
 ## 🧭 Navigate
@@ -25,7 +25,11 @@ graph TD
 - [🚀 Startup Leaderboard](https://github.com/Colorado-Startups/startup-leaderboard/wiki)
 - [💎 Investor Leaderboard](https://github.com/Colorado-Startups/investor-leaderboard/wiki)
 - [🏅 Sponsor Leaderboard](https://github.com/Colorado-Startups/sponsor-leaderboard/wiki)
+- [🧑‍🏫 Mentor Leaderboard](https://github.com/Colorado-Startups/mentor-leaderboard/wiki)
 - [🧔 Leaderbeard Engine](https://github.com/Colorado-Startups/leaderbeard/wiki)
 - [🧭 Resources](https://github.com/Colorado-Startups/resources/wiki)
+- [🧭 Resourzeus Engine](https://github.com/Colorado-Startups/resourzeus/wiki)
+- [🌐 Webseidon Engine](https://github.com/Colorado-Startups/webseidon/wiki)
 - [🪙 Startup Credits](https://github.com/Colorado-Startups/startup-credits/wiki)
-- [🏰 Guildalf Community](https://github.com/Colorado-Startups/guildalf/wiki)
+- [🏰 Guild (`guild.coloradostartups.org`)](https://github.com/Colorado-Startups/guild/wiki)
+- [🏰 Guildalf Engine](https://github.com/Colorado-Startups/guildalf/wiki)

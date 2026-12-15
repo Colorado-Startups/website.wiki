@@ -3,11 +3,11 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["10 Surfaces x 7 Live Sites (70/70)"] --> SITE["Colorado-Startups/website<br/>Astro + Single Worker (b8b60f5)"]
-  SITE --> WEB["Static Site + Open Data<br/>/regions/ · /leaderboard/ · /investors/<br/>/mentors/ · /ecosystem-canvas/ · /map/"]
+  HUB["10 Surfaces x 7 Live Sites (70/70)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Workers (2f58351)"]
+  SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>5 Leaderboards · /resources/ (561) · /events/ (69) · /map/"]
   SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
-  SITE --> MCP["10 MCP Endpoints<br/>/mcp + 9 Keepers · SEP-2127 · AI Catalog 0.9"]
-  SITE --> GEO["GEO + Webseidon Copy Engine<br/>@cs/webseidon/copy · 3D Map · /llms-full.txt"]
+  SITE --> MCP["MCP + 7-Site Search<br/>/mcp + /mcp/leaderbeard (6 tools) + Pagefind"]
+  SITE --> GEO["3D Command HUD + Webseidon Copy Engine<br/>@cs/webseidon · DEM 3D Buildings · Core/Nearby Loops"]
 ```
 
 [![Map of Colorado with six regions under 100 sq mi](https://coloradostartups.org/maps/colorado.svg?v=6-regions)](https://coloradostartups.org/regions/)
@@ -16,13 +16,13 @@ flowchart LR
 
 | Metric | State |
 | --- | --- |
-| Live network | [`coloradostartups.org`](https://coloradostartups.org) + `6` regional `.co` Workers (`70/70` contract surfaces passing, `$0` extra spend) |
-| Live data (`CC0 1.0`) | `115` Startups · `42` Investors · `14` Sponsors · `14` Mentors · `516` Resources · `69` Upcoming Events (`/data/*.json`) |
-| 3D Map & Copy Engine | `@cs/webseidon/map` (real-address pins, Denver split, inside vs closest-boundary surrounding) + `@cs/webseidon/copy` (`auditCopy` + `tightenCopy`) |
+| Live network | [`coloradostartups.org`](https://coloradostartups.org) + `6` regional `.co` Workers (`70/70` `sites:check` contract surfaces passing, `$0` extra spend) |
+| Live data (`CC0 1.0`) | `115` Startups · `42` Investors · `14` Sponsors · `14` Mentors · `5` Contributors (`27` repos) · `561` Resources (`18` FC anchors) · `69` Events (`/data/*.json`) |
+| 3D Map & Copy Engine | `@cs/webseidon` (`ws-buildings-3d`, RTS/Civ Command HUD `Strategic`/`3D Iso`/`Street`, Core/Nearby road-loop guide) + 7-site Pagefind search + `tightenCopy` |
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
-| Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.97x` to `1.03x` Silicon Valley) |
-| MCP & AI surface | `/mcp` umbrella + `9` named endpoints (`eventus`, `resourcus`, `perkus`, `ascendus`, `venturus`, `sponsorus`, `mentorus`, `calendriel`, `leaderbeard`) · `ai-catalog.json` (`0.9`) · `server-card` (`SEP-2127`) · Markdown for Agents |
-| Latest PRs | [`#311`](https://github.com/Colorado-Startups/website/pull/311) (`70/70` baseline) · [`#309`](https://github.com/Colorado-Startups/website/pull/309) (geo pipeline, Denver split, Mentors/Mentorus, Past-Year metrics, `@cs/webseidon/copy`) · [`#308`](https://github.com/Colorado-Startups/website/pull/308) · [`#307`](https://github.com/Colorado-Startups/website/pull/307) · [`#289`](https://github.com/Colorado-Startups/website/pull/289) |
+| Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.97x` to `1.03x` Silicon Valley; `67` migrated regional anchors + `18` FC anchors) |
+| MCP & AI surface | `/mcp` umbrella + `6`-tool `/mcp/leaderbeard` (incl. `contributor_leaderboard`) + `9` keepers · `ai-catalog.json` · `server-card` (`SEP-2127`) |
+| Latest PRs | [`#326`](https://github.com/Colorado-Startups/website/pull/326) (`561` resources + `18` FC anchors) · [`#325`](https://github.com/Colorado-Startups/website/pull/325) (AI baseline) · [`#324`](https://github.com/Colorado-Startups/website/pull/324) (GNIS geo) · [`#321`](https://github.com/Colorado-Startups/website/pull/321) (Command HUD + 7-site search) · [`#320`](https://github.com/Colorado-Startups/website/pull/320) (`6/6` MCP tools) |
 
 ## 🗺️ Six Regions (`< 100 sq mi`, Live Region Games)
 
@@ -62,40 +62,33 @@ flowchart LR
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  F["Features & Improvements"] --> B["Project #13<br/>9 Next · 4 Ideas · 18 Done"]
-  E["Bugs, Errors & Quick Fixes"] --> I["GitHub Issues<br/>9 Open (P0 to P3) · Closed"]
+  F["Features & Improvements"] --> B["Project #13<br/>6 Next · 4 Ideas · Done"]
+  E["Store Checkout Gates"] --> I["GitHub Issues<br/>3 Open (#243, #272, #290)"]
 ```
 
-## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (Active `P0` to `P3` Above Consolidated `Done`)
+## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (Active `P1` to `P3`)
 
 | # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
-| `1` | `P0` | `Next` | Host public `/terms/` page | Serve `coloradostartups.org/terms/` required by OpenAI plugin ZIP ([`#287`](https://github.com/Colorado-Startups/website/issues/287)) |
-| `2` | `P1` | `Next` | Optional `CLOUDFLARE_DEPLOY_HOOK` | Trigger automated Workers rebuilds from 6h `events-sync` ([`#288`](https://github.com/Colorado-Startups/website/issues/288)) |
-| `3` | `P1` | `Next` | Linken App live Store URLs (`/linken-app/`) | Add live Mac App Store & Microsoft Store URLs once [`linken-pro#75`](https://github.com/Colorado-Startups/linken-pro/issues/75) clears (`$0` Linux OSS points to `Colorado-Startups/linken/releases/latest`) |
-| `4` | `P1` | `Next` | RTS/Civ interactive district HUD & Region Games layer | Gamification HUD across `6` regions + [Guildalf Board #30](https://github.com/orgs/Colorado-Startups/projects/30) |
+| `1` | `P1` | `Next` | [`#243`](https://github.com/Colorado-Startups/website/issues/243) (`/guildalf-app/`) | Open `/guildalf-app/` checkout links after Mac & Microsoft Store (`9P7QJ5K3KTHB`) approval |
+| `2` | `P1` | `Next` | [`#272`](https://github.com/Colorado-Startups/website/issues/272) (`/assistwen-app/`) | Update `/assistwen-app/` for `13+` AI desktops, Linux OSS link, live Store URLs & checkout |
+| `3` | `P1` | `Next` | [`#290`](https://github.com/Colorado-Startups/website/issues/290) (`/leaderbeard-app/`) | Open `/leaderbeard-app/` checkout & Store URLs after Mac + Microsoft (`9P7JGK30560N`) approval |
+| `4` | `P1` | `Next` | Linken App live Store URLs (`/linken-app/`) | Add live Mac App Store & Microsoft Store URLs once [`linken-pro#75`](https://github.com/Colorado-Startups/linken-pro/issues/75) clears (`$0` Linux OSS points to `Colorado-Startups/linken/releases/latest`) |
 | `5` | `P2` | `Next` | Leaderboard 3-yr customer revenue & capital tracks | D1 nomination extension (migrated from `#164`) |
 | `6` | `P2` | `Next` | Grand Junction Western Slope outpost & seat tracking | Pair Grand Junction with Durango outpost (migrated from `#169`) |
 | `7` | `P1` | `Ideas` | Flip `/resourzeus-app/` `CHECKOUT.mode` to live | Open `$99` checkout after Mac & Microsoft Store (`9NC58FVRGBF2`) certification (`resourzeus-pro#4`) |
-| `8` | `P2` | `Next` | [`#290`](https://github.com/Colorado-Startups/website/issues/290) | Open `/leaderbeard-app/` checkout & Store URLs after Mac + Microsoft (`9P7JGK30560N`) approval |
-| `9` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/` (`9P6PWGXGTVGG`), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
-| `10` | `P2` | `Ideas` | Flip `/legallas-app/` `CHECKOUT.mode` to live | Open `$99` Mac App Store & Microsoft Store checkout after Mac & Microsoft Store approval |
-| `11` | `P3` | `Ideas` | SEO live IndexNow ping | Commit `site/public/<key>.txt` & configure `INDEXNOW_KEY` (`#210`) |
-| `Done` | `P0` to `P2` | `Done` (`18`) | Consolidated Milestone Cards | Zero-PAT Events Pages sync (`#285`), Calendriel `/agents/` + `/calendriel-app/` (`#280`, `#269`), Leaderbeard App + `/mcp/leaderbeard` (`#283`), Sponsor Leaderboard + `/mcp/sponsorus` (`#275`/`#278`), Resourzeus App (`#279`, `#286`), Legallas `/agents/` + `/legallas-app/` (`#266`, `#267`), Linken App (`#282`), Webseidon (`#268`, `#270`), Six Regions `< 100 sq mi`, Region Games & L0 to L5, Hubs & Keepers, 30/30 Volunteers, VC 5-Tier Rubric, Guildalf Forum, Brand v5 & CC0, Companion Storefronts, Pylon Credits Tab, TLS 1.2 & `security.txt` |
+| `8` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/` (`9P6PWGXGTVGG`), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
+| `9` | `P2` | `Ideas` | Flip `/legallas-app/` `CHECKOUT.mode` to live | Open `$99` Mac App Store & Microsoft Store checkout after Mac & Microsoft Store approval |
+| `10` | `P3` | `Ideas` | SEO live IndexNow ping | Commit public key & configure `INDEXNOW_KEY` (`#210`) |
 
-## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (Bugs, Errors & Quick Fixes, Ordered `P0` to `P3`)
+## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (`3` Open Store Checkout Gates)
 
-| # | Priority | Type | Issue | Fix |
-| ---: | :---: | :---: | --- | --- |
-| `1` | `P0` | `Bug` | [`#287`](https://github.com/Colorado-Startups/website/issues/287) | Host public `/terms/` page (`coloradostartups.org/terms/`) required by OpenAI plugin ZIP |
-| `2` | `P1` | `Task` | [`#288`](https://github.com/Colorado-Startups/website/issues/288) | Optional: configure `CLOUDFLARE_DEPLOY_HOOK` for 6h `events-sync` Workers rebuilds |
-| `3` | `P1` | `Done` | [`#161`](https://github.com/Colorado-Startups/website/issues/161) | Fixed in [`PR #268`](https://github.com/Colorado-Startups/website/pull/268): deferred `/leaderboard/` LCP map CSS + `inlineStylesheets: "always"` |
-| `4` | `P1` | `Done` | [`#264`](https://github.com/Colorado-Startups/website/issues/264) | Fixed in [`PR #268`](https://github.com/Colorado-Startups/website/pull/268): resolved `css-what` `8.1.0` Dependabot alerts |
-| `5` | `P2` | `Task` | [`#226`](https://github.com/Colorado-Startups/website/issues/226) | Enable DNSSEC on Cloudflare Registrar (`paul`, 1-click) |
-| `6` | `P2` | `Task` | [`#57`](https://github.com/Colorado-Startups/website/issues/57) | Record monthly `$0` AI findability baseline (`/mcp`, `8` keepers) |
-| `7` | `P3` | `Task` | [`#262`](https://github.com/Colorado-Startups/website/issues/262) | Assert `4` Fusion Canyon (`+Greeley`) & `3` Therma Mesa (`+Ignacio`) cities in `colorado-map.spec.ts` |
-| `8` | `P3` | `Task` | [`#263`](https://github.com/Colorado-Startups/website/issues/263) | Sync upstream Brand `brand.json` & `positions/geo.yaml` for `Greeley` & `Ignacio` |
-| `Done` | `Closed` | `History` | [Closed issues](https://github.com/Colorado-Startups/website/issues?q=is%3Aissue+is%3Aclosed) | Completed bug & quick fixes (`#161`, `#264`, `#265`, `#258`, `#225`, `#223`, `#220`, `#219`, `#218`, `#205` to `#215`) |
+| # | Priority | Issue | Status | Gate |
+| ---: | :---: | --- | --- | --- |
+| `1` | `P1` | [`#243`](https://github.com/Colorado-Startups/website/issues/243) `/guildalf-app/` checkout | `Open` | Blocked on Apple (`U9VQ794NK3`) & Microsoft Store (`9P7QJ5K3KTHB`) approval |
+| `2` | `P1` | [`#272`](https://github.com/Colorado-Startups/website/issues/272) `/assistwen-app/` Store URLs & checkout | `Open` | Blocked on signed `assistwen-pro#36` & Store approval |
+| `3` | `P1` | [`#290`](https://github.com/Colorado-Startups/website/issues/290) `/leaderbeard-app/` checkout | `Open` | Blocked on Apple & Microsoft (`9P7JGK30560N`) approval |
+| `Closed` | `Done` | [Closed issues](https://github.com/Colorado-Startups/website/issues?q=is%3Aissue+is%3Aclosed) | `Done` | `website#226` DNSSEC (`key_tag: 2371`), `#288` `CLOUDFLARE_DEPLOY_HOOK`, `#326` `561` resources + `18` FC anchors, `#57` AI baseline, `#262`/`#263` GNIS/map E2E, `#310`, `#313`, `#314` |
 
 ## ✅ Shipped Milestones
 
