@@ -3,8 +3,8 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["10 Surfaces x 7 Live Sites (70/70)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Workers (499ecd7)"]
-  SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>5 Leaderboards · /resources/ (559) · /events/ (68) · /map/ (311 Pins)"]
+  HUB["10 Surfaces x 7 Live Sites (70/70)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Workers (main 30cc1d2)"]
+  SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>5 Leaderboards · /resources/ (128/559 Pins) · /events/ (56/67 Pins) · /map/ (311 Pins)"]
   SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
   SITE --> MCP["MCP + 7-Site Search<br/>/mcp + /mcp/leaderbeard (6 tools) + Pagefind"]
   SITE --> GEO["3D Command HUD + Webseidon Copy Engine<br/>@cs/webseidon (v1.0.0) · DEM 3D Buildings · Core/Nearby Loops"]
@@ -17,12 +17,12 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Live network | [`coloradostartups.org`](https://coloradostartups.org) + `6` regional `.co` Workers (`70/70` `sites:check` contract surfaces passing, `$0` extra spend) |
-| Live data (`CC0 1.0`) | `115` Startups (`73` pins) · `42` Investors (`29` pins) · `14` Sponsors (`13` pins) · `14` Mentors (`12` pins) · `5` Contributors (`27` repos) · `559` active Resources (`128` pins, `18` FC anchors) · `68` Events (`56` pins) -> **`311` total street pins** (`/data/*.json`) |
+| Live data (`CC0 1.0`) | `115` Startups (`73` pins) · `42` Investors (`29` pins) · `14` Sponsors (`13` pins) · `14` Mentors (`12` pins) · `5` Contributors (`27` repos) · `559` active Resources (`128` pins, `18` FC anchors) across all `7` sites · `67` Events (`56` pins) -> **`311` total street pins** (`/data/*.json`) |
 | 3D Map & Copy Engine | `@colorado-startups/webseidon@1.0.0` (`ws-buildings-3d`, RTS/Civ Command HUD `Strategic`/`3D Iso`/`Street`, Core/Nearby road-loop guide) + 7-site Pagefind search + `tightenCopy` / HTML5-safe `auditHtmlCopy` |
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
 | Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.97x` to `1.03x` Silicon Valley; `67` migrated regional anchors + `18` FC anchors) |
 | MCP & AI surface | `/mcp` umbrella + `6`-tool `/mcp/leaderbeard` (incl. `contributor_leaderboard`) + `9` keepers · `ai-catalog.json` · `server-card` (`SEP-2127`) |
-| Latest PRs | [`#329`](https://github.com/Colorado-Startups/website/pull/329) (Webseidon#49 + Track 12B geo + shared hub enrichment) · [`#328`](https://github.com/Colorado-Startups/website/pull/328) (`559/621` resources) · [`#327`](https://github.com/Colorado-Startups/website/pull/327) (`ANON_ID_SALT` 5-board Karma + 4-board `/nominate/`) · [`#300`](https://github.com/Colorado-Startups/website/pull/300) (`workerd`) · [`#326`](https://github.com/Colorado-Startups/website/pull/326) (`18` FC anchors) |
+| Latest PRs | [`#332`](https://github.com/Colorado-Startups/website/pull/332) (`30cc1d2`, direct `main` deploy + `/contribute/` update) · [`#331`](https://github.com/Colorado-Startups/website/pull/331) (retired `deploy-gate` + `production` branch) · [`#330`](https://github.com/Colorado-Startups/website/pull/330) (`128/559` resource geo pins) · [`#329`](https://github.com/Colorado-Startups/website/pull/329) (Webseidon#49 + 6-hub geo) · [`#327`](https://github.com/Colorado-Startups/website/pull/327) (5-board Karma + 4-board `/nominate/`) |
 
 ## 🗺️ Six Regions (`< 100 sq mi`, Live Region Games)
 
@@ -71,7 +71,7 @@ flowchart LR
 | # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
 | `1` | `P1` | `Next` | [`#243`](https://github.com/Colorado-Startups/website/issues/243) (`/guildalf-app/`) | Open `/guildalf-app/` checkout links after Mac & Microsoft Store (`9P7QJ5K3KTHB`) approval |
-| `2` | `P1` | `Next` | [`#272`](https://github.com/Colorado-Startups/website/issues/272) (`/assistwen-app/`) | Update `/assistwen-app/` for `13+` AI desktops, Linux OSS link, live Store URLs & checkout |
+| `2` | `P2` | `Next` | [`#272`](https://github.com/Colorado-Startups/website/issues/272) (`/assistwen-app/`) | Update `/assistwen-app/` for `13+` AI desktops, Linux OSS link, live Store URLs & checkout |
 | `3` | `P1` | `Next` | [`#290`](https://github.com/Colorado-Startups/website/issues/290) (`/leaderbeard-app/`) | Open `/leaderbeard-app/` checkout & Store URLs after Mac + Microsoft (`9P7JGK30560N`) approval |
 | `4` | `P1` | `Next` | Linken App live Store URLs (`/linken-app/`) | Add live Mac App Store & Microsoft Store URLs once [`linken-pro#75`](https://github.com/Colorado-Startups/linken-pro/issues/75) clears (`$0` Linux OSS points to `Colorado-Startups/linken/releases/latest`) |
 | `5` | `P2` | `Next` | Leaderboard 3-yr customer revenue & capital tracks | D1 nomination extension (migrated from `#164`) |
@@ -85,9 +85,9 @@ flowchart LR
 
 | # | Priority | Issue | Status | Gate |
 | ---: | :---: | --- | --- | --- |
-| `1` | `P1` | [`#243`](https://github.com/Colorado-Startups/website/issues/243) `/guildalf-app/` checkout | `Open` | Blocked on Apple (`U9VQ794NK3`) & Microsoft Store (`9P7QJ5K3KTHB`) approval |
-| `2` | `P1` | [`#272`](https://github.com/Colorado-Startups/website/issues/272) `/assistwen-app/` Store URLs & checkout | `Open` | Blocked on signed `assistwen-pro#36` & Store approval |
-| `3` | `P1` | [`#290`](https://github.com/Colorado-Startups/website/issues/290) `/leaderbeard-app/` checkout | `Open` | Blocked on Apple & Microsoft (`9P7JGK30560N`) approval |
+| `1` | `P2` | [`#243`](https://github.com/Colorado-Startups/website/issues/243) `/guildalf-app/` checkout | `Open` | Blocked on Apple (`U9VQ794NK3`) & Microsoft Store (`9P7QJ5K3KTHB`) approval |
+| `2` | `P2` | [`#272`](https://github.com/Colorado-Startups/website/issues/272) `/assistwen-app/` Store URLs & checkout | `Open` | Blocked on signed `assistwen-pro#36` & Store approval |
+| `3` | `P2` | [`#290`](https://github.com/Colorado-Startups/website/issues/290) `/leaderbeard-app/` checkout | `Open` | Blocked on Apple & Microsoft (`9P7JGK30560N`) approval |
 | `Closed` | `Done` | [Closed issues](https://github.com/Colorado-Startups/website/issues?q=is%3Aissue+is%3Aclosed) | `Done` | `website#226` DNSSEC (`key_tag: 2371`), `#288` `CLOUDFLARE_DEPLOY_HOOK`, `#326` `561` resources + `18` FC anchors, `#57` AI baseline, `#262`/`#263` GNIS/map E2E, `#310`, `#313`, `#314` |
 
 ## ✅ Shipped Milestones
