@@ -10,7 +10,7 @@ flowchart LR
   SITE --> GEO["3D Command HUD + Webseidon Copy Engine<br/>@cs/webseidon (v1.0.0) · DEM 3D Buildings · Core/Nearby Loops"]
 ```
 
-[![Map of Colorado with six regions under 100 sq mi](https://coloradostartups.org/maps/colorado.svg?v=6-regions)](https://coloradostartups.org/regions/)
+[![Map of Colorado with seven regions under 100 sq mi](https://coloradostartups.org/maps/colorado.svg?v=7-regions)](https://coloradostartups.org/regions/)
 
 ## 📊 KPIs & Architecture
 
@@ -20,11 +20,11 @@ flowchart LR
 | Live data (`CC0 1.0`) | `115` Startups (`73` pins) · `42` Investors (`29` pins) · `14` Sponsors (`13` pins) · `14` Mentors (`12` pins) · `5` Contributors (`27` repos) · `559` active Resources (`128` pins, `18` FC anchors) across all `7` sites · `67` Events (`56` pins) -> **`311` total street pins** (`/data/*.json`) |
 | 3D Map & Copy Engine | `@colorado-startups/webseidon@1.0.0` (`ws-buildings-3d`, RTS/Civ Command HUD `Strategic`/`3D Iso`/`Street`, Core/Nearby road-loop guide) + 7-site Pagefind search + `tightenCopy` / HTML5-safe `auditHtmlCopy` |
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
-| Six regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.97x` to `1.03x` Silicon Valley; `67` migrated regional anchors + `18` FC anchors) |
+| Seven regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.91x` to `1.03x` Silicon Valley; `Therma Caldera` renamed from `Therma Mesa` and `Helios Mesa` added per Decision 140) |
 | MCP & AI surface | `/mcp` umbrella + `6`-tool `/mcp/leaderbeard` (incl. `contributor_leaderboard`) + `9` keepers · `ai-catalog.json` · `server-card` (`SEP-2127`) |
-| Latest PRs | [`#332`](https://github.com/Colorado-Startups/website/pull/332) (`30cc1d2`, direct `main` deploy + `/contribute/` update) · [`#331`](https://github.com/Colorado-Startups/website/pull/331) (retired `deploy-gate` + `production` branch) · [`#330`](https://github.com/Colorado-Startups/website/pull/330) (`128/559` resource geo pins) · [`#329`](https://github.com/Colorado-Startups/website/pull/329) (Webseidon#49 + 6-hub geo) · [`#327`](https://github.com/Colorado-Startups/website/pull/327) (5-board Karma + 4-board `/nominate/`) |
+| Latest PRs | [`#344`](https://github.com/Colorado-Startups/website/pull/344) (`b95f26b`, Helios Mesa `86 sq mi` Mack/Whitewater/`CO-340` loop + MCP UI card) · [`#343`](https://github.com/Colorado-Startups/website/pull/343) (`0852e6a`, 7-region rollout: `Therma Caldera` + `Helios Mesa`) · [`#332`](https://github.com/Colorado-Startups/website/pull/332) (direct `main` deploy) |
 
-## 🗺️ Six Regions (`< 100 sq mi`, Live Region Games)
+## Seven Regions (`< 100 sq mi`, Live Region Games)
 
 | Rank | Region | Area / Span / Roads | Core Cities | Score & Counts (`S · I · Sp · M · E · R`) | Live Surface |
 | :---: | --- | --- | --- | --- | --- |
@@ -33,7 +33,8 @@ flowchart LR
 | `#3` | Space Peak | `93 sq mi · 22.7 mi · 5 roads` | Colorado Springs, Fountain | `58` (`7S · 2I · 1Sp · 3M · 13E · 36R`) | [`spacepeak.co`](https://spacepeak.co) |
 | `#4` | Fusion Canyon | `98 sq mi · 24.9 mi · 8 roads` | Fort Collins, Loveland, Windsor, Greeley | `38` (`3S · 1I · 2Sp · 2M · 0E · 34R`) | [`fusioncanyon.co`](https://fusioncanyon.co) |
 | `#5` | Aero Plateau | `98 sq mi · 15.5 mi · 4 roads` | Centennial, Lone Tree, Greenwood Village | `20` (`7S · 1I · 1Sp · 0M · 1E · 11R`) | [`aeroplateau.co`](https://aeroplateau.co) |
-| `#6` | Therma Mesa | `98 sq mi · 21.8 mi · 8 roads` | Durango, Bayfield, Ignacio | `12` (`2S · 3I · 1Sp · 1M · 0E · 7R`) | [`thermamesa.co`](https://thermamesa.co) |
+| `#6` | Therma Caldera | `98 sq mi · 21.8 mi · 8 roads` | Durango, Bayfield, Ignacio | `12` (`2S · 3I · 1Sp · 1M · 0E · 7R`) | `thermacaldera.co` pending ([`thermamesa.co`](https://thermamesa.co) active) |
+| `#7` | Helios Mesa | `86 sq mi · 30.2 mi · 11 roads` | Grand Junction, Fruita, Palisade (`Mack`, `Whitewater` endpoints) | Live (`#343`, `#344`) | `heliosmesa.co` pending ([`/regions/helios-mesa/`](https://coloradostartups.org/regions/helios-mesa/)) |
 
 ## 🎓 Volunteer Track (`30/30` Seats) & Keepers
 
@@ -41,7 +42,7 @@ flowchart LR
 | --- | --- | --- |
 | Option `1` (`8 hr 2 min`, `$0`) | [MS/LinkedIn GenAI](https://www.linkedin.com/learning/paths/career-essentials-in-generative-ai-by-microsoft-and-linkedin) (`4 hr`) · [HF MCP Unit 1](https://huggingface.co/learn/mcp-course/unit1/introduction) (`3 hr`) · [MS MCP Server](https://learn.microsoft.com/en-us/training/modules/mcp-server/) (`35 min`) · [MS Contribute OSS](https://learn.microsoft.com/en-us/training/modules/contribute-open-source/) (`27 min`) | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
 | Community Captains (`3`) | `LinkedIn Network Captain`, `Slack Basecamp Captain`, `Statewide Community Captain` | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
-| Regional Connectors (`6`) | `Photon Mountain`, `Space Peak`, `Fusion Canyon`, `Genome Basin`, `Aero Plateau`, `Therma Mesa` | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
+| Regional Connectors (`7`) | `Photon Mountain`, `Space Peak`, `Fusion Canyon`, `Genome Basin`, `Aero Plateau`, `Therma Caldera`, `Helios Mesa` | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
 | City Hosts (`15`) | `<= 2 words + Host`, `2-3`/region (Boulder, Denver, Golden, Springs x3, Fort Collins, Loveland, Windsor, Aurora, Glendale, Centennial, Lone Tree, Bayfield, Durango) | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
 | Repo Maintainers (`6`) | `Events`, `Investors`, `Perks`, `Resources`, `Startups`, `Website` | [`/get-involved/apply/`](https://coloradostartups.org/get-involved/apply/) |
 
@@ -75,7 +76,7 @@ flowchart LR
 | `3` | `P1` | `Next` | [`#290`](https://github.com/Colorado-Startups/website/issues/290) (`/leaderbeard-app/`) | Open `/leaderbeard-app/` checkout & Store URLs after Mac + Microsoft (`9P7JGK30560N`) approval |
 | `4` | `P1` | `Next` | Linken App live Store URLs (`/linken-app/`) | Add live Mac App Store & Microsoft Store URLs once [`linken-pro#75`](https://github.com/Colorado-Startups/linken-pro/issues/75) clears (`$0` Linux OSS points to `Colorado-Startups/linken/releases/latest`) |
 | `5` | `P2` | `Next` | Leaderboard 3-yr customer revenue & capital tracks | D1 nomination extension (migrated from `#164`) |
-| `6` | `P2` | `Next` | Grand Junction Western Slope outpost & seat tracking | Pair Grand Junction with Durango outpost (migrated from `#169`) |
+| `6` | `P2` | `Next` | Recruit Helios Mesa seats & track `heliosmesa.co` cutover | Region live on `coloradostartups.org` (`#343`, `#344`); Western Slope recruiting & `.co` cutover remain |
 | `7` | `P1` | `Ideas` | Flip `/resourzeus-app/` `CHECKOUT.mode` to live | Open `$99` checkout after Mac & Microsoft Store (`9NC58FVRGBF2`) certification (`resourzeus-pro#4`) |
 | `8` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/` (`9P6PWGXGTVGG`), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
 | `9` | `P2` | `Ideas` | Flip `/legallas-app/` `CHECKOUT.mode` to live | Open `$99` Mac App Store & Microsoft Store checkout after Mac & Microsoft Store approval |
@@ -98,7 +99,9 @@ flowchart LR
 | Genome Basin (`95 sq mi`) Loop & `build.mjs` Fix | [`PR #256`](https://github.com/Colorado-Startups/website/pull/256) (`ad04009`, `#265`) | Expanded Genome Basin to `I-225`, `US-285`, `CO-95` & `W Colfax` (`95 sq mi`, `1.00x` SV, `8` roads) + S1630 ramps & `50 m` shared-border check |
 | Space Peak (`93 sq mi`) Loop | [`PR #259`](https://github.com/Colorado-Startups/website/pull/259) (`a5dfeb7`, closes `#258`) | Smoothed Space Peak loop via Northgate Blvd, CO-83, CO-21 & CO-16 (`93 sq mi`, `0.98x` SV) |
 | README Team & Guildalf Sync | [`PR #261`](https://github.com/Colorado-Startups/website/pull/261) (`7884776`) | Synced `README.md` Team row (`30` seats + `3` keepers) and Guildalf (`communitas`) Worker refs |
-| Therma Mesa (`98 sq mi`) & Ignacio | [`PR #260`](https://github.com/Colorado-Startups/website/pull/260) (`73c9f09`) | Expanded Therma Mesa east of Bayfield to Ignacio (`98 sq mi`, `1.03x` SV, `8` roads) |
+| Helios Mesa `86 sq mi` Loop | [`PR #344`](https://github.com/Colorado-Startups/website/pull/344) (`b95f26b`) | Expanded Helios Mesa to Mack, Whitewater, `CO-340`, `Ottley Ave/K Rd & 24 Rd`, and `Coffman Rd` (`86 sq mi`, `0.91x SV`, `30.2 mi`, `11` roads) with solar/energy/thermal copy and rebuilt MCP UI card |
+| 7-Region Rollout (`Therma Caldera` + `Helios Mesa`) | [`PR #343`](https://github.com/Colorado-Startups/website/pull/343) (`0852e6a`) | Renamed `Therma Mesa` to `Therma Caldera` (`301` redirects from legacy paths) and launched 7th region `Helios Mesa` across `coloradostartups.org` |
+| Therma Caldera (`98 sq mi`) & Ignacio | [`PR #260`](https://github.com/Colorado-Startups/website/pull/260) (`73c9f09`) | Expanded Durango loop east of Bayfield to Ignacio (`98 sq mi`, `1.03x` SV, `8` roads) |
 | Photon Mountain I-70 Bus Loop | [`PR #255`](https://github.com/Colorado-Startups/website/pull/255) (`a1bd813`) | Adjusted Photon Mountain loop to North Broadway and W Colfax (`92 sq mi`, `9` roads) |
 | Fusion Canyon (`98 sq mi`) & Greeley | [`PR #254`](https://github.com/Colorado-Startups/website/pull/254) (`f5a4ae8`) | Expanded Fusion Canyon via `US-34 Bus` and `US-85` to Greeley (`98 sq mi`, `8` roads) & `loadGeo()` sync |
 | Brand `v5.4.0` & Live D1 Investor Tiers | [`PR #253`](https://github.com/Colorado-Startups/website/pull/253) (`d9d07ab`, `#167`) | Published `Assistwen` + `Perkules`, 5-tier VC rating rubric & `/mcp/venturus` D1 aggregation |
