@@ -16,7 +16,7 @@ flowchart LR
 
 | Metric | State |
 | --- | --- |
-| Live network | [`coloradostartups.org`](https://coloradostartups.org) + `6` regional `.co` Workers (`70/70` `sites:check` contract surfaces passing, `$0` extra spend) |
+| Live network | [`coloradostartups.org`](https://coloradostartups.org) + `7` regional `.co` Workers (`80/80` `sites:check` contract surfaces passing, `$0` extra spend) |
 | Live data (`CC0 1.0`) | `115` Startups (`73` pins) · `42` Investors (`29` pins) · `14` Sponsors (`13` pins) · `14` Mentors (`12` pins) · `5` Contributors (`27` repos) · `559` active Resources (`128` pins, `18` FC anchors) across all `7` sites · `67` Events (`56` pins) -> **`311` total street pins** (`/data/*.json`) |
 | 3D Map & Copy Engine | `@colorado-startups/webseidon@1.0.0` (`ws-buildings-3d`, RTS/Civ Command HUD `Strategic`/`3D Iso`/`Street`, Core/Nearby road-loop guide) + 7-site Pagefind search + `tightenCopy` / HTML5-safe `auditHtmlCopy` |
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
@@ -33,8 +33,8 @@ flowchart LR
 | `#3` | Space Peak | `93 sq mi · 22.7 mi · 5 roads` | Colorado Springs, Fountain | `58` (`7S · 2I · 1Sp · 3M · 13E · 36R`) | [`spacepeak.co`](https://spacepeak.co) |
 | `#4` | Fusion Canyon | `98 sq mi · 24.9 mi · 8 roads` | Fort Collins, Loveland, Windsor, Greeley | `38` (`3S · 1I · 2Sp · 2M · 0E · 34R`) | [`fusioncanyon.co`](https://fusioncanyon.co) |
 | `#5` | Aero Plateau | `98 sq mi · 15.5 mi · 4 roads` | Centennial, Lone Tree, Greenwood Village | `20` (`7S · 1I · 1Sp · 0M · 1E · 11R`) | [`aeroplateau.co`](https://aeroplateau.co) |
-| `#6` | Therma Caldera | `98 sq mi · 21.8 mi · 8 roads` | Durango, Bayfield, Ignacio | `12` (`2S · 3I · 1Sp · 1M · 0E · 7R`) | `thermacaldera.co` pending ([`thermamesa.co`](https://thermamesa.co) active) |
-| `#7` | Helios Mesa | `86 sq mi · 30.2 mi · 11 roads` | Grand Junction, Fruita, Palisade (`Mack`, `Whitewater` endpoints) | Live (`#343`, `#344`) | `heliosmesa.co` pending ([`/regions/helios-mesa/`](https://coloradostartups.org/regions/helios-mesa/)) |
+| `#6` | Therma Caldera | `98 sq mi · 21.8 mi · 8 roads` | Durango, Bayfield, Ignacio | `12` (`2S · 3I · 1Sp · 1M · 0E · 7R`) | [`thermacaldera.co`](https://thermacaldera.co) (`thermamesa.co` 301) |
+| `#7` | Helios Mesa | `86 sq mi · 30.2 mi · 11 roads` | Grand Junction, Fruita, Palisade (`Mack`, `Whitewater` endpoints) | Live (`#343`, `#344`) | [`heliosmesa.co`](https://heliosmesa.co) |
 
 ## 🎓 Volunteer Track (`30/30` Seats) & Keepers
 
@@ -76,7 +76,7 @@ flowchart LR
 | `3` | `P1` | `Next` | [`#290`](https://github.com/Colorado-Startups/website/issues/290) (`/leaderbeard-app/`) | Open `/leaderbeard-app/` checkout & Store URLs after Mac + Microsoft (`9P7JGK30560N`) approval |
 | `4` | `P1` | `Next` | Linken App live Store URLs (`/linken-app/`) | Add live Mac App Store & Microsoft Store URLs once [`linken-pro#75`](https://github.com/Colorado-Startups/linken-pro/issues/75) clears (`$0` Linux OSS points to `Colorado-Startups/linken/releases/latest`) |
 | `5` | `P2` | `Next` | Leaderboard 3-yr customer revenue & capital tracks | D1 nomination extension (migrated from `#164`) |
-| `6` | `P2` | `Next` | Recruit Helios Mesa seats & track `heliosmesa.co` cutover | Region live on `coloradostartups.org` (`#343`, `#344`); Western Slope recruiting & `.co` cutover remain |
+| `6` | `P2` | `Next` | Recruit Helios Mesa seats & track `heliosmesa.co` cutover | `heliosmesa.co` live (`80/80`); Western Slope volunteer recruiting remains |
 | `7` | `P1` | `Ideas` | Flip `/resourzeus-app/` `CHECKOUT.mode` to live | Open `$99` checkout after Mac & Microsoft Store (`9NC58FVRGBF2`) certification (`resourzeus-pro#4`) |
 | `8` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/` (`9P6PWGXGTVGG`), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
 | `9` | `P2` | `Ideas` | Flip `/legallas-app/` `CHECKOUT.mode` to live | Open `$99` Mac App Store & Microsoft Store checkout after Mac & Microsoft Store approval |
