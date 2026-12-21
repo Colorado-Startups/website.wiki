@@ -30,6 +30,7 @@ graph TD
 - [Resources](https://github.com/Colorado-Startups/resources/wiki)
 - [Resourzeus Engine](https://github.com/Colorado-Startups/resourzeus/wiki)
 - [Webseidon Engine](https://github.com/Colorado-Startups/webseidon/wiki)
-- [Startup Credits](https://github.com/Colorado-Startups/startup-credits/wiki)
+- [Perks](https://github.com/Colorado-Startups/perks/wiki)
+- [Colympus](https://github.com/Colorado-Startups/colympus/wiki)
 - [Guild (`guild.coloradostartups.org`)](https://github.com/Colorado-Startups/guild/wiki)
 - [Guildalf Engine](https://github.com/Colorado-Startups/guildalf/wiki)

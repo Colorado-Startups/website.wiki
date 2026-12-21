@@ -3,7 +3,7 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["10 Surfaces x 7 Live Sites (70/70)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Workers (main 30cc1d2)"]
+  HUB["10 Surfaces x 8 Live Sites (80/80)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Regional Workers (main a685b45)"]
   SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>5 Leaderboards · /resources/ (128/559 Pins) · /events/ (56/67 Pins) · /map/ (311 Pins)"]
   SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
   SITE --> MCP["MCP + 7-Site Search<br/>/mcp + /mcp/leaderbeard (6 tools) + Pagefind"]
@@ -22,7 +22,7 @@ flowchart LR
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
 | Seven regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.91x` to `1.03x` Silicon Valley; `Therma Caldera` renamed from `Therma Mesa` and `Helios Mesa` added per Decision 140) |
 | MCP & AI surface | `/mcp` umbrella + `6`-tool `/mcp/leaderbeard` (incl. `contributor_leaderboard`) + `9` keepers · `ai-catalog.json` · `server-card` (`SEP-2127`) |
-| Latest PRs | [`#344`](https://github.com/Colorado-Startups/website/pull/344) (`b95f26b`, Helios Mesa `86 sq mi` Mack/Whitewater/`CO-340` loop + MCP UI card) · [`#343`](https://github.com/Colorado-Startups/website/pull/343) (`0852e6a`, 7-region rollout: `Therma Caldera` + `Helios Mesa`) · [`#332`](https://github.com/Colorado-Startups/website/pull/332) (direct `main` deploy) |
+| Latest PRs | [`#354`](https://github.com/Colorado-Startups/website/pull/354) (`a685b45`, 7-slot nav, dual-pillar boards, Guild door, Contribute hub, Colympus portraits, tracking docs) · [`#344`](https://github.com/Colorado-Startups/website/pull/344) (`b95f26b`, Helios Mesa `86 sq mi` Mack/Whitewater/`CO-340` loop + MCP UI card) · [`#343`](https://github.com/Colorado-Startups/website/pull/343) (`0852e6a`, 7-region rollout: `Therma Caldera` + `Helios Mesa`) · [`#332`](https://github.com/Colorado-Startups/website/pull/332) (direct `main` deploy) |
 
 ## Seven Regions (`< 100 sq mi`, Live Region Games)
 
@@ -50,7 +50,7 @@ flowchart LR
 | --- | --- | --- | --- |
 | Eventus (Calendriel alias) | `/mcp/eventus` | [`Colorado-Startups/events`](https://github.com/Colorado-Startups/events) | Compatibility alias for startup events & 3-calendar ICS feeds |
 | Resourcus | `/mcp/resourcus` | [`Colorado-Startups/resources`](https://github.com/Colorado-Startups/resources) | 10-category resources & founder paths |
-| Perkus | `/mcp/perkus` | [`Colorado-Startups/startup-credits`](https://github.com/Colorado-Startups/startup-credits) | Startup credits, perks & trap checks |
+| Perkus | `/mcp/perkus` | [`Colorado-Startups/perks`](https://github.com/Colorado-Startups/perks) | Startup credits, perks & trap checks |
 | Ascendus | `/mcp/ascendus` | [`Colorado-Startups/startup-leaderboard`](https://github.com/Colorado-Startups/startup-leaderboard) | Colorado startup profiles & Startup Karma |
 | Venturus | `/mcp/venturus` | [`Colorado-Startups/investor-leaderboard`](https://github.com/Colorado-Startups/investor-leaderboard) | Colorado investors & Investor Karma |
 | Sponsorus | `/mcp/sponsorus` | [`Colorado-Startups/sponsor-leaderboard`](https://github.com/Colorado-Startups/sponsor-leaderboard) | Colorado sponsors & World Impact Karma |
@@ -58,43 +58,65 @@ flowchart LR
 | Leaderbeard | `/mcp/leaderbeard` | [`Colorado-Startups/leaderbeard`](https://github.com/Colorado-Startups/leaderbeard) | Unified Startup, Investor, Sponsor & Mentor directory, Proof (`$` / `#`) status & World Impact Karma |
 | Calendriel | `/mcp/calendriel` | [`Colorado-Startups/events`](https://github.com/Colorado-Startups/events) | Synced Colorado ecosystem events calendar |
 
+## 🔒 Locked Public Website Vision (`2026-12-21`)
+
+| # | Area | Decision |
+| ---: | --- | --- |
+| `1` | Main CTA & Hero | Make **Download Colympus** (`/colympus/`, free `$0` download) the primary gold button in header and hero, beside **Founders Guild**, **Join the Slack**, and **Join the LinkedIn Group**, keeping the Colorado Region Games map above the fold. |
+| `2` | Leaderboards | Keep existing URLs, add `/leaderboards/` comparing all `5` boards, and allow live World Impact Karma sorting once entries hit `N >= 5` ratings. |
+| `3` | Region Games | Expand from `4` to all `7` public counts: `Startups + Investors + Sponsors + Mentors + Contributors + Events + Resources`. |
+| `4` | Contributor Attribution | Measure `\|additions\| + \|deletions\|` (deletions count equally with additions); contributors explicitly identify their Colorado region. |
+| `5` | Colympus & RPG Feel | Bring Colympus characters and RPG quest framing onto every main hub page in Colorado State Brand v5 light colors; finish `Leaderbeard` portrait (`10/10`) and wire store purchase slots ready to flip live on approval. |
+| `6` | Founders Guild | Keep on-site `/founders/` application form (re-labeled `Apply to join the Guild`, `#352`) beside `Enter Guild` to `guild.coloradostartups.org`. |
+| `7` | Resources & Perks | Keep `/ecosystem-canvas/`, `/perks/`, and `/guides/` separate with a shared top switcher bar and compact Perks highlight (`#353`). |
+| `8` | Slack & Resend | Replace Slack Google Form with `/join/slack/` (Turnstile + Code of Conduct/Terms/Privacy consent in D1 + Resend email invite). Switch `/newsletter/` off Squarespace/Kit to **Resend** single opt-in plus optional unchecked checkbox on `/join/slack/` and `/founders/`. |
+| `9` | Regional `.co` Sites | Ship `coloradostartups.org` first, then roll out full parity to all `7` regional `.co` sites (`80/80`). |
+
 ## 🧭 Work Routing
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  F["Features & Improvements"] --> B["Project #13<br/>6 Next · 4 Ideas · Done"]
-  E["Store Checkout Gates"] --> I["GitHub Issues<br/>3 Open (#243, #272, #290)"]
+  F["Features & Improvements"] --> B["Project #13<br/>Mini-Plan Cards (P0 to P3)<br/>1 Card per Conversation"]
+  E["Bugs & Store Gates"] --> I["GitHub Issues<br/>5 Open (#352, #353, #243, #272, #290)"]
 ```
 
-## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (Active `P1` to `P3`)
+## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (Active Queue, Most to Least Important)
 
 | # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
-| `1` | `P1` | `Next` | [`#243`](https://github.com/Colorado-Startups/website/issues/243) (`/guildalf-app/`) | Open `/guildalf-app/` checkout links after Mac & Microsoft Store (`9P7QJ5K3KTHB`) approval |
-| `2` | `P2` | `Next` | [`#272`](https://github.com/Colorado-Startups/website/issues/272) (`/assistwen-app/`) | Update `/assistwen-app/` for `13+` AI desktops, Linux OSS link, live Store URLs & checkout |
-| `3` | `P1` | `Next` | [`#290`](https://github.com/Colorado-Startups/website/issues/290) (`/leaderbeard-app/`) | Open `/leaderbeard-app/` checkout & Store URLs after Mac + Microsoft (`9P7JGK30560N`) approval |
-| `4` | `P1` | `Next` | Linken App live Store URLs (`/linken-app/`) | Add live Mac App Store & Microsoft Store URLs once [`linken-pro#75`](https://github.com/Colorado-Startups/linken-pro/issues/75) clears (`$0` Linux OSS points to `Colorado-Startups/linken/releases/latest`) |
-| `5` | `P2` | `Next` | Leaderboard 3-yr customer revenue & capital tracks | D1 nomination extension (migrated from `#164`) |
-| `6` | `P2` | `Next` | Recruit Helios Mesa seats & track `heliosmesa.co` cutover | `heliosmesa.co` live (`80/80`); Western Slope volunteer recruiting remains |
-| `7` | `P1` | `Ideas` | Flip `/resourzeus-app/` `CHECKOUT.mode` to live | Open `$99` checkout after Mac & Microsoft Store (`9NC58FVRGBF2`) certification (`resourzeus-pro#4`) |
-| `8` | `P2` | `Ideas` | Companion App Storefronts live checkout | Unified gate for `/webseidon-app/` (`9P6PWGXGTVGG`), `/guildalf-app/`, `/assistwen-app/`, `/perkules-app/` (`#232`, `#243`, `#249`) |
-| `9` | `P2` | `Ideas` | Flip `/legallas-app/` `CHECKOUT.mode` to live | Open `$99` Mac App Store & Microsoft Store checkout after Mac & Microsoft Store approval |
-| `10` | `P3` | `Ideas` | SEO live IndexNow ping | Commit public key & configure `INDEXNOW_KEY` (`#210`) |
+| `1` | `P0` | `Next` | Colympus Main CTA & Purchase-Ready Character Shop (`PVTI_lADOE8y6T84BuKh2zhTgb1s`) | Header + hero `Download Colympus`, `/colympus/` shop slots, `/*-app/` primary CTA, `Leaderbeard` portrait (`10/10`) |
+| `2` | `P0` | `Next` | Unified `/leaderboards/` Hub & `7`-Metric Region Games (`PVTI_lADOE8y6T84BuKh2zhTgb4Y`) | `/leaderboards/`, live Karma sort (`N >= 5`), `7`-count Region Games + contributor region mapping |
+| `3` | `P0` | `Next` | Colympus RPG Quest Framing & Resources Switcher (`PVTI_lADOE8y6T84BuKh2zhTgb6I`) | Quest guides across `10` hubs, Resources/Perks/Guides switcher, close `#352` and `#353` |
+| `4` | `P0` | `Next` | Automated Slack Onboarding & Resend Email List (`PVTI_lADOE8y6T84BuKh2zhTgb8U`) | `/join/slack/` Turnstile + legal consent in D1 + Resend invite; `/newsletter/` single opt-in on Resend |
+| `5` | `P1` | `Next` | `7` Regional `.co` Sites Full Parity Rollout (`PVTI_lADOE8y6T84BuKh2zhTgb-g`) | Unified `7`-slot nav, `Download Colympus` CTA, Guild door, and quest framing (`80/80`) |
+| `6` | `P1` | `Next` | Leaderboard 3-yr customer revenue & capital tracks | D1 nomination extension (migrated from `#164`) |
+| `7` | `P1` | `Next` | Recruit Helios Mesa (Western Slope) seats | Grand Junction, Fruita, Palisade volunteer seats (`heliosmesa.co` live at `80/80`) |
+| `8` | `P1` | `Next` | Linken App live Store URLs (`/linken-app/`) | Wire live `$99.99` Mac & Microsoft Store URLs post-availability |
+| `9` | `P1` | `Next` | [`#272`](https://github.com/Colorado-Startups/website/issues/272) `/assistwen-app/` | Update `/assistwen-app/` for `13+` AI desktops, Linux OSS link, live Store URLs & checkout |
+| `10` | `P1` | `Next` | Flip `/resourzeus-app/` `CHECKOUT.mode` to live | Open checkout after Mac & Microsoft Store (`9NC58FVRGBF2`) approval (`resourzeus-pro#4`) |
+| `11` | `P2` | `Next` | [`#243`](https://github.com/Colorado-Startups/website/issues/243) `/guildalf-app/` | Open checkout after Mac (`U9VQ794NK3`) & Microsoft Store (`9P7QJ5K3KTHB`) approval |
+| `12` | `P2` | `Next` | [`#290`](https://github.com/Colorado-Startups/website/issues/290) `/leaderbeard-app/` | Open checkout after Mac & Microsoft Store (`9P7JGK30560N`) approval |
+| `13` | `P2` | `Ideas` | Companion App Storefronts (`Webseidon` & `Perkules`) | Live checkout after Store approvals (`9P6PWGXGTVGG`, `9N40BR42MJND`) |
+| `14` | `P2` | `Ideas` | Flip `/legallas-app/` `CHECKOUT.mode` to live | Open `$99` Mac & Microsoft Store checkout after approval |
+| `15` | `P3` | `Ideas` | SEO live IndexNow ping | Commit public key & configure `INDEXNOW_KEY` (`#210`) |
 
-## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (`3` Open Store Checkout Gates)
+## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (`5` Open: `2` Bugs + `3` Store Gates)
 
-| # | Priority | Issue | Status | Gate |
+| # | Priority | Issue | Kind | Status |
 | ---: | :---: | --- | --- | --- |
-| `1` | `P2` | [`#243`](https://github.com/Colorado-Startups/website/issues/243) `/guildalf-app/` checkout | `Open` | Blocked on Apple (`U9VQ794NK3`) & Microsoft Store (`9P7QJ5K3KTHB`) approval |
-| `2` | `P2` | [`#272`](https://github.com/Colorado-Startups/website/issues/272) `/assistwen-app/` Store URLs & checkout | `Open` | Blocked on signed `assistwen-pro#36` & Store approval |
-| `3` | `P2` | [`#290`](https://github.com/Colorado-Startups/website/issues/290) `/leaderbeard-app/` checkout | `Open` | Blocked on Apple & Microsoft (`9P7JGK30560N`) approval |
-| `Closed` | `Done` | [Closed issues](https://github.com/Colorado-Startups/website/issues?q=is%3Aissue+is%3Aclosed) | `Done` | `website#226` DNSSEC (`key_tag: 2371`), `#288` `CLOUDFLARE_DEPLOY_HOOK`, `#326` `561` resources + `18` FC anchors, `#57` AI baseline, `#262`/`#263` GNIS/map E2E, `#310`, `#313`, `#314` |
+| `1` | `Bug` | [`#352`](https://github.com/Colorado-Startups/website/issues/352) `/founders/` form button & helper copy | Bug (off board) | Open |
+| `2` | `Bug` | [`#353`](https://github.com/Colorado-Startups/website/issues/353) `/contribute/` perks count (`52` vs `47` open perks) | Bug (off board) | Open |
+| `3` | `P2` | [`#243`](https://github.com/Colorado-Startups/website/issues/243) `/guildalf-app/` checkout | Store gate | Blocked on Store approvals |
+| `4` | `P2` | [`#272`](https://github.com/Colorado-Startups/website/issues/272) `/assistwen-app/` Store URLs & checkout | Store gate | Blocked on `assistwen-pro` & Store approval |
+| `5` | `P2` | [`#290`](https://github.com/Colorado-Startups/website/issues/290) `/leaderbeard-app/` checkout | Store gate | Blocked on Store approvals |
+| `Closed` | `Done` | [Closed issues](https://github.com/Colorado-Startups/website/issues?q=is%3Aissue+is%3Aclosed) | Done | `website#226`, `#288`, `#326`, `#57`, `#262`, `#263`, `#310`, `#313`, `#314` |
 
 ## ✅ Shipped Milestones
 
 | Milestone | PRs / Issues | Outcome |
 | --- | --- | --- |
+| Public Site Unification | [`PR #354`](https://github.com/Colorado-Startups/website/pull/354) (`a685b45`) | `7`-slot single-row nav (`10/10` contract links), dual-pillar Startups & promoted Sponsors boards, live Founders Guild door, Contribute `24`-repo directory, Events subscribe bar, `10` Explore tiles, `4`-column footer, `/colympus/` portrait grid, tracking rules in `AGENTS.md`/`CLAUDE.md` |
 | Aero Plateau (`98 sq mi`) 4-Highway Loop | [`PR #257`](https://github.com/Colorado-Startups/website/pull/257) (`4ebea4e`) | Simplified Aero Plateau to `I-70 · E-470 · I-25 · I-225` (`98 sq mi`, `1.03x` SV, `4` roads) |
 | Genome Basin (`95 sq mi`) Loop & `build.mjs` Fix | [`PR #256`](https://github.com/Colorado-Startups/website/pull/256) (`ad04009`, `#265`) | Expanded Genome Basin to `I-225`, `US-285`, `CO-95` & `W Colfax` (`95 sq mi`, `1.00x` SV, `8` roads) + S1630 ramps & `50 m` shared-border check |
 | Space Peak (`93 sq mi`) Loop | [`PR #259`](https://github.com/Colorado-Startups/website/pull/259) (`a5dfeb7`, closes `#258`) | Smoothed Space Peak loop via Northgate Blvd, CO-83, CO-21 & CO-16 (`93 sq mi`, `0.98x` SV) |
