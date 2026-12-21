@@ -3,8 +3,8 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["10 Surfaces x 8 Live Sites (80/80)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Regional Workers (main be6bec0)"]
-  SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>5 Leaderboards · /resources/ (128/559 Pins) · /events/ (56/67 Pins) · /map/ (311 Pins)"]
+  HUB["10 Surfaces x 8 Live Sites (80/80)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Regional Workers (main b7a71ee)"]
+  SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>/leaderboards/ (5 dual-pillar boards, Karma N >= 5) · /resources/ (128/559 Pins) · /events/ (56/67 Pins) · /map/ (311 Pins)"]
   SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
   SITE --> MCP["MCP + 7-Site Search<br/>/mcp + /mcp/leaderbeard (6 tools) + Pagefind"]
   SITE --> GEO["3D Command HUD + Webseidon Copy Engine<br/>@cs/webseidon (v1.0.0) · DEM 3D Buildings · Core/Nearby Loops"]
@@ -23,19 +23,19 @@ flowchart LR
 | Seven regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.91x` to `1.03x` Silicon Valley; `Therma Caldera` renamed from `Therma Mesa` and `Helios Mesa` added per Decision 140) |
 | MCP & AI surface | `/mcp` umbrella + `6`-tool `/mcp/leaderbeard` (incl. `contributor_leaderboard`) + `9` keepers · `ai-catalog.json` · `server-card` (`SEP-2127`) |
 | Zone hardening | `TLS 1.2` minimum on `coloradostartups.org` (`TLS 1.1` refused), `HSTS` `1` year `includeSubDomains` via Worker, Cloudflare `security.txt` active (expires `2027-11-30`) |
-| Latest PRs | [`#355`](https://github.com/Colorado-Startups/website/pull/355) (`be6bec0`, Colympus main CTA, purchase-ready Character Shop, Colorado Startups Founders Guild & Founder Game copy, 9 `*-app` unlock reconciliation, `10/10` portraits w/ Leaderbeard XMP provenance) · [`#354`](https://github.com/Colorado-Startups/website/pull/354) (`a685b45`, 7-slot nav, dual-pillar boards, Guild door, Contribute hub, Colympus portraits, tracking docs) · [`#344`](https://github.com/Colorado-Startups/website/pull/344) (`b95f26b`, Helios Mesa `86 sq mi` Mack/Whitewater/`CO-340` loop + MCP UI card) · [`#343`](https://github.com/Colorado-Startups/website/pull/343) (`0852e6a`, 7-region rollout: `Therma Caldera` + `Helios Mesa`) |
+| Latest PRs | [`#356`](https://github.com/Colorado-Startups/website/pull/356) (`b7a71ee`, Unified `/leaderboards/` hub, progressive live World Impact Karma sorting `N >= 5` on Startups/Investors/Sponsors/Mentors, 7-metric Region Games with opt-in `data/contributor-leaderboard/regions.yaml`) · [`#355`](https://github.com/Colorado-Startups/website/pull/355) (`be6bec0`, Colympus main CTA, purchase-ready Character Shop, Colorado Startups Founders Guild & Founder Game copy, 9 `*-app` unlock reconciliation, `10/10` portraits w/ Leaderbeard XMP provenance) · [`#354`](https://github.com/Colorado-Startups/website/pull/354) (`a685b45`, 7-slot nav, dual-pillar boards, Guild door, Contribute hub, Colympus portraits, tracking docs) · [`#344`](https://github.com/Colorado-Startups/website/pull/344) (`b95f26b`, Helios Mesa `86 sq mi` Mack/Whitewater/`CO-340` loop + MCP UI card) |
 
 ## Seven Regions (`< 100 sq mi`, Live Region Games)
 
-| Rank | Region | Area / Span / Roads | Core Cities | Score & Counts (`S · I · Sp · M · E · R`) | Live Surface |
+| Rank | Region | Area / Span / Roads | Core Cities | Score & Counts (`S · I · Sp · M · C · E · R`) | Live Surface |
 | :---: | --- | --- | --- | --- | --- |
-| `#1` | Photon Mountain | `92 sq mi · 27.3 mi · 9 roads` | Boulder, Golden, Arvada, Denver (West) | `358` (`69S · 47I · 5Sp · 7M · 12E · 230R`) | [`photonmountain.co`](https://photonmountain.co) |
-| `#2` | Genome Basin | `95 sq mi · 14.6 mi · 8 roads` | Aurora, Glendale, Cherry Hills Village, Denver (East/South) | `72` (`15S · 7I · 3Sp · 1M · 29E · 21R`) | [`genomebasin.co`](https://genomebasin.co) |
-| `#3` | Space Peak | `93 sq mi · 22.7 mi · 5 roads` | Colorado Springs, Fountain | `58` (`7S · 2I · 1Sp · 3M · 13E · 36R`) | [`spacepeak.co`](https://spacepeak.co) |
-| `#4` | Fusion Canyon | `98 sq mi · 24.9 mi · 8 roads` | Fort Collins, Loveland, Windsor, Greeley | `38` (`3S · 1I · 2Sp · 2M · 0E · 34R`) | [`fusioncanyon.co`](https://fusioncanyon.co) |
-| `#5` | Aero Plateau | `98 sq mi · 15.5 mi · 4 roads` | Centennial, Lone Tree, Greenwood Village | `20` (`7S · 1I · 1Sp · 0M · 1E · 11R`) | [`aeroplateau.co`](https://aeroplateau.co) |
-| `#6` | Therma Caldera | `98 sq mi · 21.8 mi · 8 roads` | Durango, Bayfield, Ignacio | `12` (`2S · 3I · 1Sp · 1M · 0E · 7R`) | [`thermacaldera.co`](https://thermacaldera.co) (`thermamesa.co` 301) |
-| `#7` | Helios Mesa | `86 sq mi · 30.2 mi · 11 roads` | Grand Junction, Fruita, Palisade (`Mack`, `Whitewater` endpoints) | Live (`#343`, `#344`) | [`heliosmesa.co`](https://heliosmesa.co) |
+| `#1` | Photon Mountain | `92 sq mi · 27.3 mi · 9 roads` | Boulder, Golden, Arvada, Denver (West) | `390` (`69S · 47I · 5Sp · 7M · 0C · 12E · 250R`) | [`photonmountain.co`](https://photonmountain.co) |
+| `#2` | Genome Basin | `95 sq mi · 14.6 mi · 8 roads` | Aurora, Glendale, Cherry Hills Village, Denver (East/South) | `81` (`15S · 7I · 3Sp · 1M · 0C · 28E · 27R`) | [`genomebasin.co`](https://genomebasin.co) |
+| `#3` | Space Peak | `93 sq mi · 22.7 mi · 5 roads` | Colorado Springs, Fountain | `63` (`7S · 2I · 1Sp · 3M · 0C · 12E · 38R`) | [`spacepeak.co`](https://spacepeak.co) |
+| `#4` | Fusion Canyon | `98 sq mi · 24.9 mi · 8 roads` | Fort Collins, Loveland, Windsor, Greeley | `45` (`3S · 1I · 2Sp · 2M · 0C · 0E · 37R`) | [`fusioncanyon.co`](https://fusioncanyon.co) |
+| `#5` | Aero Plateau | `98 sq mi · 15.5 mi · 4 roads` | Centennial, Lone Tree, Greenwood Village | `21` (`7S · 1I · 2Sp · 0M · 0C · 0E · 11R`) | [`aeroplateau.co`](https://aeroplateau.co) |
+| `#6` | Therma Caldera | `98 sq mi · 21.8 mi · 8 roads` | Durango, Bayfield, Ignacio | `14` (`2S · 3I · 1Sp · 1M · 0C · 0E · 7R`) | [`thermacaldera.co`](https://thermacaldera.co) (`thermamesa.co` 301) |
+| `#7` | Helios Mesa | `86 sq mi · 30.2 mi · 11 roads` | Grand Junction, Fruita, Palisade (`Mack`, `Whitewater` endpoints) | `2` (`2S · 0I · 0Sp · 0M · 0C · 0E · 0R`) | [`heliosmesa.co`](https://heliosmesa.co) |
 
 ## 🎓 Volunteer Track (`30/30` Seats) & Keepers
 
@@ -86,16 +86,15 @@ flowchart LR
 
 | # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
-| `1` | `P0` | `Next` | Unified `/leaderboards/` Hub & `7`-Metric Region Games (`PVTI_lADOE8y6T84BuKh2zhTgb4Y`) | `/leaderboards/`, live Karma sort (`N >= 5`), `7`-count Region Games + contributor region mapping |
-| `2` | `P0` | `Next` | Colympus RPG Quest Framing & Resources Switcher (`PVTI_lADOE8y6T84BuKh2zhTgb6I`) | Quest guides across `10` hubs, Resources/Perks/Guides switcher, close `#352` and `#353` |
-| `3` | `P0` | `Next` | Automated Slack Onboarding & Resend Email List (`PVTI_lADOE8y6T84BuKh2zhTgb8U`) | `/join/slack/` Turnstile + legal consent in D1 + Resend invite; `/newsletter/` single opt-in on Resend |
-| `4` | `P1` | `Next` | `7` Regional `.co` Sites Full Parity Rollout (`PVTI_lADOE8y6T84BuKh2zhTgb-g`) | Unified `7`-slot nav, `Download Colympus` CTA, Guild door, and quest framing (`80/80`) |
-| `5` | `P1` | `Next` | Colympus Store Launch (`PVTI_lADOE8y6T84BuKh2zhTiPvA`) | Flip `/colympus/` `CHECKOUT.mode` live after Mac (`U9VQ794NK3`) & Microsoft Store approval; pin `leaderbeard` from `Colorado-Startups/brand`; `/assistwen-app/` 13+ AI clients; PR #355 polish follow-ups |
-| `6` | `P1` | `Next` | Leaderboard 3-yr customer revenue & capital tracks (`PVTI_lADOE8y6T84BuKh2zhQqlXs`) | D1 nomination extension (migrated from `#164`) |
-| `7` | `P1` | `Next` | Recruit Helios Mesa (Western Slope) seats (`PVTI_lADOE8y6T84BuKh2zhQqlbw`) | Grand Junction, Fruita, Palisade volunteer seats (`heliosmesa.co` live at `80/80`) |
-| `8` | `P3` | `Ideas` | SEO live IndexNow ping (`PVTI_lADOE8y6T84BuKh2zhQqloU`) | Commit public key & configure `INDEXNOW_KEY` (`#210`) |
+| `1` | `P0` | `Next` | Colympus RPG Quest Framing & Resources Switcher (`PVTI_lADOE8y6T84BuKh2zhTgb6I`) | Quest guides across `10` hubs, Resources/Perks/Guides switcher, close `#352` and `#353` |
+| `2` | `P0` | `Next` | Automated Slack Onboarding & Resend Email List (`PVTI_lADOE8y6T84BuKh2zhTgb8U`) | `/join/slack/` Turnstile + legal consent in D1 + Resend invite; `/newsletter/` single opt-in on Resend |
+| `3` | `P1` | `Next` | `7` Regional `.co` Sites Full Parity Rollout (`PVTI_lADOE8y6T84BuKh2zhTgb-g`) | Unified `7`-slot nav, `Download Colympus` CTA, Guild door, and quest framing (`80/80`) |
+| `4` | `P1` | `Next` | Colympus Store Launch (`PVTI_lADOE8y6T84BuKh2zhTiPvA`) | Flip `/colympus/` `CHECKOUT.mode` live after Mac (`U9VQ794NK3`) & Microsoft Store approval; pin `leaderbeard` from `Colorado-Startups/brand`; `/assistwen-app/` 13+ AI clients; PR #355 polish follow-ups |
+| `5` | `P1` | `Next` | Leaderboard 3-yr customer revenue & capital tracks (`PVTI_lADOE8y6T84BuKh2zhQqlXs`) | D1 nomination extension (migrated from `#164`) |
+| `6` | `P1` | `Next` | Recruit Helios Mesa (Western Slope) seats (`PVTI_lADOE8y6T84BuKh2zhQqlbw`) | Grand Junction, Fruita, Palisade volunteer seats (`heliosmesa.co` live at `80/80`) |
+| `7` | `P3` | `Ideas` | SEO live IndexNow ping (`PVTI_lADOE8y6T84BuKh2zhQqloU`) | Commit public key & configure `INDEXNOW_KEY` (`#210`) |
 
-*Done / `[Superseded]` DraftIssues awaiting permanent deletion confirmation: `PVTI_lADOE8y6T84BuKh2zhTgb1s` (Card #1, merged in PR #355), `PVTI_lADOE8y6T84BuKh2zhQ3j4Q`, `PVTI_lADOE8y6T84BuKh2zhQ3rdw`, `PVTI_lADOE8y6T84BuKh2zhQqliQ`, and `PVTI_lADOE8y6T84BuKh2zhQvZrM`.*
+*Completed `P0` cards on Board #13 (`Done`): `PVTI_lADOE8y6T84BuKh2zhTgb1s` (PR `#355`, Colympus Main CTA & Character Shop) and `PVTI_lADOE8y6T84BuKh2zhTgb4Y` (PR `#356`, Unified `/leaderboards/` Hub, Live Karma Sorting & 7-Metric Region Games). The 4 `[Superseded]` DraftIssues (`PVTI_lADOE8y6T84BuKh2zhQ3j4Q`, `PVTI_lADOE8y6T84BuKh2zhQ3rdw`, `PVTI_lADOE8y6T84BuKh2zhQqliQ`, `PVTI_lADOE8y6T84BuKh2zhQvZrM`) are archived.*
 
 ## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (`2` Open Bugs)
 
@@ -109,6 +108,7 @@ flowchart LR
 
 | Milestone | PRs / Issues | Outcome |
 | --- | --- | --- |
+| Unified `/leaderboards/` Hub & `7`-Metric Region Games | [`PR #356`](https://github.com/Colorado-Startups/website/pull/356) (`b7a71ee`) | Added `/leaderboards/` comparing all `5` dual-pillar boards (`Startups`, `Investors`, `Sponsors`, `Mentors`, `Contributors`); progressive live World Impact Karma sorting (`bayesian_score` desc, `N >= 5`) on Startups/Investors/Sponsors/Mentors with April lock copy; expanded Region Games across site, open data, Markdown twins, and MCP to all `7` public counts with opt-in `data/contributor-leaderboard/regions.yaml` (`\|additions\| + \|deletions\|`, omitted from polygon counts); Decision 17 isolation & home budget verified |
 | Colympus Main CTA & Character Shop | [`PR #355`](https://github.com/Colorado-Startups/website/pull/355) (`be6bec0`) | Primary gold **Download Colympus** CTA in header (single-row across `1200`-`1440`px) & hero; free `$0` download for **Colorado Startups Founders Guild** & **Founder Game** (briefly noting separate guild for founders anywhere); purchase-ready `/colympus/` slots (`CHECKOUT.mode = "closed"`, `$99.99` per teammate / `$499.99` Full Team Pack); zero `Sample Mode`; all 9 `*-app` pages reconciled to unlock inside Colympus; `10/10` portraits with Leaderbeard IPTC/XMP provenance & `/credits/` entry; README MCP topology fix |
 | Public Site Unification | [`PR #354`](https://github.com/Colorado-Startups/website/pull/354) (`a685b45`) | `7`-slot single-row nav (`10/10` contract links), dual-pillar Startups & promoted Sponsors boards, live Founders Guild door, Contribute `24`-repo directory, Events subscribe bar, `10` Explore tiles, `4`-column footer, `/colympus/` portrait grid, tracking rules in `AGENTS.md`/`CLAUDE.md` |
 | Tracks `9` to `12` & Direct Deploys | [`PR #327`](https://github.com/Colorado-Startups/website/pull/327) to [`PR #332`](https://github.com/Colorado-Startups/website/pull/332) | Live World Impact Karma (`ANON_ID_SALT`), `4`-board rolling `$/#` submissions, `website#300` unblocked, `resourzeus#24` (`1.0.1`), `559/621` Resources parity, Webseidon `#49` + `311` street pins, direct `main` Workers Builds deploys |

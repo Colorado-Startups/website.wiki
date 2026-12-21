@@ -11,6 +11,7 @@ graph TD
 
 ## Navigate
 - [Home](Home)
+- [All Leaderboards](https://coloradostartups.org/leaderboards/)
 - [Seven Regions](https://coloradostartups.org/regions/)
 - [Volunteer Apply](https://coloradostartups.org/get-involved/apply/)
 - [Project #13 (Features)](https://github.com/orgs/Colorado-Startups/projects/13)
