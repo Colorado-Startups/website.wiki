@@ -3,7 +3,7 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["10 Surfaces x 8 Live Sites (80/80)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Regional Workers (main b7a71ee)"]
+  HUB["10 Surfaces x 8 Live Sites (80/80)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Regional Workers (main c060df1)"]
   SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>/leaderboards/ (5 dual-pillar boards, Karma N >= 5) · /resources/ (128/559 Pins) · /events/ (56/67 Pins) · /map/ (311 Pins)"]
   SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
   SITE --> MCP["MCP + 7-Site Search<br/>/mcp + /mcp/leaderbeard (6 tools) + Pagefind"]
@@ -23,7 +23,7 @@ flowchart LR
 | Seven regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.91x` to `1.03x` Silicon Valley; `Therma Caldera` renamed from `Therma Mesa` and `Helios Mesa` added per Decision 140) |
 | MCP & AI surface | `/mcp` umbrella + `6`-tool `/mcp/leaderbeard` (incl. `contributor_leaderboard`) + `9` keepers · `ai-catalog.json` · `server-card` (`SEP-2127`) |
 | Zone hardening | `TLS 1.2` minimum on `coloradostartups.org` (`TLS 1.1` refused), `HSTS` `1` year `includeSubDomains` via Worker, Cloudflare `security.txt` active (expires `2027-11-30`) |
-| Latest PRs | [`#356`](https://github.com/Colorado-Startups/website/pull/356) (`b7a71ee`, Unified `/leaderboards/` hub, progressive live World Impact Karma sorting `N >= 5` on Startups/Investors/Sponsors/Mentors, 7-metric Region Games with opt-in `data/contributor-leaderboard/regions.yaml`) · [`#355`](https://github.com/Colorado-Startups/website/pull/355) (`be6bec0`, Colympus main CTA, purchase-ready Character Shop, Colorado Startups Founders Guild & Founder Game copy, 9 `*-app` unlock reconciliation, `10/10` portraits w/ Leaderbeard XMP provenance) · [`#354`](https://github.com/Colorado-Startups/website/pull/354) (`a685b45`, 7-slot nav, dual-pillar boards, Guild door, Contribute hub, Colympus portraits, tracking docs) · [`#344`](https://github.com/Colorado-Startups/website/pull/344) (`b95f26b`, Helios Mesa `86 sq mi` Mack/Whitewater/`CO-340` loop + MCP UI card) |
+| Latest PRs | [`#358`](https://github.com/Colorado-Startups/website/pull/358) (`c060df1`, Colympus character quest guide banners across all 10 main hub pages, shared `Resources / Perks / Guides` top switcher + `$2.4M+` perks highlight on `/ecosystem-canvas/`, closed `#352` and `#353`) · [`#357`](https://github.com/Colorado-Startups/website/pull/357) (`cbf89b9`, README `/leaderboards/` row & keepers diagram sync) · [`#356`](https://github.com/Colorado-Startups/website/pull/356) (`b7a71ee`, Unified `/leaderboards/` hub, progressive live World Impact Karma sorting `N >= 5` on Startups/Investors/Sponsors/Mentors, 7-metric Region Games with opt-in `data/contributor-leaderboard/regions.yaml`) · [`#355`](https://github.com/Colorado-Startups/website/pull/355) (`be6bec0`, Colympus main CTA, purchase-ready Character Shop, Colorado Startups Founders Guild & Founder Game copy, 9 `*-app` unlock reconciliation, `10/10` portraits w/ Leaderbeard XMP provenance) · [`#354`](https://github.com/Colorado-Startups/website/pull/354) (`a685b45`, 7-slot nav, dual-pillar boards, Guild door, Contribute hub, Colympus portraits, tracking docs) · [`#344`](https://github.com/Colorado-Startups/website/pull/344) (`b95f26b`, Helios Mesa `86 sq mi` Mack/Whitewater/`CO-340` loop + MCP UI card) |
 
 ## Seven Regions (`< 100 sq mi`, Live Region Games)
 
@@ -67,9 +67,9 @@ flowchart LR
 | `2` | Leaderboards | Keep existing URLs, add `/leaderboards/` comparing all `5` boards, and allow live World Impact Karma sorting once entries hit `N >= 5` ratings. |
 | `3` | Region Games | Expand from `4` to all `7` public counts: `Startups + Investors + Sponsors + Mentors + Contributors + Events + Resources`. |
 | `4` | Contributor Attribution | Measure `\|additions\| + \|deletions\|` (deletions count equally with additions); contributors explicitly identify their Colorado region. |
-| `5` | Colympus & RPG Feel | Bring Colympus characters and RPG quest framing onto every main hub page in Colorado State Brand v5 light colors; finish `Leaderbeard` portrait (`10/10`) and wire store purchase slots ready to flip live on approval. |
-| `6` | Founders Guild | Keep on-site `/founders/` application form (re-labeled `Apply to join the Guild`, `#352`) beside `Enter Guild` to `guild.coloradostartups.org`. |
-| `7` | Resources & Perks | Keep `/ecosystem-canvas/`, `/perks/`, and `/guides/` separate with a shared top switcher bar and compact Perks highlight (`#353`). |
+| `5` | Colympus & RPG Feel | Bring Colympus characters and RPG quest framing onto every main hub page in Colorado State Brand v5 light colors; finish `Leaderbeard` portrait (`10/10`) and wire store purchase slots ready to flip live on approval. (Shipped via `#355` and `#358`.) |
+| `6` | Founders Guild | Keep on-site `/founders/` application form (re-labeled `Apply to join the Guild`, `#352`) beside `Enter Guild` to `guild.coloradostartups.org`. (Shipped via `#358`.) |
+| `7` | Resources & Perks | Keep `/ecosystem-canvas/`, `/perks/`, and `/guides/` separate with a shared top switcher bar and compact Perks highlight (`#353`). (Shipped via `#358`.) |
 | `8` | Slack & Resend | Replace Slack Google Form with `/join/slack/` (Turnstile + Code of Conduct/Terms/Privacy consent in D1 + Resend email invite). Switch `/newsletter/` off Squarespace/Kit to **Resend** single opt-in plus optional unchecked checkbox on `/join/slack/` and `/founders/`. |
 | `9` | Regional `.co` Sites | Ship `coloradostartups.org` first, then roll out full parity to all `7` regional `.co` sites (`80/80`). |
 
