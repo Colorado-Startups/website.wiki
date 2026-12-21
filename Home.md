@@ -64,7 +64,7 @@ flowchart LR
 | # | Area | Decision |
 | ---: | --- | --- |
 | `1` | Main CTA & Hero | Make **Download Colympus** (`/colympus/`, free `$0` download) the primary gold button in header and hero, beside **Founders Guild**, **Join the Slack**, and **Join the LinkedIn Group**, keeping the Colorado Region Games map above the fold. |
-| `2` | Leaderboards | Keep existing URLs, add `/leaderboards/` comparing all `5` boards, and allow live World Impact Karma sorting once entries hit `N >= 5` ratings. |
+| `2` | Leaderboards | Keep existing URLs, add `/leaderboards/` comparing all `5` boards. Startups, Investors, Sponsors, and Mentors use year-by-year (`1`-year / past-year) submissions only (no `3`-year window). Contributors updates continuously via GitHub sync. World Impact Karma ratings are open in real time at any point, with live sorting once entries hit `N >= 5` ratings. |
 | `3` | Region Games | Expand from `4` to all `7` public counts: `Startups + Investors + Sponsors + Mentors + Contributors + Events + Resources`. |
 | `4` | Contributor Attribution | Measure `\|additions\| + \|deletions\|` (deletions count equally with additions); contributors explicitly identify their Colorado region. |
 | `5` | Colympus & RPG Feel | Bring Colympus characters and RPG quest framing onto every main hub page in Colorado State Brand v5 light colors; finish `Leaderbeard` portrait (`10/10`) and wire store purchase slots ready to flip live on approval. (Shipped via `#355` and `#358`.) |
@@ -90,7 +90,7 @@ flowchart LR
 | `2` | `P0` | `Next` | Pull Shipped Brand Rive Scenes & LTX Clips + Lazy Rive Runtime (`PVTI_lADOE8y6T84BuKh2zhTmnNg`) | Pin `11` `.riv` scenes and `10` LTX loops in `brand.lock.json`; lazy `@rive-app/canvas` runtime with poster & reduced-motion fallback |
 | `3` | `P0` | `Next` | Sunlit Panoramic Homepage Hero & Single-CTA Cleanup (`PVTI_lADOE8y6T84BuKh2zhTmnRo`) | Sunlit alpine panorama hero stage with single primary `Download Colympus` CTA (`<= 60` words) |
 | `4` | `P1` | `Next` | Colympus Store Launch (`PVTI_lADOE8y6T84BuKh2zhTiPvA`) | Flip `/colympus/` `CHECKOUT.mode` live after Mac (`U9VQ794NK3`) & Microsoft Store approval; pin `leaderbeard` from `Colorado-Startups/brand`; `/assistwen-app/` 13+ AI clients; PR #355 polish follow-ups |
-| `5` | `P1` | `Next` | Leaderboard 3-yr customer revenue & capital tracks (`PVTI_lADOE8y6T84BuKh2zhQqlXs`) | D1 nomination extension (migrated from `#164`) |
+| `5` | `P1` | `Next` | Align Startups & Investors nominations to `1`-year (past-year) submissions (`PVTI_lADOE8y6T84BuKh2zhQqlXs`) | Replace legacy `3`-year fields on `/leaderboard/nominate/` and `/investors/nominate/` to match Sponsors & Mentors past-year submissions; Contributors stays continuous and Karma stays real-time |
 | `6` | `P1` | `Next` | Recruit Helios Mesa (Western Slope) seats (`PVTI_lADOE8y6T84BuKh2zhQqlbw`) | Grand Junction, Fruita, Palisade volunteer seats (`heliosmesa.co` live at `80/80`) |
 | `7` | `P1` | `Ideas` | Cartographer's Colorado Atlas & Animated Region Games Stage (`PVTI_lADOE8y6T84BuKh2zhTmnVw`) | Interactive region atlas and animated Region Games presentation |
 | `8` | `P2` | `Ideas` | Interactive Rive L0-L5 Mountain Ascent & Animated Keeper Showcase (`PVTI_lADOE8y6T84BuKh2zhTmnbY`) | Interactive ascent progression and lazy Rive keeper portraits |
