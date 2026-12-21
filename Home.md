@@ -22,6 +22,7 @@ flowchart LR
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
 | Seven regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.91x` to `1.03x` Silicon Valley; `Therma Caldera` renamed from `Therma Mesa` and `Helios Mesa` added per Decision 140) |
 | MCP & AI surface | `/mcp` umbrella + `6`-tool `/mcp/leaderbeard` (incl. `contributor_leaderboard`) + `9` keepers · `ai-catalog.json` · `server-card` (`SEP-2127`) |
+| Zone hardening | `TLS 1.2` minimum on `coloradostartups.org` (`TLS 1.1` refused), `HSTS` `1` year `includeSubDomains` via Worker, Cloudflare `security.txt` active (expires `2027-11-30`) |
 | Latest PRs | [`#354`](https://github.com/Colorado-Startups/website/pull/354) (`a685b45`, 7-slot nav, dual-pillar boards, Guild door, Contribute hub, Colympus portraits, tracking docs) · [`#344`](https://github.com/Colorado-Startups/website/pull/344) (`b95f26b`, Helios Mesa `86 sq mi` Mack/Whitewater/`CO-340` loop + MCP UI card) · [`#343`](https://github.com/Colorado-Startups/website/pull/343) (`0852e6a`, 7-region rollout: `Therma Caldera` + `Helios Mesa`) · [`#332`](https://github.com/Colorado-Startups/website/pull/332) (direct `main` deploy) |
 
 ## Seven Regions (`< 100 sq mi`, Live Region Games)
@@ -117,6 +118,8 @@ flowchart LR
 | Milestone | PRs / Issues | Outcome |
 | --- | --- | --- |
 | Public Site Unification | [`PR #354`](https://github.com/Colorado-Startups/website/pull/354) (`a685b45`) | `7`-slot single-row nav (`10/10` contract links), dual-pillar Startups & promoted Sponsors boards, live Founders Guild door, Contribute `24`-repo directory, Events subscribe bar, `10` Explore tiles, `4`-column footer, `/colympus/` portrait grid, tracking rules in `AGENTS.md`/`CLAUDE.md` |
+| Tracks `9` to `12` & Direct Deploys | [`PR #327`](https://github.com/Colorado-Startups/website/pull/327) to [`PR #332`](https://github.com/Colorado-Startups/website/pull/332) | Live World Impact Karma (`ANON_ID_SALT`), `4`-board rolling `$/#` submissions, `website#300` unblocked, `resourzeus#24` (`1.0.1`), `559/621` Resources parity, Webseidon `#49` + `311` street pins, direct `main` Workers Builds deploys |
+| Quality Page Credits Tab | [`PR #188`](https://github.com/Colorado-Startups/website/pull/188) | Added Pylon's **Credits (Consumption)** tab to `colorado-startups.github.io/website/` |
 | Aero Plateau (`98 sq mi`) 4-Highway Loop | [`PR #257`](https://github.com/Colorado-Startups/website/pull/257) (`4ebea4e`) | Simplified Aero Plateau to `I-70 · E-470 · I-25 · I-225` (`98 sq mi`, `1.03x` SV, `4` roads) |
 | Genome Basin (`95 sq mi`) Loop & `build.mjs` Fix | [`PR #256`](https://github.com/Colorado-Startups/website/pull/256) (`ad04009`, `#265`) | Expanded Genome Basin to `I-225`, `US-285`, `CO-95` & `W Colfax` (`95 sq mi`, `1.00x` SV, `8` roads) + S1630 ramps & `50 m` shared-border check |
 | Space Peak (`93 sq mi`) Loop | [`PR #259`](https://github.com/Colorado-Startups/website/pull/259) (`a5dfeb7`, closes `#258`) | Smoothed Space Peak loop via Northgate Blvd, CO-83, CO-21 & CO-16 (`93 sq mi`, `0.98x` SV) |
