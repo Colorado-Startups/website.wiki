@@ -86,7 +86,7 @@ flowchart LR
 
 | # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
-| `1` | `P1` | `Next` | Colympus Store Launch (`PVTI_lADOE8y6T84BuKh2zhTiPvA`) | Flip `/colympus/` `CHECKOUT.mode` live after Mac (`U9VQ794NK3`) & Microsoft Store approval; `/assistwen-app/` 13+ AI clients; PR #355 polish follow-ups |
+| `1` | `P1` | `Next` | Colympus Store Launch (`PVTI_lADOE8y6T84BuKh2zhTiPvA`) | Flip `/colympus/` & `*-app` `CHECKOUT.mode` live after Mac (`U9VQ794NK3`) & Microsoft Store (`9N8JFFB6R9CN`, Submission 1 `In draft`) approval (ready-now pre-launch items shipped in PR `#396`) |
 | `2` | `P1` | `Next` | Recruit Helios Mesa (Western Slope) seats (`PVTI_lADOE8y6T84BuKh2zhQqlbw`) | Grand Junction, Fruita, Palisade volunteer seats (`heliosmesa.co` live at `80/80`) |
 | `3` | `P3` | `Ideas` | SEO live IndexNow ping (`PVTI_lADOE8y6T84BuKh2zhQqloU`) | Commit public key & configure `INDEXNOW_KEY` (`#210`) |
 
