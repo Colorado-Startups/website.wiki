@@ -3,8 +3,8 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["10 Surfaces x 8 Live Sites (80/80)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Regional Workers (main eb00213)"]
-  SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>/leaderboards/ (5 dual-pillar boards, Karma N >= 5) · /resources/ (128/559 Pins) · /events/ (52/68 Pins) · /map/ (306 Pins)"]
+  HUB["10 Surfaces x 8 Live Sites (80/80)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Regional Workers (main ce56f31)"]
+  SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>/leaderboards/ (5 dual-pillar boards, Karma N >= 5) · /resources/ (138/556 Pins) · /events/ (52/68 Pins) · /map/ (316 Pins)"]
   SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
   SITE --> MCP["MCP + 8-Site Search<br/>/mcp + /mcp/leaderbeard (6 tools) + Pagefind"]
   SITE --> GEO["3D Command HUD + Webseidon Copy Engine<br/>@cs/webseidon (v1.0.0) · DEM 3D Buildings · Core/Nearby Loops"]
@@ -17,7 +17,7 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Live network | [`coloradostartups.org`](https://coloradostartups.org) + `7` regional `.co` Workers (`80/80` `sites:check` contract surfaces passing, `$0` extra spend) |
-| Live data (`CC0 1.0`) | `115` Startups (`73` pins) · `42` Investors (`28` pins) · `14` Sponsors (`13` pins) · `14` Mentors (`12` pins) · `5` Contributors (`27` repos) · `559` active Resources (`128` pins, `18` FC anchors) across all `7` sites · `68` Events (`52` pins) -> **`306` total street pins** (`/data/*.json`) |
+| Live data (`CC0 1.0`) | `115` Startups (`73` pins) · `42` Investors (`28` pins) · `14` Sponsors (`13` pins) · `14` Mentors (`12` pins) · `5` Contributors (`27` repos) · `556` active Resources (`138` pins, `18` FC anchors) across all `7` sites · `68` Events (`52` pins) -> **`316` total street pins** (`/data/*.json`) |
 | 3D Map & Copy Engine | `@colorado-startups/webseidon@1.0.0` (MapLibre 6 + OpenFreeMap Liberty/Dark + Mapterhorn 3D DEM + VersaTiles WebP satellite, Alpine/Satellite/Night, Day/Golden/Dusk, corridors, flow arcs, Orbit, lazy 3D towers on `/leaderboard/` and seat terrain maps on `/get-involved/`, `ws-buildings-3d`, Command HUD) + 8-site Pagefind search + `tightenCopy` / HTML5-safe `auditHtmlCopy` |
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
 | Seven regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.91x` to `1.03x` Silicon Valley; `Therma Caldera` renamed from `Therma Mesa` and `Helios Mesa` added per Decision 140) |
@@ -29,13 +29,13 @@ flowchart LR
 
 | Rank | Region | Area / Span / Roads | Core Cities | Score & Counts (`S · I · Sp · M · C · E · R`) | Live Surface |
 | :---: | --- | --- | --- | --- | --- |
-| `#1` | Photon Mountain | `92 sq mi · 27.3 mi · 9 roads` | Boulder, Golden, Arvada, Denver (West) | `390` (`69S · 47I · 5Sp · 7M · 0C · 12E · 250R`) | [`photonmountain.co`](https://photonmountain.co) |
-| `#2` | Genome Basin | `95 sq mi · 14.6 mi · 8 roads` | Aurora, Glendale, Cherry Hills Village, Denver (East/South) | `80` (`15S · 6I · 3Sp · 1M · 0C · 28E · 27R`) | [`genomebasin.co`](https://genomebasin.co) |
-| `#3` | Space Peak | `93 sq mi · 22.7 mi · 5 roads` | Colorado Springs, Fountain | `63` (`7S · 2I · 1Sp · 3M · 0C · 12E · 38R`) | [`spacepeak.co`](https://spacepeak.co) |
-| `#4` | Fusion Canyon | `98 sq mi · 24.9 mi · 8 roads` | Fort Collins, Loveland, Windsor, Greeley | `45` (`3S · 1I · 2Sp · 2M · 0C · 0E · 37R`) | [`fusioncanyon.co`](https://fusioncanyon.co) |
+| `#1` | Photon Mountain | `92 sq mi · 27.3 mi · 9 roads` | Boulder, Golden, Arvada, Denver (West) | `385` (`69S · 46I · 5Sp · 7M · 0C · 12E · 246R`) | [`photonmountain.co`](https://photonmountain.co) |
+| `#2` | Genome Basin | `95 sq mi · 14.6 mi · 8 roads` | Aurora, Glendale, Cherry Hills Village, Denver (East/South) | `81` (`15S · 6I · 3Sp · 1M · 0C · 28E · 28R`) | [`genomebasin.co`](https://genomebasin.co) |
+| `#3` | Space Peak | `93 sq mi · 22.7 mi · 5 roads` | Colorado Springs, Fountain | `62` (`7S · 2I · 1Sp · 3M · 0C · 12E · 37R`) | [`spacepeak.co`](https://spacepeak.co) |
+| `#4` | Fusion Canyon | `98 sq mi · 24.9 mi · 8 roads` | Fort Collins, Loveland, Windsor, Greeley | `44` (`3S · 0I · 2Sp · 2M · 0C · 0E · 37R`) | [`fusioncanyon.co`](https://fusioncanyon.co) |
 | `#5` | Aero Plateau | `98 sq mi · 15.5 mi · 4 roads` | Centennial, Lone Tree, Greenwood Village | `22` (`7S · 1I · 2Sp · 0M · 0C · 1E · 11R`) | [`aeroplateau.co`](https://aeroplateau.co) |
-| `#6` | Therma Caldera | `98 sq mi · 21.8 mi · 8 roads` | Durango, Bayfield, Ignacio | `14` (`2S · 3I · 1Sp · 1M · 0C · 0E · 7R`) | [`thermacaldera.co`](https://thermacaldera.co) (`thermamesa.co` 301) |
-| `#7` | Helios Mesa | `86 sq mi · 30.2 mi · 11 roads` | Grand Junction, Fruita, Palisade (`Mack`, `Whitewater` endpoints) | `3` (`2S · 1I · 0Sp · 0M · 0C · 0E · 0R`) | [`heliosmesa.co`](https://heliosmesa.co) |
+| `#6` | Therma Caldera | `98 sq mi · 21.8 mi · 8 roads` | Durango, Bayfield, Ignacio | `15` (`2S · 3I · 1Sp · 1M · 0C · 0E · 8R`) | [`thermacaldera.co`](https://thermacaldera.co) (`thermamesa.co` 301) |
+| `#7` | Helios Mesa | `86 sq mi · 30.2 mi · 11 roads` | Grand Junction, Fruita, Palisade (`Mack`, `Whitewater` endpoints) | `9` (`2S · 1I · 0Sp · 0M · 0C · 0E · 6R`) | [`heliosmesa.co`](https://heliosmesa.co) |
 
 ## 🎓 Volunteer Track (`30/30` Seats) & Keepers
 
@@ -86,14 +86,11 @@ flowchart LR
 
 | # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
-| `1` | `P1` | `Doing` | Automate Resources -> Website sync, refresh `/ecosystem-canvas/` + 7 region sites, and verify live (`PVTI_lADOE8y6T84BuKh2zhTnCos`) | Sync automation shipped & live via PR `#375` (`website#369` closed, 7 `.co` sites refreshed at `80/80`, AI Search dry-run `81,411` tokens); `resources#31` closed via `resources#32` (`85afb69`, `7` active `helios-mesa` resources); `website#381` open to sync |
-| `2` | `P1` | `Next` | Colympus Store Launch (`PVTI_lADOE8y6T84BuKh2zhTiPvA`) | Flip `/colympus/` `CHECKOUT.mode` live after Mac (`U9VQ794NK3`) & Microsoft Store approval; pin `leaderbeard` from `Colorado-Startups/brand`; `/assistwen-app/` 13+ AI clients; PR #355 polish follow-ups |
-| `3` | `P1` | `Next` | Recruit Helios Mesa (Western Slope) seats (`PVTI_lADOE8y6T84BuKh2zhQqlbw`) | Grand Junction, Fruita, Palisade volunteer seats (`heliosmesa.co` live at `80/80`) |
-| `4` | `P2` | `Doing` | Interactive Rive L0-L5 Mountain Ascent & Animated Keeper Showcase (`PVTI_lADOE8y6T84BuKh2zhTmnbY`) | Interactive ascent progression and lazy Rive keeper portraits (PR `#382`) |
-| `5` | `P2` | `Ideas` | Lazy 3D Crest Viewers, Hub Polish & Visual/Lighthouse Audit (`PVTI_lADOE8y6T84BuKh2zhTmngE`) | Lazy `.glb` crest viewers on region and `/colympus/` pages + Lighthouse audit |
-| `6` | `P3` | `Ideas` | SEO live IndexNow ping (`PVTI_lADOE8y6T84BuKh2zhQqloU`) | Commit public key & configure `INDEXNOW_KEY` (`#210`) |
+| `1` | `P1` | `Next` | Colympus Store Launch (`PVTI_lADOE8y6T84BuKh2zhTiPvA`) | Flip `/colympus/` `CHECKOUT.mode` live after Mac (`U9VQ794NK3`) & Microsoft Store approval; pin `leaderbeard` from `Colorado-Startups/brand`; `/assistwen-app/` 13+ AI clients; PR #355 polish follow-ups |
+| `2` | `P1` | `Next` | Recruit Helios Mesa (Western Slope) seats (`PVTI_lADOE8y6T84BuKh2zhQqlbw`) | Grand Junction, Fruita, Palisade volunteer seats (`heliosmesa.co` live at `80/80`) |
+| `3` | `P3` | `Ideas` | SEO live IndexNow ping (`PVTI_lADOE8y6T84BuKh2zhQqloU`) | Commit public key & configure `INDEXNOW_KEY` (`#210`) |
 
-*Completed cards on Board #13 (`Done`): `PVTI_lADOE8y6T84BuKh2zhTmnVw` (PR `#376`, Cartographer's Colorado Atlas & Animated Region Games Stage), `PVTI_lADOE8y6T84BuKh2zhT4b0U` (PR `#374`, Unified `$0` Interactive 3D Maps Across All Surfaces; `#378` resolved by PR `#380`), `PVTI_lADOE8y6T84BuKh2zhTmnJ4` (PR `#367`, Sunlit Olympus Light-Theme Primitives & Header/Footer Upgrade), `PVTI_lADOE8y6T84BuKh2zhTmnNg` (PR `#368`, Shipped Brand Rive Scenes, LTX Clips & Lazy Rive Runtime), `PVTI_lADOE8y6T84BuKh2zhTmnRo` (PR `#373`, Sunlit Panoramic Homepage Hero & Single-CTA Cleanup), `PVTI_lADOE8y6T84BuKh2zhQqlXs` (PR `#371`, Align Startups & Investors Nominations to Past-Year Submissions + `contributor-leaderboard` Repo/Board `#52`), `PVTI_lADOE8y6T84BuKh2zhTgb1s` (PR `#355`, Colympus Main CTA & Character Shop), `PVTI_lADOE8y6T84BuKh2zhTgb4Y` (PR `#356`, Unified `/leaderboards/` Hub, Live Karma Sorting & 7-Metric Region Games), `PVTI_lADOE8y6T84BuKh2zhTgb6I` (PR `#358`, Colympus RPG Quest Framing Across 10 Hubs & Resources Switcher), `PVTI_lADOE8y6T84BuKh2zhTgb8U` (PR `#362`, Automated Slack Onboarding & Resend Email List), and `PVTI_lADOE8y6T84BuKh2zhTgb-g` (PR `#364`, 7 Regional `.co` Sites Full Parity Rollout at `80/80` live). The 4 `[Superseded]` DraftIssues (`PVTI_lADOE8y6T84BuKh2zhQ3j4Q`, `PVTI_lADOE8y6T84BuKh2zhQ3rdw`, `PVTI_lADOE8y6T84BuKh2zhQqliQ`, `PVTI_lADOE8y6T84BuKh2zhQvZrM`) are archived.*
+*Completed cards on Board #13 (`Done`): `PVTI_lADOE8y6T84BuKh2zhTnCos` (PR `#381`, sync Resources `#32`, refresh `/ecosystem-canvas/` + 7 `.co` sites `80/80`), `PVTI_lADOE8y6T84BuKh2zhTmnbY` (PR `#382`, Interactive Rive L0-L5 Mountain Ascent & Animated Keeper Showcase), `PVTI_lADOE8y6T84BuKh2zhTmngE` (PR `#384`, Lazy 3D Crest Viewers, Hub Polish & Visual/Lighthouse Audit), `PVTI_lADOE8y6T84BuKh2zhTmnVw` (PR `#376`, Cartographer's Colorado Atlas & Animated Region Games Stage), `PVTI_lADOE8y6T84BuKh2zhT4b0U` (PR `#374`, Unified `$0` Interactive 3D Maps Across All Surfaces; `#378` resolved by PR `#380`), `PVTI_lADOE8y6T84BuKh2zhTmnJ4` (PR `#367`, Sunlit Olympus Light-Theme Primitives & Header/Footer Upgrade), `PVTI_lADOE8y6T84BuKh2zhTmnNg` (PR `#368`, Shipped Brand Rive Scenes, LTX Clips & Lazy Rive Runtime), `PVTI_lADOE8y6T84BuKh2zhTmnRo` (PR `#373`, Sunlit Panoramic Homepage Hero & Single-CTA Cleanup), `PVTI_lADOE8y6T84BuKh2zhQqlXs` (PR `#371`, Align Startups & Investors Nominations to Past-Year Submissions + `contributor-leaderboard` Repo/Board `#52`), `PVTI_lADOE8y6T84BuKh2zhTgb1s` (PR `#355`, Colympus Main CTA & Character Shop), `PVTI_lADOE8y6T84BuKh2zhTgb4Y` (PR `#356`, Unified `/leaderboards/` Hub, Live Karma Sorting & 7-Metric Region Games), `PVTI_lADOE8y6T84BuKh2zhTgb6I` (PR `#358`, Colympus RPG Quest Framing Across 10 Hubs & Resources Switcher), `PVTI_lADOE8y6T84BuKh2zhTgb8U` (PR `#362`, Automated Slack Onboarding & Resend Email List), and `PVTI_lADOE8y6T84BuKh2zhTgb-g` (PR `#364`, 7 Regional `.co` Sites Full Parity Rollout at `80/80` live). The 4 `[Superseded]` DraftIssues (`PVTI_lADOE8y6T84BuKh2zhQ3j4Q`, `PVTI_lADOE8y6T84BuKh2zhQ3rdw`, `PVTI_lADOE8y6T84BuKh2zhQqliQ`, `PVTI_lADOE8y6T84BuKh2zhQvZrM`) are archived.*
 
 ## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (`0` Open Issues)
 
