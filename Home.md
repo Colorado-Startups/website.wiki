@@ -79,7 +79,7 @@ flowchart LR
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
   F["Features & Improvements"] --> B["Project #13<br/>Mini-Plan Cards (P0 to P3)<br/>1 Card per Conversation"]
-  E["Bugs & Quick Fixes"] --> I["GitHub Issues<br/>0 Open Bugs"]
+  E["Bugs & Quick Fixes"] --> I["GitHub Issues<br/>2 Open Issues"]
 ```
 
 ## 🎯 [Project Board #13](https://github.com/orgs/Colorado-Startups/projects/13) (Active Queue, Most to Least Important)
@@ -92,10 +92,12 @@ flowchart LR
 
 *Completed cards on Board #13 (`Done`): `PVTI_lADOE8y6T84BuKh2zhTnCos` (PR `#381`, sync Resources `#32`, refresh `/ecosystem-canvas/` + 7 `.co` sites `80/80`), `PVTI_lADOE8y6T84BuKh2zhTmnbY` (PR `#382`, Interactive Rive L0-L5 Mountain Ascent & Animated Keeper Showcase), `PVTI_lADOE8y6T84BuKh2zhTmngE` (PR `#384`, Lazy 3D Crest Viewers, Hub Polish & Visual/Lighthouse Audit), `PVTI_lADOE8y6T84BuKh2zhTmnVw` (PR `#376`, Cartographer's Colorado Atlas & Animated Region Games Stage), `PVTI_lADOE8y6T84BuKh2zhT4b0U` (PR `#374`, Unified `$0` Interactive 3D Maps Across All Surfaces; `#378` resolved by PR `#380`), `PVTI_lADOE8y6T84BuKh2zhTmnJ4` (PR `#367`, Sunlit Olympus Light-Theme Primitives & Header/Footer Upgrade), `PVTI_lADOE8y6T84BuKh2zhTmnNg` (PR `#368`, Shipped Brand Rive Scenes, LTX Clips & Lazy Rive Runtime), `PVTI_lADOE8y6T84BuKh2zhTmnRo` (PR `#373`, Sunlit Panoramic Homepage Hero & Single-CTA Cleanup), `PVTI_lADOE8y6T84BuKh2zhQqlXs` (PR `#371`, Align Startups & Investors Nominations to Past-Year Submissions + `contributor-leaderboard` Repo/Board `#52`), `PVTI_lADOE8y6T84BuKh2zhTgb1s` (PR `#355`, Colympus Main CTA & Character Shop), `PVTI_lADOE8y6T84BuKh2zhTgb4Y` (PR `#356`, Unified `/leaderboards/` Hub, Live Karma Sorting & 7-Metric Region Games), `PVTI_lADOE8y6T84BuKh2zhTgb6I` (PR `#358`, Colympus RPG Quest Framing Across 10 Hubs & Resources Switcher), `PVTI_lADOE8y6T84BuKh2zhTgb8U` (PR `#362`, Automated Slack Onboarding & Resend Email List), and `PVTI_lADOE8y6T84BuKh2zhTgb-g` (PR `#364`, 7 Regional `.co` Sites Full Parity Rollout at `80/80` live). The 4 `[Superseded]` DraftIssues (`PVTI_lADOE8y6T84BuKh2zhQ3j4Q`, `PVTI_lADOE8y6T84BuKh2zhQ3rdw`, `PVTI_lADOE8y6T84BuKh2zhQqliQ`, `PVTI_lADOE8y6T84BuKh2zhQvZrM`) are archived.*
 
-## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (`0` Open Issues)
+## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/website/issues) (`2` Open Issues)
 
 | # | Priority | Issue | Kind | Status |
 | ---: | :---: | --- | --- | --- |
+| `#386` | `bug` | [`fix(region): serve /favicon.ico across all 7 .co sites`](https://github.com/Colorado-Startups/website/issues/386) | Bug | Open |
+| `#387` | `perf` | [`perf(home): improve mobile LCP on / (5.4s simulated)`](https://github.com/Colorado-Startups/website/issues/387) | Follow-up | Open |
 | `Closed` | `Done` | [Closed issues](https://github.com/Colorado-Startups/website/issues?q=is%3Aissue+is%3Aclosed) | Done / Superseded | `#378` (closed by `#380`), `#369` (closed by `#375`), `#352`, `#353` (closed by `#358`), `#243`, `#272`, `#290` (consolidated into `PVTI_lADOE8y6T84BuKh2zhTiPvA`), plus `website#226`, `#288`, `#326`, `#57`, `#262`, `#263`, `#310`, `#313`, `#314` |
 
 ## ✅ Shipped Milestones
