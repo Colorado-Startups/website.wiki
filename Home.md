@@ -63,7 +63,7 @@ flowchart LR
 
 | # | Area | Decision |
 | ---: | --- | --- |
-| `1` | Main CTA & Hero | Make **Download Colympus** (`/colympus/`, free `$0` download) the primary gold button in header and hero, beside **Founders Guild**, **Join the Slack**, and **Join the LinkedIn Group**, keeping the Colorado Region Games map above the fold. |
+| `1` | Main CTA & Hero | Make **Download Colympus** (`/colympus/`, free `$0` download) the primary gold button in header and hero, beside **Founders Guild**, **Join the Slack**, and **Join the LinkedIn Group**, keeping the Colorado Region Games map above the fold. (Sunlit Olympus Wave 1 shipped via `#367`, `#368`, and `#373`: `5.8 KB` gzipped up-front JS, `color-scheme: only light`, `#001970` Navy Floor, WCAG 2.2.2 Pause toggle.) |
 | `2` | Leaderboards | Keep existing URLs, add `/leaderboards/` comparing all `5` boards. Startups, Investors, Sponsors, and Mentors use year-by-year (`1`-year / past-year) submissions only (no `3`-year window). Contributors updates continuously via GitHub sync. World Impact Karma ratings are open in real time at any point, with live sorting once entries hit `N >= 5` ratings. |
 | `3` | Region Games | Expand from `4` to all `7` public counts: `Startups + Investors + Sponsors + Mentors + Contributors + Events + Resources`. |
 | `4` | Contributor Attribution | Measure `\|additions\| + \|deletions\|` (deletions count equally with additions); contributors explicitly identify their Colorado region. |
