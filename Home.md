@@ -29,13 +29,13 @@ flowchart LR
 
 | Rank | Region | Area / Span / Roads | Core Cities | Score & Counts (`S · I · Sp · M · C · E · R`) | Live Surface |
 | :---: | --- | --- | --- | --- | --- |
-| `#1` | Photon Mountain | `92 sq mi · 27.3 mi · 9 roads` | Boulder, Golden, Arvada, Denver (West) | `385` (`69S · 46I · 5Sp · 7M · 0C · 12E · 246R`) | [`photonmountain.co`](https://photonmountain.co) |
-| `#2` | Genome Basin | `95 sq mi · 14.6 mi · 8 roads` | Aurora, Glendale, Cherry Hills Village, Denver (East/South) | `81` (`15S · 6I · 3Sp · 1M · 0C · 28E · 28R`) | [`genomebasin.co`](https://genomebasin.co) |
-| `#3` | Space Peak | `93 sq mi · 22.7 mi · 5 roads` | Colorado Springs, Fountain | `62` (`7S · 2I · 1Sp · 3M · 0C · 12E · 37R`) | [`spacepeak.co`](https://spacepeak.co) |
-| `#4` | Fusion Canyon | `98 sq mi · 24.9 mi · 8 roads` | Fort Collins, Loveland, Windsor, Greeley | `44` (`3S · 0I · 2Sp · 2M · 0C · 0E · 37R`) | [`fusioncanyon.co`](https://fusioncanyon.co) |
-| `#5` | Aero Plateau | `98 sq mi · 15.5 mi · 4 roads` | Centennial, Lone Tree, Greenwood Village | `22` (`7S · 1I · 2Sp · 0M · 0C · 1E · 11R`) | [`aeroplateau.co`](https://aeroplateau.co) |
-| `#6` | Therma Caldera | `98 sq mi · 21.8 mi · 8 roads` | Durango, Bayfield, Ignacio | `15` (`2S · 3I · 1Sp · 1M · 0C · 0E · 8R`) | [`thermacaldera.co`](https://thermacaldera.co) (`thermamesa.co` 301) |
-| `#7` | Helios Mesa | `86 sq mi · 30.2 mi · 11 roads` | Grand Junction, Fruita, Palisade (`Mack`, `Whitewater` endpoints) | `9` (`2S · 1I · 0Sp · 0M · 0C · 0E · 6R`) | [`heliosmesa.co`](https://heliosmesa.co) |
+| `#1` | Photon Mountain | `92 sq mi · 27.3 mi · 9 roads` | Boulder, Golden, Arvada, Denver (West) | `422` (`69S · 82I · 5Sp · 7M · 0C · 12E · 247R`) | [`photonmountain.co`](https://photonmountain.co) |
+| `#2` | Genome Basin | `95 sq mi · 14.6 mi · 8 roads` | Aurora, Glendale, Cherry Hills Village, Denver (East/South) | `138` (`15S · 22I · 3Sp · 1M · 0C · 28E · 69R`) | [`genomebasin.co`](https://genomebasin.co) |
+| `#3` | Space Peak | `93 sq mi · 22.7 mi · 5 roads` | Colorado Springs, Fountain | `81` (`7S · 7I · 1Sp · 3M · 0C · 12E · 51R`) | [`spacepeak.co`](https://spacepeak.co) |
+| `#4` | Fusion Canyon | `98 sq mi · 24.9 mi · 8 roads` | Fort Collins, Loveland, Windsor, Greeley | `60` (`3S · 3I · 2Sp · 2M · 0C · 0E · 50R`) | [`fusioncanyon.co`](https://fusioncanyon.co) |
+| `#5` | Aero Plateau | `98 sq mi · 15.5 mi · 4 roads` | Centennial, Lone Tree, Greenwood Village | `52` (`7S · 5I · 2Sp · 0M · 0C · 1E · 37R`) | [`aeroplateau.co`](https://aeroplateau.co) |
+| `#6` | Therma Caldera | `98 sq mi · 21.8 mi · 8 roads` | Durango, Bayfield, Ignacio | `21` (`2S · 6I · 1Sp · 1M · 0C · 0E · 11R`) | [`thermacaldera.co`](https://thermacaldera.co) (`thermamesa.co` 301) |
+| `#7` | Helios Mesa | `86 sq mi · 30.2 mi · 11 roads` | Grand Junction, Fruita, Palisade (`Mack`, `Whitewater` endpoints) | `16` (`2S · 2I · 0Sp · 0M · 0C · 0E · 12R`) | [`heliosmesa.co`](https://heliosmesa.co) |
 
 ## 🎓 Volunteer Track (`30/30` Seats) & Keepers
 
