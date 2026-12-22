@@ -145,3 +145,7 @@ flowchart LR
 | Overview & setup | [`README.md`](https://github.com/Colorado-Startups/website#readme) · [`ROADMAP.md`](https://github.com/Colorado-Startups/website/blob/main/ROADMAP.md) |
 | Project board & support | [`Project #13`](https://github.com/orgs/Colorado-Startups/projects/13) · [`SUPPORT.md`](https://github.com/Colorado-Startups/website/blob/main/SUPPORT.md) |
 | Geo method & Quality | [`data/geo/README.md`](https://github.com/Colorado-Startups/website/blob/main/data/geo/README.md) · [`colorado-startups.github.io/website/`](https://colorado-startups.github.io/website/) |
+
+## Canonical Character Art (Brand Decision 141)
+
+`coloradostartups.org` pulls all wide character cards (`dist/social/*.jpg`), keeper stills (`dist/website/*.png`), and Rive scenes (`dist/rive/*`) from `Colorado-Startups/brand` via `brand.lock.json`, and keeps `site/public/art/avatars/*.png` byte-identical to `Colorado-Startups/character-kit/avatars/*-512.png`. On 2026-12-22 (Decision 141, [`website#389`](https://github.com/Colorado-Startups/website/pull/389) `aa52696`, closes `#388`), Linken (cobalt-tunic elf scout), Guildalf (mountain wizard keeper still; Rive overlay paused pending [`brand#300`](https://github.com/Colorado-Startups/brand/issues/300)), Resourzeus (armored lightning-staff card), and Leaderbeard (`brand.lock.json` promoted + added to `/agents/` as card 14 with `/mcp/leaderbeard` connect command) were reconciled.
