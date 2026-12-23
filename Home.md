@@ -7,7 +7,7 @@ flowchart LR
   SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>/leaderboards/ (5 dual-pillar boards, Karma N >= 5) · /resources/ (761 active, 494 pins) · /events/ (52/68 Pins) · /map/ (701 Pins)"]
   SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
   SITE --> MCP["MCP + 8-Site Search<br/>/mcp + /mcp/leaderbeard (6 tools) + Pagefind"]
-  SITE --> GEO["3D Command HUD + Webseidon Copy Engine<br/>@cs/webseidon (v1.0.0) · DEM 3D Buildings · Core/Nearby Loops"]
+  SITE --> GEO["3D Command HUD + Webseidon Map & Search<br/>@cs/webseidon (v1.0.0) · DEM 3D Buildings · Core/Nearby Loops"]
 ```
 
 [![Map of Colorado with seven regions under 100 sq mi](https://coloradostartups.org/maps/colorado.svg?v=7-regions)](https://coloradostartups.org/regions/)
@@ -18,7 +18,7 @@ flowchart LR
 | --- | --- |
 | Live network | [`coloradostartups.org`](https://coloradostartups.org) + `7` regional `.co` Workers (`80/80` `sites:check` contract surfaces passing, `$0` extra spend) |
 | Live data (`CC0 1.0`) | `115` Startups (`73` pins) · `93` Investors (`57` pins) · `14` Sponsors (`13` pins) · `14` Mentors (`12` pins) · `5` Contributors (`27` repos) · `761` active Resources (`834` total, synced via PR `#424` from `resources#46`; `494` pins, `16` online) across all `7` sites · `68` Events (`52` pins) -> **`701` total street pins** (`/data/*.json`) |
-| 3D Map & Copy Engine | `@colorado-startups/webseidon@1.0.0` (MapLibre 6 + OpenFreeMap Liberty/Dark + Mapterhorn 3D DEM + VersaTiles WebP satellite, Alpine/Satellite/Night, Day/Golden/Dusk, corridors, flow arcs, Orbit, lazy 3D towers on `/leaderboard/` and seat terrain maps on `/get-involved/`, `ws-buildings-3d`, Command HUD) + 8-site Pagefind search + `tightenCopy` / HTML5-safe `auditHtmlCopy` |
+| 3D Map & Search | `@colorado-startups/webseidon@1.0.0` (MapLibre 6 + OpenFreeMap Liberty/Dark + Mapterhorn 3D DEM + VersaTiles WebP satellite, Alpine/Satellite/Night, Day/Golden/Dusk, corridors, flow arcs, Orbit, lazy 3D towers on `/leaderboard/` and seat terrain maps on `/get-involved/`, `ws-buildings-3d`, Command HUD) + 8-site Pagefind search |
 | Volunteer track | Option `1` (`4` free courses, `8 hr 2 min`, `$0`, `30/30` seats unified on `/get-involved/apply/`) |
 | Seven regions | `< 100 sq mi` each (`MAX_AREA_SQ_MI = 100`, `0.91x` to `1.03x` Silicon Valley; `Therma Caldera` renamed from `Therma Mesa` and `Helios Mesa` added per Decision 140) |
 | MCP & AI surface | `/mcp` umbrella + `6`-tool `/mcp/leaderbeard` (incl. `contributor_leaderboard`) + `9` keepers · `ai-catalog.json` · `server-card` (`SEP-2127`) |
@@ -89,7 +89,7 @@ flowchart LR
 | `1` | `P1` | `Next` | Colympus Store Launch (`PVTI_lADOE8y6T84BuKh2zhTiPvA`) | Flip `/colympus/` & `*-app` `CHECKOUT.mode` live after Mac (`U9VQ794NK3`) & Microsoft Store (`9N8JFFB6R9CN`, Submission 1 `In draft`) approval (ready-now pre-launch items shipped in PR `#396`) |
 | `2` | `P1` | `Next` | Recruit Helios Mesa (Western Slope) seats (`PVTI_lADOE8y6T84BuKh2zhQqlbw`) | Grand Junction, Fruita, Palisade volunteer seats (`heliosmesa.co` live at `80/80`) |
 | `3` | `P1` | `Next` | Sync live Resourcus AI Search (`545 -> 761`) & verify 7 `.co` Workers (`PVTI_lADOE8y6T84BuKh2zhUHv6M`) | Run live `sync-corpus.mjs` for `resourcus` and `resourcus-staging` via `keys.sh`, verify `80/80` `sites:check` (blocked on `compute#122`) |
-| `4` | `Next` | `Next` | Remove robotic marketing copy & prose-policing rules (`PVTI_lADOE8y6T84BuKh2zhUHcg0`) | Unified flagship character pages, Open State `/connect/`, human voice guide (`website#422` merged; `brand#312` open) |
+| `4` | `Done` | `Done` | Remove robotic marketing copy & prose-policing rules (`PVTI_lADOE8y6T84BuKh2zhUHcg0`) | Unified flagship character pages, Open State `/connect/`, human voice guide (`website#422` merged; `brand#312` open) |
 | `5` | `Next` | `Next` | 3D Character NPC Rollout Wave 1 (`PVTI_lADOE8y6T84BuKh2zhUIk8Y`) | `CharacterAppPage.astro` `npc` prop + `npc-props.ts` + 6 rigged characters (`0` Meshy credits, `$0`) |
 | `6` | `Next` | `Next` | 3D Character NPC Rollout Wave 2 (`PVTI_lADOE8y6T84BuKh2zhUIk_I`) | Legallas & Perkules FIBO 2.0 + Meshy rigs & live NPC pages (`40` Pro credits, owner gate) |
 | `7` | `Next` | `Next` | 3D Character NPC Rollout Wave 3 (`PVTI_lADOE8y6T84BuKh2zhUIlEM`) | Launch flagship `/gameia-app/` page with live 3D Prism NPC (`0` Meshy credits, `$0`) |
