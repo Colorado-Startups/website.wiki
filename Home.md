@@ -3,7 +3,7 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["10 Surfaces x 8 Live Sites (80/80)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Regional Workers (main 1a0742d0)"]
+  HUB["10 Surfaces x 8 Live Sites (80/80)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Regional Workers (main 76c823cb)"]
   SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>/leaderboards/ (6 dual-pillar boards, Karma N >= 5) · /resources/ (761 active, 494 pins) · /events/ (52/68 Pins) · /map/ (701 Pins)"]
   SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
   SITE --> MCP["MCP + 8-Site Search<br/>/mcp + /mcp/leaderbeard (6 tools) + Pagefind"]
