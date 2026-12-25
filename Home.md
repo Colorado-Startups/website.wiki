@@ -3,7 +3,7 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["10 Surfaces x 8 Live Sites (80/80)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Regional Workers (main d06553d4)"]
+  HUB["10 Surfaces x 8 Live Sites (80/80)"] --> SITE["Colorado-Startups/website<br/>Astro + 7 Regional Workers (main 1a0742d0)"]
   SITE --> WEB["Static Site + Open Data (CC0 1.0)<br/>/leaderboards/ (6 dual-pillar boards, Karma N >= 5) · /resources/ (761 active, 494 pins) · /events/ (52/68 Pins) · /map/ (701 Pins)"]
   SITE --> VOL["30 Unified Volunteer Seats<br/>4 Free Courses · 8 hr 2 min · $0 · 0 mailto Seats"]
   SITE --> MCP["MCP + 8-Site Search<br/>/mcp + /mcp/leaderbeard (6 tools) + Pagefind"]
@@ -160,7 +160,7 @@ flowchart LR
 | Need | Go to |
 | --- | --- |
 | Overview & setup | [`README.md`](https://github.com/Colorado-Startups/website#readme) · [`ROADMAP.md`](https://github.com/Colorado-Startups/website/blob/main/ROADMAP.md) |
-| Project board & support | [`Project #13`](https://github.com/orgs/Colorado-Startups/projects/13) · [`SUPPORT.md`](https://github.com/Colorado-Startups/website/blob/main/SUPPORT.md) |
+| Project board & support | [`Project #13`](https://github.com/orgs/Colorado-Startups/projects/13) (`2026-12-25`: `11 Next` [`2 P0`, `6 P1`, `3 P2`], `5 Ideas` [`2 P2`, `3 P3`], `59 Done`, ordered `P0 -> P3`) · [`SUPPORT.md`](https://github.com/Colorado-Startups/website/blob/main/SUPPORT.md) |
 | Geo method & Quality | [`data/geo/README.md`](https://github.com/Colorado-Startups/website/blob/main/data/geo/README.md) · [`colorado-startups.github.io/website/`](https://colorado-startups.github.io/website/) |
 
 ## Canonical Character Art (Brand Decisions 141 & 142)
